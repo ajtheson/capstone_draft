@@ -1,0 +1,687 @@
+{
+  "selected_scenario": "raise_resource_utilization",
+  "applied_mapping": {
+    "1.6.3": "1.6",
+    "2.2": "2",
+    "2.2.2": "2",
+    "2.3.6": "2.3",
+    "2.6.5": "2.6",
+    "2.1.2": "2.1",
+    "1.5.1": "1.5",
+    "2.7.1": "2.7"
+  },
+  "removed_code_to_retained_ancestor": {
+    "1.5.1": "1.5",
+    "1.5.2": "1.5",
+    "1.6.3": "1.6",
+    "1.6.4": "1.6",
+    "2.1.2": "2.1",
+    "2.2": "2",
+    "2.2.1": "2",
+    "2.2.2": "2",
+    "2.3.6": "2.3",
+    "2.5.3": "2.5",
+    "2.6.2": "2.6",
+    "2.6.5": "2.6",
+    "2.7.1": "2.7",
+    "2.7.2": "2.7",
+    "2.7.3": "2.7"
+  },
+  "removed_codes_without_observations": [
+    "1.5.2",
+    "1.6.4",
+    "2.2.1",
+    "2.5.3",
+    "2.6.2",
+    "2.7.2",
+    "2.7.3"
+  ],
+  "minimum_label_support": {
+    "train": 3,
+    "validation": 1,
+    "test": 1
+  },
+  "test_project_counts": [
+    3,
+    4
+  ],
+  "test_requirement_ratio": {
+    "min": 0.15,
+    "max": 0.2
+  },
+  "verified_test_groups": [
+    {
+      "test_id": "T0085",
+      "test_projects": [
+        "2",
+        "4",
+        "18"
+      ],
+      "test_requirements": 1421,
+      "test_ratio": 0.16236288848263253
+    },
+    {
+      "test_id": "T0406",
+      "test_projects": [
+        "1",
+        "2",
+        "4",
+        "10"
+      ],
+      "test_requirements": 1668,
+      "test_ratio": 0.1905850091407678
+    },
+    {
+      "test_id": "T0844",
+      "test_projects": [
+        "2",
+        "4",
+        "5",
+        "10"
+      ],
+      "test_requirements": 1677,
+      "test_ratio": 0.19161334552102377
+    },
+    {
+      "test_id": "T0850",
+      "test_projects": [
+        "2",
+        "4",
+        "6",
+        "10"
+      ],
+      "test_requirements": 1539,
+      "test_ratio": 0.175845521023766
+    },
+    {
+      "test_id": "T0858",
+      "test_projects": [
+        "2",
+        "4",
+        "7",
+        "10"
+      ],
+      "test_requirements": 1383,
+      "test_ratio": 0.15802102376599633
+    },
+    {
+      "test_id": "T0862",
+      "test_projects": [
+        "2",
+        "4",
+        "7",
+        "18"
+      ],
+      "test_requirements": 1615,
+      "test_ratio": 0.18452925045703839
+    },
+    {
+      "test_id": "T0866",
+      "test_projects": [
+        "2",
+        "4",
+        "8",
+        "10"
+      ],
+      "test_requirements": 1469,
+      "test_ratio": 0.1678473491773309
+    },
+    {
+      "test_id": "T0872",
+      "test_projects": [
+        "2",
+        "4",
+        "8",
+        "18"
+      ],
+      "test_requirements": 1701,
+      "test_ratio": 0.19435557586837293
+    },
+    {
+      "test_id": "T0882",
+      "test_projects": [
+        "2",
+        "4",
+        "10",
+        "12"
+      ],
+      "test_requirements": 1335,
+      "test_ratio": 0.15253656307129798
+    },
+    {
+      "test_id": "T0883",
+      "test_projects": [
+        "2",
+        "4",
+        "10",
+        "13"
+      ],
+      "test_requirements": 1550,
+      "test_ratio": 0.17710237659963438
+    },
+    {
+      "test_id": "T0884",
+      "test_projects": [
+        "2",
+        "4",
+        "10",
+        "14"
+      ],
+      "test_requirements": 1706,
+      "test_ratio": 0.194926873857404
+    },
+    {
+      "test_id": "T0885",
+      "test_projects": [
+        "2",
+        "4",
+        "10",
+        "18"
+      ],
+      "test_requirements": 1664,
+      "test_ratio": 0.19012797074954296
+    },
+    {
+      "test_id": "T0886",
+      "test_projects": [
+        "2",
+        "4",
+        "10",
+        "19"
+      ],
+      "test_requirements": 1602,
+      "test_ratio": 0.18304387568555758
+    },
+    {
+      "test_id": "T0887",
+      "test_projects": [
+        "2",
+        "4",
+        "10",
+        "20"
+      ],
+      "test_requirements": 1669,
+      "test_ratio": 0.19069926873857404
+    },
+    {
+      "test_id": "T0894",
+      "test_projects": [
+        "2",
+        "4",
+        "12",
+        "18"
+      ],
+      "test_requirements": 1567,
+      "test_ratio": 0.17904478976234003
+    },
+    {
+      "test_id": "T1355",
+      "test_projects": [
+        "4",
+        "5",
+        "10",
+        "11"
+      ],
+      "test_requirements": 1641,
+      "test_ratio": 0.1875
+    },
+    {
+      "test_id": "T1447",
+      "test_projects": [
+        "4",
+        "7",
+        "11",
+        "18"
+      ],
+      "test_requirements": 1579,
+      "test_ratio": 0.18041590493601461
+    },
+    {
+      "test_id": "T1555",
+      "test_projects": [
+        "4",
+        "11",
+        "13",
+        "18"
+      ],
+      "test_requirements": 1746,
+      "test_ratio": 0.19949725776965266
+    }
+  ],
+  "test_selected": false,
+  "train_validation_selected": false,
+  "nodes": [
+    {
+      "code": "1",
+      "name": "Functional Requirements",
+      "level": 1,
+      "parent": null,
+      "terminal": false,
+      "requirements": 7813,
+      "projects": 20
+    },
+    {
+      "code": "1.1",
+      "name": "System / Software Functional Capabilities",
+      "level": 2,
+      "parent": "1",
+      "terminal": false,
+      "requirements": 2306,
+      "projects": 20
+    },
+    {
+      "code": "1.1.1",
+      "name": "Input validation",
+      "level": 3,
+      "parent": "1.1",
+      "terminal": true,
+      "requirements": 883,
+      "projects": 20
+    },
+    {
+      "code": "1.1.2",
+      "name": "Operational sequencing",
+      "level": 3,
+      "parent": "1.1",
+      "terminal": true,
+      "requirements": 534,
+      "projects": 20
+    },
+    {
+      "code": "1.1.3",
+      "name": "Error handling",
+      "level": 3,
+      "parent": "1.1",
+      "terminal": true,
+      "requirements": 571,
+      "projects": 20
+    },
+    {
+      "code": "1.1.4",
+      "name": "Parameter effects",
+      "level": 3,
+      "parent": "1.1",
+      "terminal": true,
+      "requirements": 68,
+      "projects": 16
+    },
+    {
+      "code": "1.1.5",
+      "name": "Input–output computation",
+      "level": 3,
+      "parent": "1.1",
+      "terminal": true,
+      "requirements": 526,
+      "projects": 20
+    },
+    {
+      "code": "1.2",
+      "name": "Interface Functions",
+      "level": 2,
+      "parent": "1",
+      "terminal": false,
+      "requirements": 4969,
+      "projects": 20
+    },
+    {
+      "code": "1.2.1",
+      "name": "System interfaces",
+      "level": 3,
+      "parent": "1.2",
+      "terminal": true,
+      "requirements": 15,
+      "projects": 7
+    },
+    {
+      "code": "1.2.2",
+      "name": "User interfaces",
+      "level": 3,
+      "parent": "1.2",
+      "terminal": true,
+      "requirements": 4750,
+      "projects": 20
+    },
+    {
+      "code": "1.2.3",
+      "name": "Hardware interfaces",
+      "level": 3,
+      "parent": "1.2",
+      "terminal": true,
+      "requirements": 29,
+      "projects": 7
+    },
+    {
+      "code": "1.2.4",
+      "name": "Software interfaces",
+      "level": 3,
+      "parent": "1.2",
+      "terminal": true,
+      "requirements": 113,
+      "projects": 16
+    },
+    {
+      "code": "1.2.5",
+      "name": "Communication interfaces",
+      "level": 3,
+      "parent": "1.2",
+      "terminal": true,
+      "requirements": 65,
+      "projects": 13
+    },
+    {
+      "code": "1.3",
+      "name": "Operational and Mode Functions",
+      "level": 2,
+      "parent": "1",
+      "terminal": false,
+      "requirements": 274,
+      "projects": 20
+    },
+    {
+      "code": "1.3.1",
+      "name": "System operations",
+      "level": 3,
+      "parent": "1.3",
+      "terminal": true,
+      "requirements": 78,
+      "projects": 16
+    },
+    {
+      "code": "1.3.2",
+      "name": "Modes and states",
+      "level": 3,
+      "parent": "1.3",
+      "terminal": true,
+      "requirements": 196,
+      "projects": 18
+    },
+    {
+      "code": "1.4",
+      "name": "Information Management Functions",
+      "level": 2,
+      "parent": "1",
+      "terminal": false,
+      "requirements": 3258,
+      "projects": 20
+    },
+    {
+      "code": "1.4.1",
+      "name": "Information management",
+      "level": 3,
+      "parent": "1.4",
+      "terminal": true,
+      "requirements": 3206,
+      "projects": 20
+    },
+    {
+      "code": "1.4.2",
+      "name": "Database management",
+      "level": 3,
+      "parent": "1.4",
+      "terminal": true,
+      "requirements": 58,
+      "projects": 10
+    },
+    {
+      "code": "1.5",
+      "name": "Verification-Related Functional Capabilities",
+      "level": 2,
+      "parent": "1",
+      "terminal": true,
+      "requirements": 12,
+      "projects": 5
+    },
+    {
+      "code": "1.6",
+      "name": "Life-Cycle Sustainment and Support Functions",
+      "level": 2,
+      "parent": "1",
+      "terminal": false,
+      "requirements": 27,
+      "projects": 8
+    },
+    {
+      "code": "1.6.1",
+      "name": "Deployment",
+      "level": 3,
+      "parent": "1.6",
+      "terminal": true,
+      "requirements": 15,
+      "projects": 4
+    },
+    {
+      "code": "1.6.2",
+      "name": "Sustainment support",
+      "level": 3,
+      "parent": "1.6",
+      "terminal": true,
+      "requirements": 9,
+      "projects": 6
+    },
+    {
+      "code": "2",
+      "name": "Non-Functional Requirements",
+      "level": 1,
+      "parent": null,
+      "terminal": false,
+      "requirements": 1945,
+      "projects": 20
+    },
+    {
+      "code": "2.1",
+      "name": "Performance efficiency",
+      "level": 2,
+      "parent": "2",
+      "terminal": false,
+      "requirements": 113,
+      "projects": 18
+    },
+    {
+      "code": "2.1.1",
+      "name": "Time behavior",
+      "level": 3,
+      "parent": "2.1",
+      "terminal": true,
+      "requirements": 79,
+      "projects": 17
+    },
+    {
+      "code": "2.1.3",
+      "name": "Capacity",
+      "level": 3,
+      "parent": "2.1",
+      "terminal": true,
+      "requirements": 31,
+      "projects": 13
+    },
+    {
+      "code": "2.3",
+      "name": "Usability",
+      "level": 2,
+      "parent": "2",
+      "terminal": false,
+      "requirements": 248,
+      "projects": 19
+    },
+    {
+      "code": "2.3.1",
+      "name": "Appropriateness recognizability",
+      "level": 3,
+      "parent": "2.3",
+      "terminal": true,
+      "requirements": 18,
+      "projects": 8
+    },
+    {
+      "code": "2.3.2",
+      "name": "Learnability",
+      "level": 3,
+      "parent": "2.3",
+      "terminal": true,
+      "requirements": 14,
+      "projects": 10
+    },
+    {
+      "code": "2.3.3",
+      "name": "Operability",
+      "level": 3,
+      "parent": "2.3",
+      "terminal": true,
+      "requirements": 107,
+      "projects": 18
+    },
+    {
+      "code": "2.3.4",
+      "name": "User error protection",
+      "level": 3,
+      "parent": "2.3",
+      "terminal": true,
+      "requirements": 84,
+      "projects": 17
+    },
+    {
+      "code": "2.3.5",
+      "name": "UI aesthetics",
+      "level": 3,
+      "parent": "2.3",
+      "terminal": true,
+      "requirements": 29,
+      "projects": 15
+    },
+    {
+      "code": "2.4",
+      "name": "Reliability",
+      "level": 2,
+      "parent": "2",
+      "terminal": false,
+      "requirements": 33,
+      "projects": 14
+    },
+    {
+      "code": "2.4.1",
+      "name": "Maturity",
+      "level": 3,
+      "parent": "2.4",
+      "terminal": true,
+      "requirements": 6,
+      "projects": 5
+    },
+    {
+      "code": "2.4.2",
+      "name": "Availability",
+      "level": 3,
+      "parent": "2.4",
+      "terminal": true,
+      "requirements": 7,
+      "projects": 6
+    },
+    {
+      "code": "2.4.3",
+      "name": "Fault tolerance",
+      "level": 3,
+      "parent": "2.4",
+      "terminal": true,
+      "requirements": 9,
+      "projects": 5
+    },
+    {
+      "code": "2.4.4",
+      "name": "Recoverability",
+      "level": 3,
+      "parent": "2.4",
+      "terminal": true,
+      "requirements": 13,
+      "projects": 6
+    },
+    {
+      "code": "2.5",
+      "name": "Security",
+      "level": 2,
+      "parent": "2",
+      "terminal": false,
+      "requirements": 1509,
+      "projects": 20
+    },
+    {
+      "code": "2.5.1",
+      "name": "Confidentiality",
+      "level": 3,
+      "parent": "2.5",
+      "terminal": true,
+      "requirements": 954,
+      "projects": 20
+    },
+    {
+      "code": "2.5.2",
+      "name": "Integrity",
+      "level": 3,
+      "parent": "2.5",
+      "terminal": true,
+      "requirements": 106,
+      "projects": 18
+    },
+    {
+      "code": "2.5.4",
+      "name": "Accountability",
+      "level": 3,
+      "parent": "2.5",
+      "terminal": true,
+      "requirements": 40,
+      "projects": 12
+    },
+    {
+      "code": "2.5.5",
+      "name": "Authenticity",
+      "level": 3,
+      "parent": "2.5",
+      "terminal": true,
+      "requirements": 469,
+      "projects": 19
+    },
+    {
+      "code": "2.6",
+      "name": "Maintainability",
+      "level": 2,
+      "parent": "2",
+      "terminal": false,
+      "requirements": 25,
+      "projects": 9
+    },
+    {
+      "code": "2.6.1",
+      "name": "Modularity",
+      "level": 3,
+      "parent": "2.6",
+      "terminal": true,
+      "requirements": 10,
+      "projects": 6
+    },
+    {
+      "code": "2.6.3",
+      "name": "Analysability",
+      "level": 3,
+      "parent": "2.6",
+      "terminal": true,
+      "requirements": 7,
+      "projects": 4
+    },
+    {
+      "code": "2.6.4",
+      "name": "Modifiability",
+      "level": 3,
+      "parent": "2.6",
+      "terminal": true,
+      "requirements": 7,
+      "projects": 4
+    },
+    {
+      "code": "2.7",
+      "name": "Portability",
+      "level": 2,
+      "parent": "2",
+      "terminal": true,
+      "requirements": 31,
+      "projects": 14
+    }
+  ]
+}

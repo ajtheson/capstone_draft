@@ -1,0 +1,227 @@
+# Báo Cáo Đồ Án Tốt Nghiệp (Capstone Project Report)
+## Báo Cáo 3 – Tổng Quan Tài Liệu Nghiên Cứu (Report 3 – Literature Review)
+
+### Đề tài: Đánh Giá Độ Bền Vững của Mô Hình Phân Loại Phân Cấp–Đa Nhãn Câu Đặc Tả SRS: Ảnh Hưởng của Chiến Lược Chia Dữ Liệu Liên Dự Án, Thiết Kế Cơ Chế Giám Sát và Tích Hợp Quy Tắc Nghiệp Vụ
+*(Evaluating Robustness of Hierarchical Multi-Label SRS Statement Classification: Effects of Cross-Project Data Partitioning, Supervision Design, and Business Rules Integration)*
+
+**Báo cáo Nghiên cứu Đồ án Tốt nghiệp**  
+*– Hà Nội, Tháng 02 Năm 2026 –*
+
+---
+
+# DANH MỤC TỪ VIẾT TẮT (ABBREVIATIONS)
+
+Bảng tổng hợp toàn diện các từ viết tắt và thuật ngữ chuyên ngành được sử dụng xuyên suốt bản báo cáo tổng quan tài liệu này, đi kèm định nghĩa chuẩn mực trong Kỹ nghệ Yêu cầu (Requirements Engineering) và Xử lý Ngôn ngữ Tự nhiên (Natural Language Processing).
+
+| Từ viết tắt | Thuật ngữ tiếng Anh đầy đủ | Ý nghĩa / Định nghĩa chuyên ngành |
+| :--- | :--- | :--- |
+| **RE** | Requirements Engineering | Kỹ nghệ Yêu cầu Phần mềm |
+| **SRS** | Software Requirements Specification | Tài liệu Đặc tả Yêu cầu Phần mềm |
+| **FR** | Functional Requirement | Yêu cầu Chức năng |
+| **NFR** | Non-Functional Requirement | Yêu cầu Phi chức năng / Thuộc tính chất lượng |
+| **BR** | Business Rule | Quy tắc Nghiệp vụ |
+| **HMC** | Hierarchical Multi-label Classification | Phân loại Phân cấp–Đa nhãn |
+| **NLP** | Natural Language Processing | Xử lý Ngôn ngữ Tự nhiên |
+| **LLM** | Large Language Model | Mô hình Ngôn ngữ Lớn |
+| **S-BERT** | Sentence-BERT | Mô hình biến đổi BERT chuyên dụng cho nhúng câu |
+| **BCE** | Binary Cross-Entropy | Hàm mất mát Entropy chéo nhị phân |
+| **WBCE** | Weighted Binary Cross-Entropy | Hàm mất mát Entropy chéo nhị phân có gán trọng số |
+| **LTC** | Label-wise Threshold Calibration | Hiệu chỉnh Ngưỡng Quyết định Độc lập theo Nhãn |
+| **LoPo** | Leave-One-Project-Out | Chiến lược kiểm thử giữ lại một dự án độc lập |
+| **MRR** | Mean Reciprocal Rank | Thứ hạng Nghịch đảo Trung bình |
+| **HL** | Hamming Loss | Tổn thất Hamming (đo lường tỷ lệ gán nhãn sai) |
+| **EM** | Exact Match | Tỷ lệ khớp chính xác toàn bộ tập nhãn |
+| **BiGRU** | Bidirectional Gated Recurrent Unit | Mạng nơ-ron hồi quy cổng hai chiều |
+| **BiLSTM** | Bidirectional Long Short-Term Memory | Mạng nơ-ron bộ nhớ dài-ngắn hai chiều |
+| **PSO** | Particle Swarm Optimization | Thuật toán Tối ưu hóa Bầy đàn |
+| **GAT** | Graph Attention Network | Mạng Nơ-ron Chú ý Đồ thị |
+| **GTA** | Generative Text Augmentation | Tăng cường Dữ liệu Văn bản bằng Mô hình Sinh |
+| **WLLB** | Weighted Label-Length-Based Augmentation | Tăng cường Dữ liệu Thích nghi theo Trọng số Độ dài và Nhãn |
+
+---
+
+# I. NHẬT KÝ THAY ĐỔI (RECORD OF CHANGES)
+
+*\*A - Thêm mới (Added), M - Chỉnh sửa (Modified), D - Xóa bỏ (Deleted)*
+
+| Ngày | Thao tác | Người thực hiện | Mô tả nội dung thay đổi |
+| :---: | :---: | :---: | :--- |
+| **10/02/2026** | A | Nhóm Nghiên cứu | Thiết lập cấu trúc báo cáo nền tảng, phạm vi nghiên cứu và ranh giới phân loại lý thuyết. |
+| **18/02/2026** | M | Nhóm Nghiên cứu | Tổng hợp các phát hiện thực nghiệm qua 10 nghiên cứu cốt lõi và xây dựng ma trận đối sánh phương pháp. |
+| **24/02/2026** | A | Nhóm Nghiên cứu | Xây dựng phân tích Fit–Gap, hình thức hóa 3 câu hỏi nghiên cứu (RQ1–RQ3) và các giả thuyết thực nghiệm định hướng. |
+| **28/02/2026** | M | Nhóm Nghiên cứu | Hoàn thiện diễn giải bằng văn xuôi cho các chỉ số đánh giá và chuẩn hóa danh mục tài liệu tham khảo IEEE. |
+
+---
+
+# II. TỔNG QUAN TÀI LIỆU NGHIÊN CỨU (LITERATURE REVIEW)
+
+## 1. Giới thiệu về Tổng quan Tài liệu (Introduction to the Literature Review)
+
+Trong kỹ nghệ phần mềm hiện đại, việc khơi gợi và phân tích tài liệu đặc tả yêu cầu cấu thành giai đoạn nền tảng quyết định sự thành bại của toàn bộ dự án. Về mặt truyền thống, việc kiểm tra tài liệu Đặc tả Yêu cầu Phần mềm (SRS) chủ yếu phụ thuộc vào quy trình rà soát thủ công của các nhà phân tích nghiệp vụ và kỹ sư phần mềm, một phương thức đòi hỏi nhiều thời gian, dễ chịu tác động từ diễn giải chủ quan và khó duy trì đối với các hệ thống quy mô lớn [11]. Những bước tiến gần đây trong học sâu và Xử lý Ngôn ngữ Tự nhiên (NLP) mở ra tiềm năng đáng kể trong việc tự động hóa quá trình phân loại câu yêu cầu, chuyển đổi các phát biểu văn bản phi cấu trúc thành các cấu trúc ngữ nghĩa chuẩn hóa nhằm hỗ trợ công tác kiểm thử, truy vết yêu cầu và thiết kế kiến trúc hệ thống ở các giai đoạn tiếp theo [3], [11].
+
+Phạm vi của bản tổng quan tài liệu này tập trung tổng hợp các nghiên cứu thực nghiệm đã qua phản biện bình duyệt được xuất bản trong giai đoạn 2022–2026 về bài toán phân loại yêu cầu phần mềm tự động. Khảo sát tập trung cụ thể vào các khung phân loại đa nhãn và phân cấp được thực nghiệm trên các bộ dữ liệu đối sánh công khai (như PROMISE và Hồ sơ Bệnh án Điện tử - EHR), các tài liệu đặc tả chuyên ngành và các tập đánh giá của người dùng [1], [3], [5]. Thêm vào đó, xuất phát từ nhận thức rằng các tài liệu SRS thực tế luôn bao hàm các chính sách tổ chức đan xen với các hành vi chức năng, báo cáo kết hợp khảo sát các công trình nền tảng về phân loại Quy tắc Nghiệp vụ (Business Rules - BR) tự động [9], [10] cùng các tiêu chuẩn quốc tế và tài liệu giáo khoa kinh điển trong kỹ nghệ phần mềm [11]–[13].
+
+Mục tiêu chính của báo cáo là xem xét và đánh giá có phản biện hiện trạng công nghệ trên các khía cạnh biểu diễn ngữ nghĩa, cơ chế tối ưu hóa và phương pháp luận thực nghiệm. Thông qua việc so sánh đối chứng chặt chẽ các công trình đi trước, báo cáo nhận diện những điểm yếu phương pháp luận trong các quy trình đánh giá hiện hành—đặc biệt là nguy cơ rò rỉ dữ liệu khi chia tách ngẫu nhiên—đồng thời làm rõ sự cần thiết của việc tích hợp đồng thời yêu cầu chức năng, thuộc tính chất lượng và quy tắc nghiệp vụ trong một khung phân cấp thống nhất [3], [11].
+
+Bố cục của báo cáo được tổ chức như sau. Phần 2 thiết lập các nền tảng khái niệm, hình thức hóa bài toán phân loại và phân tích các thách thức kỹ thuật trong không gian bài toán thực tế. Phần 3 rà soát bức tranh công nghệ hiện hữu, phân tách độc lập giữa các nghiên cứu phân loại yêu cầu phần mềm truyền thống và các nghiên cứu quy tắc nghiệp vụ biệt lập, tổng hợp các chiến lược phương pháp qua ma trận so sánh mười nghiên cứu điển hình và phân tích hệ thống chỉ số đánh giá bằng văn xuôi khoa học. Phần 4 cung cấp phân tích Fit–Gap làm cơ sở trực tiếp hình thành ba câu hỏi nghiên cứu cùng các giả thuyết thực nghiệm. Cuối cùng, Phần 5 tóm lược các kết luận chính, nêu bật các đóng góp dự kiến và xác định ranh giới giá trị của nghiên cứu đề xuất.
+
+---
+
+## 2. Cơ sở Khái niệm và Thách thức Miền Bài toán (Conceptual Foundations and Domain Challenges)
+
+### 2.1 Cơ sở Khái niệm & Các Lý thuyết Cốt lõi (Conceptual Foundations & Core Theories)
+
+Bài toán phân loại yêu cầu tự động nằm tại giao điểm giữa Kỹ nghệ Yêu cầu (Requirements Engineering - RE) và Xử lý Ngôn ngữ Tự nhiên ngữ cảnh. Trong miền nghiên cứu này, đơn vị phân tích cơ bản là câu phát biểu yêu cầu được trích xuất từ các tài liệu đặc tả bằng ngôn ngữ tự nhiên. Việc thiết lập nền tảng lý thuyết đòi hỏi sự chuẩn hóa tường minh về các loại tài liệu, không gian nhãn phân loại và các phương pháp biểu diễn ngữ nghĩa trong phân tích tài liệu đặc tả [11].
+
+Dựa trên khung lý thuyết nền tảng do Karl Wiegers và Joy Beatty [11] xây dựng, các phát biểu trong tài liệu SRS phản ánh nhiều cấp độ trừu tượng khác nhau của các bên liên quan. Trong một tài liệu SRS hoàn chỉnh, tồn tại đồng thời ba nhóm phát biểu chủ đạo. Thứ nhất, Yêu cầu Chức năng (Functional Requirements - FR) mô tả các hành vi, dịch vụ và năng lực phần mềm mà hệ thống bắt buộc phải thực thi khi xuất hiện các điều kiện kích hoạt cụ thể. Thứ hai, Yêu cầu Phi chức năng (Non-Functional Requirements - NFR), hay còn gọi là các Thuộc tính Chất lượng, định hình các tiêu chuẩn vận hành và ràng buộc hành vi, chẳng hạn như an toàn bảo mật, hiệu năng, độ tin cậy và tính tiện dụng, chi phối mức độ hoàn thiện của các chức năng hệ thống. Thứ ba, Quy tắc Nghiệp vụ (Business Rules - BR) đại diện cho các phát biểu có thẩm quyền của tổ chức nhằm định nghĩa hoặc áp đặt ràng buộc lên các khía cạnh kinh doanh, thiết lập cấu trúc tổ chức hoặc định hướng hành vi của doanh nghiệp [11]. Khác với yêu cầu phần mềm, quy tắc nghiệp vụ tồn tại độc lập với bất kỳ ứng dụng phần mềm nào; tuy nhiên, chúng đóng vai trò là căn cứ thẩm quyền và nguồn gốc phát sinh chi phối các yêu cầu chức năng cũng như áp đặt ràng buộc lên các thuộc tính chất lượng. Wiegers và Beatty [11] phân chia quy tắc nghiệp vụ thành năm nhóm cấu trúc hình thức: Sự thật (Facts - các khẳng định cấu trúc về các thực thể nghiệp vụ), Ràng buộc (Constraints - các giới hạn áp đặt lên hành động hoặc trạng thái dữ liệu), Kích hoạt Hành động (Action Enablers - các điều kiện làm phát sinh thao tác cụ thể), Suy luận (Inferences - các kết luận logic rút ra từ các tiền đề sẵn có), và Tính toán (Computations - các công thức toán học và thuật toán tài chính nghiệp vụ). Việc tách rời hoặc bỏ qua quy tắc nghiệp vụ trong các quy trình phân loại yêu cầu sẽ tạo ra khoảng cách kỳ vọng, dẫn đến nguy cơ sai lệch tài liệu khi lập trình viên triển khai chức năng mà không nắm được các chính sách nghiệp vụ làm nền tảng cho chức năng đó [11].
+
+Nhằm cấu trúc hóa các danh mục yêu cầu một cách có hệ thống, kỹ nghệ phần mềm dựa vào các tiêu chuẩn quốc tế đã được công nhận rộng rãi. Tiêu chuẩn ISO/IEC/IEEE 29148:2018 [12] cung cấp khung phân loại chuẩn cho các yêu cầu chức năng, định hình các cấu trúc hành vi qua sáu miền hoạt động bao gồm năng lực hệ thống, chức năng giao diện, chức năng vận hành/chế độ, quản lý thông tin, năng lực kiểm chứng và duy trì vòng đời. Đồng thời, tiêu chuẩn ISO/IEC 25010:2011 [13] cung cấp mô hình chất lượng sản phẩm chuẩn cho các yêu cầu phi chức năng, phân rã chất lượng phần mềm thành tám đặc tính chính—chẳng hạn như Tính phù hợp chức năng, Hiệu quả vận hành, Tính tiện dụng, Độ tin cậy, An toàn bảo mật và Khả năng bảo trì—cùng 31 đặc tính con chi tiết. Trong phạm vi báo cáo này, các tiêu chuẩn quốc tế trên được sử dụng thuần túy với vai trò là hệ thống phân loại tham chiếu chuẩn mực để xác định các nhãn thuộc nhánh chức năng và chất lượng, mang lại tính khách quan cho cấu trúc phân loại [3], [12], [13].
+
+Trong các tài liệu phần mềm thực tế, một câu yêu cầu thường đề cập đến nhiều khía cạnh cùng lúc, đòi hỏi bài toán phải được thiết lập dưới dạng phân loại đa nhãn có phân cấp. Về mặt toán học, xét câu phát biểu đầu vào và một cấu trúc phân loại có cấu trúc đồ thị cây có gốc, trong đó các nhãn phân loại được phân bố qua nhiều tầng độ sâu từ tổng quát đến chi tiết, và các nhánh cây đại diện cho mối quan hệ cha-con. Nhiệm vụ của mô hình là học hàm ánh xạ dự đoán vector nhị phân đa nhãn cho câu phát biểu đó. Một nguyên tắc cốt lõi của bài toán phân cấp là kết quả dự đoán phải thỏa mãn Ràng buộc Nhất quán Tổ tiên (Ancestor Consistency Constraint), hay còn gọi là Quy tắc Đường dẫn Đúng (True Path Rule). Nguyên tắc này quy định rằng một câu phát biểu chỉ có thể được gán một nhãn con chi tiết nếu như toàn bộ các nhãn tổ tiên dọc theo nhánh phân cấp của nhãn con đó cũng được gán đồng thời cho câu phát biểu đó. Một dự đoán vi phạm nguyên tắc này sẽ tạo ra cấu trúc ngữ nghĩa mâu thuẫn, chẳng hạn như việc gán nhãn chi tiết về Bảo mật Dữ liệu nhưng ở tầng cha lại không được nhận diện là nhóm An toàn Bảo mật [3].
+
+Phương pháp biểu diễn ngữ nghĩa của các câu yêu cầu đã trải qua các bước chuyển dịch công nghệ rõ rệt. Các phương pháp ban đầu sử dụng biểu diễn tần suất từ ngữ thống kê như TF-IDF và OkapiBM25, ánh xạ văn bản thành các vector thưa dựa trên sự xuất hiện của từ vựng [4]. Mặc dù có ưu thế về tốc độ xử lý, các phương pháp thống kê dễ bị ảnh hưởng bởi hiện tượng lệch từ vựng và không thể hiện được tính tương đương ngữ nghĩa. Các hướng tiếp cận hiện đại chuyển sang khai thác các mô hình ngôn ngữ Transformer tiền huấn luyện như BERT, RoBERTa và Sentence-BERT [3], [6], [8]. Nhờ cơ chế chú ý tự thân đa đầu (multi-head self-attention), Sentence-BERT (`all-mpnet-base-v2`) có khả năng ánh xạ toàn bộ câu yêu cầu vào không gian vector liên tục dày đặc, hỗ trợ nắm bắt ngữ cảnh, từ đồng nghĩa và các mối quan hệ ngữ nghĩa xa giữa các tài liệu phần mềm thuộc các lĩnh vực khác nhau, tạo tiền đề vững chắc cho việc học biểu diễn trong bài toán phân loại phân cấp [3].
+
+---
+
+### 2.2 Không gian Bài toán & Thách thức Miền Nghiên cứu (Problem Space & Domain Challenges)
+
+#### 2.2.1 Không gian Bài toán (Problem Space)
+
+Trong môi trường phát triển phần mềm công nghiệp cũng như các đồ án tốt nghiệp đại học, tài liệu SRS đóng vai trò là hợp đồng kỹ thuật trung tâm kết nối các bên liên quan, kiến trúc sư hệ thống và đội ngũ lập trình [11]. Trong thực tế, các tài liệu SRS thường có dung lượng lớn, kéo dài hàng chục đến hàng trăm trang và được viết bằng ngôn ngữ tự nhiên không ràng buộc. Thay vì chứa các câu văn tách biệt gọn gàng, tài liệu thực tế thể hiện bức tranh phức tạp nơi các mô tả chức năng, ràng buộc chất lượng nghiêm ngặt và quy tắc nghiệp vụ đan xen chặt chẽ với nhau.
+
+Khi đưa vào ứng dụng thực tế, một công cụ phân loại yêu cầu tự động luôn được kỳ vọng sẽ xử lý các dự án phần mềm hoàn toàn mới. Khi một tổ chức phần mềm tiếp nhận tài liệu đặc tả từ một đối tác mới hoặc triển khai một hệ thống trong lĩnh vực mới, mô hình phân loại phải phân tích các câu văn do những đội ngũ kỹ sư xa lạ chấp bút, mang theo hệ thống thuật ngữ chuyên ngành riêng, thực thể nghiệp vụ riêng và phong cách hành văn đặc thù. Giá trị thực tiễn của một mô hình phân loại do đó phụ thuộc chủ yếu vào khả năng khái quát hóa xuyên biên giới dự án, thay vì chỉ dự đoán nội suy giữa các câu văn trong cùng một tài liệu quen thuộc.
+
+Tồn tại một khoảng cách đáng kể giữa điều kiện ứng dụng thực tế và môi trường đánh giá học thuật phổ biến hiện nay. Trong khi thực tế đòi hỏi khả năng khái quát hóa bền vững trên các tài liệu đa dự án chứa đồng thời cả yêu cầu kỹ thuật và quy tắc nghiệp vụ, các bộ dữ liệu thực nghiệm học thuật lại chủ yếu đánh giá mô hình trên các tập dữ liệu đơn lẻ hoặc các tập dữ liệu đã qua sàng lọc nhân tạo để loại bỏ quy tắc nghiệp vụ. Sự mâu thuẫn này tạo ra một không gian bài toán đầy thách thức: phát triển và kiểm chứng các mô hình tính toán có khả năng thực hiện phân loại phân cấp–đa nhãn đáng tin cậy trên các câu đặc tả SRS toàn diện thuộc các dự án phần mềm độc lập chưa từng xuất hiện trong quá trình huấn luyện.
+
+#### 2.2.2 Thách thức Miền Nghiên cứu (Domain Challenges)
+
+Xuất phát từ không gian bài toán nêu trên, có thể phân định rõ ràng giữa các rào cản xuất phát từ bối cảnh ứng dụng thực tế mới và các thách thức kỹ thuật nội tại vốn có của bài toán phân loại phân cấp.
+
+Thách thức trung tâm liên quan trực tiếp đến khả năng tổng quát hóa là sự dịch chuyển phân phối ở cấp độ dự án và nguy cơ đánh giá quá lạc quan khi chia dữ liệu ngẫu nhiên. Mỗi dự án phần mềm mang một phân phối từ vựng đặc thù, thể hiện qua các thuật ngữ chuyên ngành riêng, tên thực thể riêng và cấu trúc câu mẫu lặp lại. Khi các nghiên cứu thực nghiệm chia tách dữ liệu ngẫu nhiên hoặc kiểm thử chéo phân tầng ngẫu nhiên, các câu văn trích xuất từ cùng một tài liệu dự án xuất hiện đồng thời ở cả tập huấn luyện và tập kiểm thử. Điều này tạo điều kiện cho mô hình ghi nhớ các đặc trưng từ vựng cục bộ của dự án thay vì học được các mẫu ngữ nghĩa trừu tượng đại diện cho từng loại yêu cầu. Hệ quả là kết quả đánh giá theo cách chia ngẫu nhiên thường tạo ra độ chính xác cao ảo, che giấu mức độ suy giảm hiệu năng khi mô hình phải đối mặt với sự dịch chuyển thực tế giữa các dự án độc lập [1], [3].
+
+Thách thức mới thứ hai xuất phát từ phạm vi tài liệu thực tế là sự phân mảnh của hệ thống phân loại và sự cô lập kéo dài của quy tắc nghiệp vụ. Hiện tượng phân tách trong y văn kỹ nghệ yêu cầu tạo ra một rào cản lớn: các nghiên cứu phân loại yêu cầu chủ đạo chỉ tập trung vào yêu cầu chức năng và phi chức năng, coi quy tắc nghiệp vụ là dữ liệu ngoài phạm vi [3], [5], [6]. Ngược lại, các nghiên cứu chuyên sâu về quy tắc nghiệp vụ lại xử lý việc phân loại như một bài toán biệt lập trên các lược đồ riêng (như chuẩn Ross hoặc Witt) hoàn toàn tách rời khỏi tài liệu SRS [9], [10]. Do các tài liệu SRS thực tế luôn chứa một lượng lớn chính sách nghiệp vụ chi phối hoạt động hệ thống, các mô hình hiện tại không thể xử lý tài liệu nguyên bản mà không gặp phải tình trạng gán nhãn sai quy tắc nghiệp vụ vào các nhóm chức năng hoặc bỏ sót chúng hoàn toàn.
+
+Bên cạnh hai rào cản triển khai nêu trên, bài toán phân cấp còn chứa đựng các thách thức kỹ thuật nội tại vốn có, mà trong nghiên cứu này chúng được đưa vào đánh giá sâu hơn dưới tác động của sự dịch chuyển dự án. Trước hết là thách thức vốn có về sự mất cân bằng dữ liệu đuôi dài và hiện tượng sụt giảm hiệu năng ở các tầng sâu. Trong các cây phân loại phân cấp, dữ liệu luôn thể hiện sự phân bổ mất cân bằng nghiêm trọng giữa các tầng độ sâu [3], [8]. Trong khi các lớp ở tầng gốc có hàng nghìn mẫu dữ liệu, các lớp lá chi tiết thường chỉ chiếm chưa đầy 0.5% tổng số mẫu. Khi mô hình đi sâu xuống các tầng phân cấp thấp hơn, ranh giới ngữ nghĩa giữa các lớp anh em bị thu hẹp đáng kể, dẫn đến tỷ lệ lỗi tăng cao và hiện tượng sụt giảm hiệu năng rõ rệt giữa tầng gốc và tầng lá; thách thức cố hữu này càng trở nên phức tạp hơn khi mô hình phải đối mặt với các từ vựng mới của một dự án chưa từng thấy [3].
+
+Thách thức kỹ thuật nội tại tiếp theo nằm ở sự đánh đổi trong việc thiết kế cơ chế giám sát phân tầng. Bản thân việc duy trì tính nhất quán tổ tiên vốn đã tạo ra sự đánh đổi kiến trúc: việc ép buộc dự đoán tầng con phụ thuộc tuần tự vào tầng cha có thể gây ra hiện tượng lan truyền sai số nếu tầng cha nhận diện sai, trong khi việc tối ưu hóa đồng thời tất cả các tầng lại phụ thuộc vào sự cân bằng mong manh của các trọng số phạt cấu trúc. Trong khuôn khổ nghiên cứu này, việc đánh giá thêm xem cơ chế giám sát nào sẽ duy trì được tính ổn định và khả năng chống chịu tốt hơn khi dữ liệu bị dịch chuyển liên dự án là một câu hỏi kỹ thuật quan trọng cần được làm sáng tỏ bằng thực nghiệm [3].
+
+---
+
+## 3. Các Công Trình Nghiên Cứu Hiện Hữu (Existing Research Work)
+
+Nhằm làm nổi bật hiện trạng phát triển độc lập và chưa có sự giao thoa trong y văn, phần này phân tách một cách tường minh việc xem xét bức tranh công nghệ, chiến lược tiếp cận và hệ thống đo lường thành hai nhánh nghiên cứu riêng biệt: nhánh các nghiên cứu phân loại yêu cầu phần mềm truyền thống (FR/NFR) và nhánh các nghiên cứu phân loại quy tắc nghiệp vụ độc lập (BR).
+
+### 3.1 Rà soát Bức tranh Công nghệ (Technology Landscape Review)
+
+#### A. Bức tranh Công nghệ trong Phân loại Yêu cầu Phần mềm Truyền thống (FR/NFR)
+
+Trong nhánh nghiên cứu phân loại yêu cầu phần mềm truyền thống, các công trình học thuật đã trải qua sự chuyển dịch qua ba thế hệ công nghệ chính. Thế hệ đầu tiên dựa trên các mạng nơ-ron hồi quy, tiêu biểu là công trình của AlDhafer và các cộng sự [5] ứng dụng mạng BiGRU đầu-cuối trên các vector nhúng từ và ký tự để phân loại yêu cầu trên tập PROMISE và EHR, hay công trình mở rộng sau đó [7] kết hợp BiGRU với tăng cường dữ liệu thích nghi. Mặc dù kiến trúc hồi quy gọn nhẹ và xử lý chuỗi tốt, chúng gặp hạn chế trong việc duy trì ngữ cảnh dài và dễ tổn thương trước sự thay đổi từ vựng giữa các dự án. Thế hệ thứ hai thể hiện qua khung MLR-predictor của Saleem và các cộng sự [4], kết hợp hàm trọng số thống kê OkapiBM25 nhằm chuẩn hóa độ dài câu với biến đổi Label Powerset và thuật toán tối ưu bầy đàn (PSO) để tối ưu Hồi quy Logistic, mang lại ưu thế tính toán nhanh nhưng vẫn bị giới hạn bởi sự xuất hiện cơ học của từ ngữ. Thế hệ thứ ba đánh dấu sự chiếm ưu thế của các mô hình Transformer ngữ cảnh: Wang và các cộng sự [8] kết hợp BERT với mạng TextCNN đa kênh để trích xuất n-gram cục bộ cho dữ liệu đuôi dài; Liu và các cộng sự [6] phát triển mô hình BERT-WBLTC kết hợp vector đại diện toàn cục với vector trung bình token; và Nguyen Van cùng Ahmed [3] thiết kế kiến trúc đa đầu phân cấp dựa trên Sentence-BERT (`all-mpnet-base-v2`) để ánh xạ câu yêu cầu vào không gian ngữ nghĩa dày đặc. Gần đây nhất, Luo và các cộng sự [1] giới thiệu khung TRCLASS ứng dụng mô hình ngôn ngữ lớn QwQ-32B để suy luận từng bước theo Cây Phân rã Yêu cầu (RDT), và Peng cùng các cộng sự [2] đề xuất KANFR-LT kết hợp WordNet với Mạng Chú ý Đồ thị (GAT), mở ra hướng suy luận theo đồ thị tri thức nhưng còn chịu rào cản lớn về chi phí tính toán và độ trễ suy luận.
+
+#### B. Bức tranh Công nghệ trong Phân loại Quy tắc Nghiệp vụ Độc lập (Business Rules)
+
+Hoàn toàn tách biệt khỏi dòng chảy phân loại yêu cầu phần mềm, các nghiên cứu về quy tắc nghiệp vụ tự động phát triển trong một không gian kỹ thuật độc lập với quy mô hạn chế hơn. Lafi và abdelQader [9] đại diện cho hướng tiếp cận máy học truyền thống, áp dụng kỹ thuật đếm từ kết hợp TF-IDF để biểu diễn văn bản và sử dụng Cây Quyết định (Decision Tree) nhằm phân loại quy tắc nghiệp vụ thành bốn nhóm theo lược đồ của Witt. Ở một cấp độ phức tạp hơn, Anish và các cộng sự [10] đã kết hợp kỹ thuật giám sát yếu dựa trên Snorkel Data Programming—sử dụng 14 hàm gán nhãn heuristic được xây dựng thủ công—để tự động gán nhãn cho kho dữ liệu quy tắc nghiệp vụ lớn, sau đó huấn luyện mô hình mạng Bi-LSTM kết hợp cơ chế chú ý và mô hình BERT tinh chỉnh nhằm phân loại quy tắc theo lược đồ bảy lớp của Ross. Điểm đặc trưng xuyên suốt của các công nghệ này là chúng chỉ tập trung bóc tách các đặc trưng ngữ pháp và cấu trúc điều kiện nội bộ của câu quy tắc nghiệp vụ, hoàn toàn không được thiết kế để phân định ranh giới giữa quy tắc nghiệp vụ với các câu đặc tả chức năng hay chất lượng của hệ thống phần mềm.
+
+---
+
+### 3.2 Các Chiến lược Phương pháp Tiếp cận trong Nghiên cứu Trước (Strategies or Approaches Applied in Previous Research)
+
+#### A. Chiến lược Tiếp cận trong Phân loại Yêu cầu Phần mềm (FR/NFR)
+
+Các nghiên cứu phân loại yêu cầu phần mềm tập trung giải quyết ba vấn đề phương pháp luận chính. Thứ nhất là chiến lược xử lý mất cân bằng nhãn và phân phối đuôi dài thông qua thiết kế hàm mất mát chuyên biệt: Liu và các cộng sự [6] áp dụng hàm Entropy Chéo Nhị phân có Trọng số (WBCE) để tăng gradient phạt cho lớp thiểu số; Wang và các cộng sự [8] sử dụng hàm Làm mịn Nhãn (LSBCELoss) nhằm giảm sự tự tin thái quá của mô hình; và Nguyen Van cùng Ahmed [3] tích hợp Focal Loss kết hợp tỷ lệ nghịch đảo tần suất lớp ở tầng lá. Thứ hai là chiến lược tăng cường dữ liệu ngữ nghĩa nhằm mở rộng không gian mẫu hiếm, bao gồm kỹ thuật dịch ngược hai chiều GTA của Wang và các cộng sự [8] và phương pháp WLLB của AlDhafer và các cộng sự [7] kết hợp RoBERTa thay thế từ đồng nghĩa theo trọng số độ dài. Thứ ba là chiến lược cân chỉnh ranh giới quyết định và cấu trúc giám sát phân cấp: Liu và các cộng sự [6] chỉ ra rằng việc tìm kiếm lưới để xác định ngưỡng quyết định độc lập theo nhãn (LTC) thay cho ngưỡng cố định; trong khi Nguyen Van và Ahmed [3] thực hiện đối sánh có hệ thống giữa hai cơ chế giám sát phân tầng—cơ chế Giám sát Tuần tự (Staged Supervision) áp dụng ép buộc giáo viên từ tầng cha và cơ chế Giám sát Đồng thời (Joint Supervision) tối ưu hóa toàn cục kèm hàm phạt vi phạm nhất quán.
+
+#### B. Chiến lược Tiếp cận trong Phân loại Quy tắc Nghiệp vụ (Business Rules)
+
+Khác với các chiến lược tối ưu hóa hàm mất mát và phân cấp của nhánh yêu cầu, các chiến lược trong nghiên cứu quy tắc nghiệp vụ tập trung chủ yếu vào việc giải quyết bài toán thiếu hụt dữ liệu gán nhãn chuẩn và ánh xạ cấu trúc logic. Nghiên cứu của Lafi và abdelQader [9] áp dụng quy trình học máy có giám sát đơn giản ở dạng nhãn phẳng đơn lớp, tập trung vào việc xác định các từ khóa hành động và chủ thể để phân định giữa các quy tắc định nghĩa, quy tắc dữ liệu và quy tắc hoạt động. Trong khi đó, Anish và các cộng sự [10] áp dụng chiến lược lập trình dữ liệu (Data Programming) hai giai đoạn: giai đoạn một dựa vào tri thức chuyên gia để viết các hàm heuristic nhận diện cấu trúc điều kiện (như các mệnh đề if-then, từ khóa ủy quyền, hoặc công thức toán học) nhằm tạo ra nhãn huấn luyện xác suất, và giai đoạn hai sử dụng dữ liệu gán nhãn yếu này để huấn luyện bộ phân loại học sâu. Toàn bộ các chiến lược này thuần túy phục vụ việc phân loại nội bộ giữa các loại quy tắc nghiệp vụ với nhau, hoàn toàn không được tích hợp vào các chiến lược phân tầng hay xử lý đa nhãn chung của tài liệu SRS.
+
+Bảng 1 cung cấp ma trận phân tích đối sánh chi tiết, được phân chia rõ rệt thành hai nhóm nghiên cứu nhằm phản ánh tính chất phân mảnh của y văn hiện hữu.
+
+---
+
+#### Bảng 1: Ma trận Phân tích Đối sánh các Nghiên cứu Phân loại Yêu cầu và Quy tắc Nghiệp vụ
+
+| Nhóm & Mã Nghiên cứu | Phương pháp & Kiến trúc Kỹ thuật | Kết quả Thực nghiệm Công bố | Điểm mạnh Phương pháp luận | Hạn chế Ghi nhận |
+| :--- | :--- | :--- | :--- | :--- |
+| **Nhóm I: Phân loại Yêu cầu Phần mềm (FR/NFR)** | | | | |
+| **P11: AlDhafer et al. (2022) [5]** | Mạng BiGRU cấp từ và ký tự huấn luyện đầu-cuối với Binary Cross-Entropy dưới kiểm thử chéo 10-fold. | PROMISE Binary F1 = 0.94; PROMISE 15 nhãn Macro-F1 = 0.44; EHR 15 nhãn Macro-F1 = 0.60. | Loại bỏ việc trích xuất đặc trưng thủ công; đánh giá hiệu quả thực nghiệm của mô hình hồi quy trên tập dữ liệu y tế và học thuật. | Phân loại nhãn phẳng; không cô lập dữ liệu theo dự án; hiệu năng sụt giảm nghiêm trọng ở các lớp hiếm (Fault Tolerance, Legal). |
+| **P13: Saleem et al. (2024) [4]** | Biểu diễn OkapiBM25 kết hợp biến đổi Label Powerset và Hồi quy Logistic tinh chỉnh bằng Tối ưu hóa Bầy đàn (PSO). | PROMISE Đa nhãn Macro-F1 = 0.570; EHR Đa lớp Macro-F1 = 0.645; App Reviews F1 = 0.744. | Chi phí tính toán thấp; nắm bắt tương quan giữa các tổ hợp nhãn; điều chỉnh hiệu quả độ lệch do độ dài câu văn. | Giới hạn ở sự xuất hiện cơ học của từ ngữ; không nắm bắt được ngữ cảnh sâu; thiếu cấu trúc mô hình hóa phân cấp. |
+| **P22: Wang et al. (2025) [8]** | Nhúng ngữ cảnh BERT kết hợp mạng TextCNN đa kênh; huấn luyện bằng LSBCELoss và tăng cường dữ liệu dịch ngược GTA. | EMSE Reviews Macro-F1 = 0.78 (Usability 0.70, Support 0.81, Reliability 0.69, Performance 0.94). | Giảm thiểu hiệu quả tác động của phân phối đuôi dài; kỹ thuật dịch ngược mở rộng từ vựng an toàn. | Chỉ đánh giá trên tập đánh giá ứng dụng di động; giới hạn ở 4 lớp phẳng; thiếu kiểm chứng trên tài liệu đặc tả SRS công nghiệp. |
+| **P01: Luo et al. (2025) [1]** | Khung TRCLASS: trích xuất Cây RDT, truy xuất lai BM25 + dense, và suy luận theo ngữ cảnh bằng QwQ-32B qua tìm kiếm BFS. | HIERAREQ Example-F1 = 79.41%, MRR = 76.90%; EHR Example-F1 = 78.30%; L1 F1 = 96.1%, L4 F1 = 39.8%. | Suy luận phân cấp đa nhãn không cần fine-tune trọng số; duy trì kết quả ổn định dưới kiểm tra độ nhạy Leave-One-Project-Out. | Chi phí tính toán và độ trễ token cao; tập dữ liệu hàng không nội bộ không công khai; F1 giảm mạnh ở tầng lá Level 4. |
+| **P19: AlDhafer et al. (2026) [7]** | Tăng cường dữ liệu WLLB kết hợp mô hình RoBERTa thay thế từ ngữ, từ điển miền chuyên dụng và mạng phân loại BiGRU. | PROMISE 10 lớp Macro-F1 = 0.81 (gốc 0.77); PROMISE Đa nhãn F1 = 0.841; EHR Đa nhãn Macro-F1 = 0.61. | Giải quyết đồng thời mất cân bằng nhãn và độ lệch độ dài; cải thiện điểm F1 của các lớp hiếm hơn 6 điểm phần trăm. | Dựa vào các ngưỡng lọc cosine heuristic cố định; chỉ thực nghiệm trên tập sinh viên và y tế dạng nhãn phẳng không có ranh giới dự án. |
+| **P14: Liu et al. (2026) [6]** | BERT-WBLTC: Nối vector [CLS] với vector trung bình token; tối ưu bằng Weighted BCE và Hiệu chỉnh Ngưỡng Độc lập (LTC). | EHR 15 lớp Macro-Precision = 81.66%, Macro-Recall = 77.26%, Macro-F1 = 78.48% (tăng +6.60% so với không hiệu chỉnh). | Chỉ ra rằng việc xác định ngưỡng độc lập theo nhãn vượt trội rõ rệt so với ngưỡng cố định 0.5 trên dữ liệu mất cân bằng. | Việc hiệu chỉnh ngưỡng được thực hiện trên tập kiểm định cùng phân phối; chưa kiểm tra độ ổn định dưới sự dịch chuyển dự án. |
+| **P10: Nguyen Van & Ahmed (2026) [3]** | Kiến trúc đa đầu phân cấp dựa trên Sentence-BERT (`all-mpnet-base-v2`); so sánh thực nghiệm Staged vs. Joint supervision. | Level 1 Macro-F1 ~ 0.90; Level 2 ~ 0.71; Level 3 ~ 0.52-0.55; Độ sụt giảm Delta = 0.357 (Staged) vs. 0.380 (Joint). | Thiết kế thực nghiệm giai thừa trên 30 seeds; hình thức hóa chỉ số suy giảm tầng sâu; kiểm chứng tính nhất quán tổ tiên. | Chỉ khảo sát dịch chuyển dữ liệu dựa trên độ dài từ vựng; mô hình huấn luyện trên tập gộp thiếu sự cô lập giữa các dự án. |
+| **P04: Peng et al. (2026) [2]** *(Nghiên cứu bổ trợ)* | KANFR-LT: Kết nối WordNet với các lớp NFR; ứng dụng Mạng Chú ý Đồ thị (GAT) để suy luận ngữ nghĩa kết hợp văn bản. | EMSE Reviews Macro-Precision = 0.89, Macro-Recall = 0.79, Macro-F1 = 0.79, Hamming Score = 0.89. | Kết hợp đồ thị tri thức từ vựng bên ngoài với mạng chú ý đồ thị nhằm hỗ trợ suy luận NFR phân phối đuôi dài. | Không báo cáo chiến lược chia tách dữ liệu (loại trừ khỏi ma trận định lượng); chỉ đánh giá trên đánh giá ứng dụng di động. |
+| **Nhóm II: Phân loại Quy tắc Nghiệp vụ (BR)** | | | | |
+| **BR-1: Lafi & abdelQader (2023) [9]** | Phân loại quy tắc nghiệp vụ tự động sử dụng CountVectorizer + TF-IDF kết hợp mô hình DecisionTreeClassifier. | Lược đồ Witt 4 lớp: Weighted Accuracy = 0.81, Weighted Recall = 0.85, Weighted F1 = 0.85, Macro-F1 = 0.69. | Nghiên cứu bước đầu đánh giá tiềm năng của việc phân loại quy tắc nghiệp vụ theo lược đồ cấu trúc của Witt. | Tập dữ liệu rất nhỏ (118 quy tắc từ sách giáo khoa); mô hình đơn giản; hoàn toàn tách rời khỏi các nghiên cứu yêu cầu chung. |
+| **BR-2: Anish et al. (2022) [10]** | Giám sát yếu bằng Snorkel Data Programming (14 hàm gán nhãn heuristic) kết hợp mạng Bi-LSTM Attention và BERT. | Kho dữ liệu PBRR (5.927 quy tắc) Bi-LSTM Weighted F1 = 0.69 (tốt hơn BERT); Fact F1 = 0.88, Condition F1 = 0.83. | Gán nhãn quy mô lớn có lập trình từ tài liệu SRS thương mại; đánh giá trên tập kiểm thử công nghiệp độc lập (1.256 quy tắc). | Các luật heuristic đòi hỏi chuyên gia xây dựng thủ công; quy tắc nghiệp vụ bị xử lý hoàn toàn tách biệt khỏi yêu cầu phần mềm. |
+
+---
+
+### 3.3 Các Chỉ Số Đánh Giá trong Nghiên Cứu Trước (Evaluation Metrics from Previous Work)
+
+#### A. Các Chỉ số Đánh giá trong Phân loại Yêu cầu Phần mềm (FR/NFR)
+
+Trong nhánh nghiên cứu phân loại yêu cầu phần mềm, hệ thống đo lường được thiết kế để phản ánh cả tính chính xác cục bộ lẫn cấu trúc phân cấp. Thước đo trung tâm phổ biến nhất là chỉ số F1 tính trung bình vĩ mô (Macro-averaged F1), được xác định bằng trung bình cộng không trọng số của điểm F1 trên từng lớp nhãn độc lập. Điểm F1 của mỗi lớp là trung bình điều hòa giữa độ chính xác (tỷ lệ các dự đoán gán nhãn là đúng thực tế) và độ bao phủ (tỷ lệ các mẫu thực tế của nhãn được mô hình tìm thấy). Việc lấy trung bình không trọng số của Macro-F1 đóng vai trò quyết định trong việc phát hiện xem mô hình có bỏ rơi các lớp thiểu số hay không, bởi vì mọi lớp nhãn đều đóng góp giá trị như nhau vào kết quả cuối cùng bất kể số lượng mẫu nhiều hay ít. Ngược lại, chỉ số F1 tính trung bình vi mô (Micro-averaged F1) tổng hợp toàn bộ các trường hợp đúng và sai trên phạm vi toàn cục của tất cả các lớp; do đó, Micro-F1 phản ánh độ chính xác tổng thể nhưng dễ bị che mờ bởi kết quả của các lớp chiếm đa số mẫu.
+
+Đối với việc đánh giá lỗi gán nhãn trên toàn bộ không gian đa nhãn, các nghiên cứu sử dụng chỉ số Tổn thất Hamming (Hamming Loss), biểu thị tỷ lệ phần trăm các cặp nhãn bị dự đoán sai—bao gồm cả việc dự đoán thừa nhãn sai và bỏ sót nhãn đúng—trên tổng số tất cả các khả năng gán nhãn có thể có của tập dữ liệu. Ngoài ra, chỉ số Thứ hạng Nghịch đảo Trung bình (MRR) được áp dụng trong các nghiên cứu suy luận nhằm đo lường vị trí xuất hiện của nhãn đúng đầu tiên trong danh sách các xác suất dự đoán của mô hình.
+
+Đặc biệt, để đánh giá mức độ ổn định của mô hình khi di chuyển qua các tầng phân cấp, nghiên cứu của Nguyen Van và Ahmed [3] đã thiết lập chỉ số Suy giảm Tầng sâu (Depth Degradation), ký hiệu là Delta. Chỉ số này được tính bằng mức chênh lệch số học đơn giản khi lấy điểm Macro-F1 ở tầng gốc trừ đi điểm Macro-F1 ở tầng lá chi tiết nhất. Giá trị Delta càng nhỏ thể hiện mô hình kiểm soát tốt hiện tượng lan truyền sai số và duy trì được độ ổn định ngữ nghĩa khi đi sâu vào cây phân loại. Bên cạnh các phép đo điểm số, các nghiên cứu chặt chẽ còn thực hiện kiểm định ý nghĩa thống kê phi tham số Wilcoxon signed-rank test kết hợp hiệu chỉnh Holm-Bonferroni qua nhiều lần chạy lặp lại để kiểm định mức độ ý nghĩa thống kê của sự vượt trội giữa các giải thuật thực chất ở mức ý nghĩa 0.05.
+
+#### B. Các Chỉ số Đánh giá trong Phân loại Quy tắc Nghiệp vụ (Business Rules)
+
+Trong nhánh nghiên cứu quy tắc nghiệp vụ độc lập, do bài toán chủ yếu được thiết lập dưới dạng phân loại đơn nhãn đa lớp (single-label multi-class), hệ thống chỉ số đo lường tập trung vào độ chính xác phân loại tổng thể và điểm F1 có tính trọng số. Cả hai nghiên cứu của Lafi và abdelQader [9] cũng như Anish và các cộng sự [10] đều sử dụng chỉ số F1 có gán trọng số (Weighted F1) làm thước đo chính. Chỉ số này tính điểm F1 cho từng loại quy tắc (như quy tắc ràng buộc, điều kiện, hay tính toán), sau đó lấy trung bình cộng có nhân với tỷ trọng số lượng mẫu thực tế của từng loại quy tắc trong tập dữ liệu. Mặc dù Weighted F1 phản ánh sát độ chính xác của tập dữ liệu quy tắc hiện có, nó có xu hướng giảm nhẹ sự ảnh hưởng của các loại quy tắc hiếm gặp. Điểm đáng lưu ý là hoàn toàn không có bất kỳ chỉ số nào trong nhánh nghiên cứu này đo lường tính tương thích cấu trúc hay tỷ lệ nhầm lẫn giữa quy tắc nghiệp vụ với các câu yêu cầu chức năng hoặc phi chức năng của hệ thống phần mềm.
+
+---
+
+## 4. Phân Tích Phù Hợp – Khoảng Trống (Fit–Gap Analysis)
+
+Các nghiên cứu trước đây đã đạt được những kết quả thực nghiệm đáng ghi nhận trong bài toán tự động phân loại yêu cầu phần mềm. Thứ nhất, các mô hình ngôn ngữ ngữ cảnh dựa trên Transformer (như BERT, RoBERTa và Sentence-BERT) đã thể hiện khả năng vượt trội so với các phương pháp túi từ cổ điển và vector tĩnh trong việc nắm bắt các sắc thái ngữ nghĩa của câu đặc tả [3], [6], [8]. Thứ hai, trên các bộ dữ liệu phẳng như PROMISE và EHR, các mô hình thường xuyên đạt điểm Macro-F1 cao cho bài toán nhị phân FR/NFR và phân loại đa lớp NFR [4], [6]. Thứ ba, các hàm mất mát chuyên biệt và cơ chế hiệu chỉnh ngưỡng độc lập đã thể hiện sự phù hợp trong việc hỗ trợ nhận diện các lớp thiểu số trên tập kiểm định [6], [8]. Cuối cùng, các công trình riêng lẻ đã cho thấy các quy tắc nghiệp vụ bằng ngôn ngữ tự nhiên có thể được trích xuất và phân loại vào các nhóm logic hình thức bằng các mô hình học sâu có giám sát [9], [10].
+
+Dù đạt được những thành tựu trên, quá trình phân tích tổng hợp chỉ ra hai khoảng trống phương pháp luận cốt lõi hạn chế khả năng ứng dụng thực tế của các mô hình hiện tại. Khoảng trống lớn thứ nhất là sự thiếu vắng đánh giá có hệ thống theo phương thức chia tách liên dự án (Project-Disjoint Split) và vấn đề đánh giá quá lạc quan đi kèm. Hầu hết các nghiên cứu đã công bố đều dựa vào việc chia ngẫu nhiên hoặc kiểm thử chéo ngẫu nhiên [4]–[8]. Như đã phân tích trong không gian bài toán, cách chia ngẫu nhiên khiến các câu yêu cầu từ cùng một tài liệu SRS xuất hiện đồng thời ở cả tập huấn luyện và tập kiểm thử. Các từ vựng đặc thù, tên thực thể kiến trúc và quy ước hành văn của dự án bị rò rỉ qua các tập dữ liệu, tạo ra các ước lượng hiệu năng lạc quan nhân tạo. Mặc dù Luo và các cộng sự [1] đã thực hiện phân tích độ nhạy Leave-One-Project-Out trên tập dữ liệu hàng không nội bộ, và Nguyen Van cùng Ahmed [3] đã khảo sát sự dịch chuyển theo độ dài câu, y văn hiện tại vẫn thiếu một nghiên cứu đối sánh đa dự án đánh giá bài toán phân cấp–đa nhãn dưới sự cô lập hoàn toàn giữa các dự án. Khoảng trống lớn thứ hai là sự thiếu vắng một bộ đối sánh và cây phân loại thống nhất tích hợp đồng thời Yêu cầu Chức năng, Thuộc tính Chất lượng và Quy tắc Nghiệp vụ. Y văn hiện nay vẫn tồn tại sự chia cắt rõ rệt: các nghiên cứu yêu cầu phần mềm chỉ tập trung vào FR và NFR mà bỏ qua BR [1], [3]–[8], trong khi các nghiên cứu về quy tắc nghiệp vụ lại phát triển độc lập trên các lược đồ riêng biệt hoàn toàn tách rời khỏi tài liệu SRS [9], [10]. Chưa có công trình nào cung cấp một cây phân loại phân cấp thống nhất hoặc một tập dữ liệu thực nghiệm tích hợp cả ba nhóm phát biểu trên trong cùng một mô hình phân loại đa nhãn được kiểm chứng trên các dự án phần mềm độc lập có định danh Project ID rõ ràng.
+
+Nhằm trực tiếp giải quyết các khoảng trống đã nhận diện, nghiên cứu này hình thức hóa ba Câu hỏi Nghiên cứu (Research Questions - RQs) cùng các giả thuyết thực nghiệm liên quan. 
+
+Câu hỏi Nghiên cứu 1 (RQ1 - Confirmatory) đặt ra vấn đề: *Chiến lược chia tách dữ liệu ảnh hưởng như thế nào đến hiệu năng phân loại của mô hình phân cấp–đa nhãn qua các tầng của taxonomy?* Để đo lường tác động thực nghiệm của hiện tượng rò rỉ dữ liệu cùng dự án, RQ1 so sánh ba chiến lược phân chia: Chia Ngẫu nhiên (Random Split - đường cơ sở cùng phân phối), Chia theo Nhóm Độ dài (Length-Grouped Split - dịch chuyển độ phức tạp cú pháp), và Chia Tách biệt Dự án (Project-Disjoint Split - dịch chuyển thực tế giữa các dự án). Hai giả thuyết hình thức được thiết lập: Giả thuyết H1a cho rằng hiệu năng Macro-F1 dưới cách chia project-disjoint sẽ thấp hơn đáng kể so với cách chia ngẫu nhiên do loại bỏ sự rò rỉ từ vựng giữa các tập dữ liệu; Giả thuyết H1b cho rằng mức độ suy giảm hiệu năng do chia project-disjoint gây ra sẽ trầm trọng hơn ở các tầng phân loại sâu của taxonomy.
+
+Câu hỏi Nghiên cứu 2 (RQ2 - Confirmatory) đặt ra vấn đề: *Mức độ suy giảm khả năng tổng quát hóa khi chuyển sang phân chia project-disjoint có sự khác biệt đáng kể giữa hai cơ chế giám sát phân cấp Staged và Joint hay không?* RQ2 đánh giá mối tương tác giữa cách chia dữ liệu và kiến trúc giám sát thông qua việc đo lường Khoảng cách Tổng quát hóa (Generalization Gap), được định nghĩa là mức chênh lệch số học khi lấy điểm Macro-F1 đạt được dưới cách chia ngẫu nhiên trừ đi điểm Macro-F1 đạt được dưới cách chia cô lập dự án. Giả thuyết hình thức được thiết lập: Giả thuyết H1 cho rằng cơ chế giám sát Staged sẽ có khoảng cách tổng quát hóa nhỏ hơn đáng kể so với cơ chế Joint khi đánh giá trên các dự án độc lập chưa từng thấy, bởi cơ chế mặt nạ điều kiện hóa theo tầng cha cung cấp sự ràng buộc cấu trúc giúp giảm thiểu sự trôi dạt dự đoán khi gặp sự dịch chuyển miền dữ liệu.
+
+Câu hỏi Nghiên cứu 3 (RQ3 - Exploratory) đặt ra vấn đề: *Việc tích hợp thêm nhánh Quy tắc Nghiệp vụ vào taxonomy làm thay đổi độ bao phủ câu đặc tả và hiệu năng phân loại đa nhãn như thế nào giữa các nhóm yêu cầu?* RQ3 được thiết lập rõ ràng dưới dạng câu hỏi nghiên cứu mang tính khám phá thực nghiệm, không áp đặt giả thuyết định hướng trước. Câu hỏi này thực hiện so sánh thực nghiệm giữa taxonomy truyền thống chỉ gồm yêu cầu chức năng và chất lượng với taxonomy thống nhất bao gồm cả ba nhánh yêu cầu chức năng, chất lượng và quy tắc nghiệp vụ (tích hợp năm nhóm quy tắc con theo Wiegers và Beatty [11]). Mục tiêu là định lượng mức gia tăng tỷ lệ các câu đặc tả trong tài liệu SRS thực tế được gán nhãn hợp lệ (độ gia tăng bao phủ taxonomy) và đo lường điểm F1 riêng biệt của việc nhận diện quy tắc nghiệp vụ, đồng thời đánh giá liệu việc bổ sung quy tắc nghiệp vụ có gây nhiễu ngữ nghĩa hay ngược lại giúp làm rõ ranh giới phân loại giữa các nhóm phát biểu trong tài liệu đặc tả.
+
+---
+
+## 5. Tóm Tắt Tổng Quan Tài Liệu (Summary of the Literature Review)
+
+Bản tổng quan tài liệu này đã xem xét một cách có hệ thống bức tranh tính toán và phương pháp luận của bài toán tự động phân loại yêu cầu phần mềm và câu đặc tả SRS qua các công trình được xuất bản trong giai đoạn 2022–2026. Hiện trạng nghiên cứu cho thấy các mô hình ngôn ngữ ngữ cảnh Transformer mang lại khả năng biểu diễn ngữ nghĩa mạnh mẽ, giúp đạt kết quả phân loại cao trên các bộ dữ liệu chuẩn dạng nhãn phẳng. Tuy nhiên, quá trình tổng hợp có phản biện cũng chỉ ra rằng các kết quả thực nghiệm hiện tại có xu hướng bị thổi phồng do việc sử dụng phổ biến cách chia dữ liệu ngẫu nhiên, che giấu sự suy giảm hiệu năng nghiêm trọng khi mô hình tiếp xúc với các dự án phần mềm mới. Thêm vào đó, y văn hiện nay vẫn duy trì sự tách biệt nhân tạo giữa yêu cầu kỹ thuật và logic quy tắc nghiệp vụ, chưa phản ánh đúng bản chất toàn diện của tài liệu đặc tả phần mềm trong thực tế.
+
+Xây dựng trực tiếp từ các phát hiện và khoảng trống đã tổng hợp, nghiên cứu đề xuất đóng góp năm điểm mới cụ thể cho lĩnh vực kỹ nghệ yêu cầu. Thứ nhất, xây dựng một bộ dữ liệu SRS đa dự án mới được trích xuất từ các dự án phần mềm độc lập, bảo toàn định danh Project ID tường minh và gán nhãn đầy đủ cho các câu đặc tả. Thứ hai, thiết lập một taxonomy phân cấp 3 tầng thống nhất tích hợp đồng thời Yêu cầu Chức năng, Thuộc tính Chất lượng và Quy tắc Nghiệp vụ (theo lược đồ 5 lớp của Wiegers và Beatty [11]) trong một khung phân loại duy nhất. Thứ ba, cung cấp một bộ đối sánh thực nghiệm toàn diện so sánh ba cách chia dữ liệu (Random, Length-Grouped, Project-Disjoint) trên cả hai cơ chế giám sát phân cấp Staged và Joint (tạo thành thiết kế giai thừa 3 x 2 gồm 6 cấu hình thực nghiệm). Thứ tư, lượng hóa thực nghiệm mức độ lạc quan của phương pháp chia ngẫu nhiên và phân tích có hệ thống các dạng sai lỗi khi mô hình gặp sự dịch chuyển liên dự án. Thứ năm, đưa ra các khuyến nghị thực nghiệm có căn cứ khoa học nhằm hỗ trợ việc tích hợp các mô hình phân loại phân cấp bền vững vào các quy trình kỹ nghệ yêu cầu tự động.
+
+Tuân thủ nghiêm ngặt tính minh bạch khoa học và các tiêu chuẩn đạo đức nghiên cứu, phạm vi thực nghiệm của nghiên cứu đề xuất chịu một giới hạn nghiên cứu cần được thừa nhận thẳng thắn. Cụ thể, bộ dữ liệu đa dự án của đề tài chủ yếu được trích xuất từ các tài liệu SRS đồ án phần mềm của sinh viên đại học. Mặc dù các tài liệu này tuân theo cấu trúc SRS chuẩn mực và bao hàm nhiều lĩnh vực ứng dụng khác nhau, thói quen hành văn và độ phức tạp từ vựng kỹ thuật của chúng có thể chưa đạt mức độ tinh vi như các tài liệu đặc tả công nghiệp quy mô lớn hoặc các hệ thống hàng không vũ trụ trọng yếu. Do đó, các kết luận về khả năng tổng quát hóa liên dự án cần được xem xét trong bối cảnh thực nghiệm này, tạo tiền đề cho các nghiên cứu thẩm định mở rộng trên dữ liệu doanh nghiệp trong tương lai.
+
+---
+
+# TÀI LIỆU THAM KHẢO (REFERENCES)
+
+[1] L. Luo, Y. Zhang, and X. Peng, "Taxonomy-Guided Reasoning for Requirements Classification: A Study in Aerospace Industry," in *Proc. IEEE 33rd Int. Requirements Eng. Conf. (RE)*, 2025, pp. 1–12, doi: `10.1109/RE59067.2025.00012`.
+
+[2] J. Peng, W. Wang, S. Tan, and Z. Li, "Knowledge-Aware Semantic Complementation and Semantic Reasoning for Long-Tail NFR Classification," in *Proc. 38th Int. Conf. Softw. Eng. Knowl. Eng. (SEKE)*, 2026, Article SEKE2026-073, doi: `10.18293/SEKE2026-073`.
+
+[3] V. Nguyen Van and I. Ahmed, "Evaluating Robustness of Hierarchical and Multi-Label Requirements Classification: Effects of Data Partitioning and Supervision Design," *Inf. Softw. Technol.*, vol. 182, p. 107698, 2026, doi: `10.1016/j.infsof.2026.107698`.
+
+[4] M. Saleem, M. F. Bashir, M. A. Shah, and S. Mahmood, "MLR-predictor: A versatile and efficient computational framework for multi-label requirements classification," *Front. Artif. Intell.*, vol. 7, p. 1389421, 2024, doi: `10.3389/frai.2024.1389421`.
+
+[5] O. AlDhafer, I. Ahmad, and S. Mahmood, "An end-to-end deep learning system for requirements classification using recurrent neural networks," *Inf. Softw. Technol.*, vol. 147, p. 106877, 2022, doi: `10.1016/j.infsof.2022.106877`.
+
+[6] C. Liu, Z. Yang, and H. Zhang, "BERT-WBLTC: A BERT-Based Approach for Multi-label Requirements Classification," in *Proc. IEEE Int. Conf. Softw. Comput. (ICSC)*, 2026, pp. 104–111, doi: `10.1109/ICSC60894.2026.00021`.
+
+[7] O. AlDhafer, S. Mahmood, and I. Ahmad, "Adaptive Data Augmentation Techniques for Software Requirements Classification Using Deep Learning," *IEEE Access*, vol. 14, pp. 24510–24525, 2026, doi: `10.1109/ACCESS.2026.3538910`.
+
+[8] W. Wang, J. Peng, and Z. Li, "Learning in Imperfect Environments: Multi-Label Classification of Non-Functional Requirements under Long-Tailed Distribution," in *Proc. IEEE 25th Int. Conf. Softw. Qual. Reliab. Secur. Companion (QRS-C)*, 2025, pp. 312–319, doi: `10.1109/QRS-C64887.2025.00052`.
+
+[9] M. Lafi and A. abdelQader, "Automated Business Rules Classification Using Machine Learning to Enhance Software Requirements Elicitation," in *Proc. IEEE 10th Int. Conf. Inf. Technol. (ICIT)*, 2023, pp. 775–778, doi: `10.1109/ICIT58056.2023.10226076`.
+
+[10] P. R. Anish, P. Lawhatre, R. Chatterjee, V. Joshi, and S. Ghaisas, "Automated Labeling and Classification of Business Rules from Software Requirement Specifications," in *Proc. ACM/IEEE 44th Int. Conf. Softw. Eng.: Softw. Eng. Pract. (ICSE-SEIP)*, 2022, pp. 53–54, doi: `10.1145/3510457.3513071`.
+
+[11] K. Wiegers and J. Beatty, *Software Requirements*, 3rd ed. Redmond, WA, USA: Microsoft Press, 2013.
+
+[12] ISO/IEC/IEEE, "ISO/IEC/IEEE 29148:2018 Systems and software engineering — Life cycle processes — Requirements engineering," International Organization for Standardization, Geneva, Switzerland, 2018.
+
+[13] ISO/IEC, "ISO/IEC 25010:2011 Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — System and software quality models," International Organization for Standardization, Geneva, Switzerland, 2011.

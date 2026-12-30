@@ -1,0 +1,4 @@
+﻿indicator,population_std
+oov_score,0.2625988306635058
+tfidf_score,0.24980435723113115
+sbert_score,0.21941874179065113

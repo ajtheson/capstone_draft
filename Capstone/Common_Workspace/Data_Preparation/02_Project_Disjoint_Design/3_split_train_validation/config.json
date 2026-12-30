@@ -1,0 +1,4 @@
+{
+  "train_validation_ratio": {"train": 0.75, "validation": 0.25},
+  "tie_break_seed": 42
+}

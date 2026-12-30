@@ -1,0 +1,203 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="Ht-HhepF-HP5o8AWFWz0">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="m4RU1rjkbBeI2n3KqO5T-1" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#CCFFFF;startSize=23;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;POC System&lt;/font&gt;" vertex="1">
+          <mxGeometry height="680" width="280" x="400" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="m4RU1rjkbBeI2n3KqO5T-3" parent="m4RU1rjkbBeI2n3KqO5T-1" style="rounded=0;whiteSpace=wrap;html=1;align=center;fillColor=#CCFFFF;" value="&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Extract &amp;amp; Deduplicate&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font size=&quot;3&quot;&gt;- sentence segmentation&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font size=&quot;3&quot;&gt;- quality &amp;amp; noise filtering&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font size=&quot;3&quot;&gt;- duplicate dectection&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="180" x="50" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="m4RU1rjkbBeI2n3KqO5T-26" parent="m4RU1rjkbBeI2n3KqO5T-1" style="rounded=0;whiteSpace=wrap;html=1;align=center;fillColor=#CCFFFF;" value="&lt;div&gt;&lt;span style=&quot;text-align: left; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Classification Model&lt;/font&gt;&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;font size=&quot;3&quot;&gt;deployed on system&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="180" x="50" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="m4RU1rjkbBeI2n3KqO5T-28" parent="m4RU1rjkbBeI2n3KqO5T-1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#CCFFFF;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;POC Dataset&lt;/font&gt;&lt;/b&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font size=&quot;3&quot;&gt;- verified items&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font size=&quot;3&quot;&gt;- user data&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="180" x="50" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="m4RU1rjkbBeI2n3KqO5T-35" parent="m4RU1rjkbBeI2n3KqO5T-1" style="rounded=0;whiteSpace=wrap;html=1;align=center;fillColor=#CCFFFF;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Analysis &amp;amp; Verification&lt;/font&gt;&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font size=&quot;3&quot;&gt;- duplicate &amp;amp; conflict detection&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font size=&quot;3&quot;&gt;- grouping &amp;amp; clustering&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font size=&quot;3&quot;&gt;- report &amp;amp; dashboard&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="220" x="30" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="hO3-ow1_sCWBoXNYI8yH-3" edge="1" parent="m4RU1rjkbBeI2n3KqO5T-1" source="m4RU1rjkbBeI2n3KqO5T-28" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;strokeColor=#FF3333;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="m4RU1rjkbBeI2n3KqO5T-26" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;2.6 Retrain (ML pipeline)&lt;/font&gt;&lt;/b&gt;">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0909" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points" />
+            <mxPoint x="107" y="480" as="sourcePoint" />
+            <mxPoint x="290" y="526" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m4RU1rjkbBeI2n3KqO5T-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Initial SRS&lt;/font&gt;&lt;/b&gt;&lt;div&gt;&lt;font size=&quot;3&quot;&gt;used to create research dataset&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="140" x="195" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="m4RU1rjkbBeI2n3KqO5T-4" edge="1" parent="1" source="m4RU1rjkbBeI2n3KqO5T-2" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fillColor=#FF3333;strokeColor=#7EA6E0;fontStyle=1;" target="m4RU1rjkbBeI2n3KqO5T-3" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;1.1&lt;/font&gt;">
+          <mxGeometry height="50" relative="1" width="50" x="0.0239" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="265" y="180" />
+            </Array>
+            <mxPoint x="205" y="165" as="sourcePoint" />
+            <mxPoint x="388.9200000000001" y="179.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m4RU1rjkbBeI2n3KqO5T-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;" value="&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Raw Requirements&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;font size=&quot;3&quot;&gt;unlabeled atomic item&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="720" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="m4RU1rjkbBeI2n3KqO5T-8" edge="1" parent="1" source="m4RU1rjkbBeI2n3KqO5T-3" style="endArrow=classic;html=1;rounded=0;exitX=0.997;exitY=0.306;exitDx=0;exitDy=0;fillColor=#FF3333;strokeColor=#7EA6E0;exitPerimeter=0;" target="m4RU1rjkbBeI2n3KqO5T-7" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;1.2&lt;/font&gt;&lt;/b&gt;">
+          <mxGeometry height="50" relative="1" width="50" x="-0.4474" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="310" y="220" as="sourcePoint" />
+            <mxPoint x="450" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m4RU1rjkbBeI2n3KqO5T-10" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#FFCCE6;startSize=23;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Research Domain&lt;/font&gt;" vertex="1">
+          <mxGeometry height="400" width="300" x="1040" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="m4RU1rjkbBeI2n3KqO5T-11" parent="m4RU1rjkbBeI2n3KqO5T-10" style="rounded=0;whiteSpace=wrap;html=1;align=center;fillColor=#FFCCE6;" value="&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Research Dataset&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;font size=&quot;3&quot;&gt;labeled requirements dataset&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="220" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="m4RU1rjkbBeI2n3KqO5T-13" parent="m4RU1rjkbBeI2n3KqO5T-10" style="rounded=0;whiteSpace=wrap;html=1;align=center;fillColor=#FFCCE6;" value="&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Experiment &amp;amp; Evaluate&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font size=&quot;3&quot;&gt;- design and run experiments&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font size=&quot;3&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;- c&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;ollect results and evaluate&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp; &amp;nbsp;&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="220" x="40" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="m4RU1rjkbBeI2n3KqO5T-14" edge="1" parent="m4RU1rjkbBeI2n3KqO5T-10" source="m4RU1rjkbBeI2n3KqO5T-11" style="endArrow=classic;html=1;rounded=0;fillColor=#FF3333;strokeColor=#7EA6E0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="m4RU1rjkbBeI2n3KqO5T-13" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;1.4&lt;/font&gt;&lt;/b&gt;">
+          <mxGeometry height="50" relative="1" width="50" x="-0.2" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="-90" y="190" as="sourcePoint" />
+            <mxPoint x="270" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m4RU1rjkbBeI2n3KqO5T-16" parent="m4RU1rjkbBeI2n3KqO5T-10" style="rounded=0;whiteSpace=wrap;html=1;align=center;fillColor=#FFCCE6;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); text-align: left;&quot;&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Classification Model&lt;/font&gt;&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font size=&quot;3&quot;&gt;- trained requirement classifier&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font size=&quot;3&quot;&gt;- research artifact - best model&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="220" x="40" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="m4RU1rjkbBeI2n3KqO5T-17" edge="1" parent="m4RU1rjkbBeI2n3KqO5T-10" source="m4RU1rjkbBeI2n3KqO5T-13" style="endArrow=classic;html=1;rounded=0;fillColor=#FF3333;strokeColor=#7EA6E0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endFill=1;" target="m4RU1rjkbBeI2n3KqO5T-16" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;1.5&lt;/font&gt;&lt;/b&gt;">
+          <mxGeometry height="50" relative="1" width="50" x="-0.2" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="380" y="170" as="sourcePoint" />
+            <mxPoint x="380" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m4RU1rjkbBeI2n3KqO5T-12" edge="1" parent="1" source="m4RU1rjkbBeI2n3KqO5T-7" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fillColor=#FF3333;strokeColor=#7EA6E0;" target="m4RU1rjkbBeI2n3KqO5T-11" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;1.3 Human Annotation&lt;/font&gt;&lt;/b&gt;">
+          <mxGeometry height="50" relative="1" width="50" x="-0.1429" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="886" y="160" as="sourcePoint" />
+            <mxPoint x="1076" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m4RU1rjkbBeI2n3KqO5T-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;User SRS&lt;/font&gt;&lt;/b&gt;&lt;div&gt;&lt;font size=&quot;3&quot;&gt;new documents&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="140" x="195" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="m4RU1rjkbBeI2n3KqO5T-19" edge="1" parent="1" source="m4RU1rjkbBeI2n3KqO5T-18" style="endArrow=classic;html=1;rounded=0;exitX=0.516;exitY=0.011;exitDx=0;exitDy=0;entryX=0.002;entryY=0.793;entryDx=0;entryDy=0;fillColor=#FF3333;strokeColor=#FF3333;entryPerimeter=0;fontStyle=1;exitPerimeter=0;" target="m4RU1rjkbBeI2n3KqO5T-3" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;2.1&lt;/font&gt;">
+          <mxGeometry height="50" relative="1" width="50" x="0.0085" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="266.76" y="210" />
+            </Array>
+            <mxPoint x="201.76000000000002" y="250" as="sourcePoint" />
+            <mxPoint x="390.00000000000006" y="213.44" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m4RU1rjkbBeI2n3KqO5T-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;" value="&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Raw Requirements&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;font size=&quot;3&quot;&gt;requirement for user&#39;s SRS&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="740" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="m4RU1rjkbBeI2n3KqO5T-24" edge="1" parent="1" source="m4RU1rjkbBeI2n3KqO5T-3" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.916;exitY=0.997;exitDx=0;exitDy=0;exitPerimeter=0;shadow=1;strokeColor=#FF3333;" target="m4RU1rjkbBeI2n3KqO5T-22" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;2.2&lt;/font&gt;&lt;/b&gt;">
+          <mxGeometry height="50" relative="1" width="50" x="0.0328" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="614.88" y="270" />
+            </Array>
+            <mxPoint x="554.7" y="251" as="sourcePoint" />
+            <mxPoint x="680" y="271" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m4RU1rjkbBeI2n3KqO5T-30" edge="1" parent="1" source="m4RU1rjkbBeI2n3KqO5T-22" style="endArrow=classic;html=1;rounded=0;entryX=0.994;entryY=0.168;entryDx=0;entryDy=0;exitX=0.229;exitY=1.023;exitDx=0;exitDy=0;shadow=1;strokeColor=#FF3333;entryPerimeter=0;exitPerimeter=0;" target="m4RU1rjkbBeI2n3KqO5T-26" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;2.3&lt;/font&gt;&lt;/b&gt;">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0927" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="774.35" y="336.8" />
+            </Array>
+            <mxPoint x="740.12" y="340" as="sourcePoint" />
+            <mxPoint x="865.12" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m4RU1rjkbBeI2n3KqO5T-31" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=1.007;entryY=0.831;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#7EA6E0;" target="m4RU1rjkbBeI2n3KqO5T-26" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;1.6 Deploy Trained Model&lt;/font&gt;&lt;/b&gt;">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1080" y="403.1" as="sourcePoint" />
+            <mxPoint x="880" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m4RU1rjkbBeI2n3KqO5T-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Classification Reqs&lt;/font&gt;&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font size=&quot;3&quot;&gt;FRs/NFRs and their subset&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="190" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="m4RU1rjkbBeI2n3KqO5T-33" edge="1" parent="1" source="m4RU1rjkbBeI2n3KqO5T-26" style="endArrow=classic;html=1;rounded=0;entryX=0.586;entryY=0.031;entryDx=0;entryDy=0;strokeColor=#FF3333;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryPerimeter=0;" target="m4RU1rjkbBeI2n3KqO5T-32" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;2.4&lt;/font&gt;&lt;/b&gt;">
+          <mxGeometry height="50" relative="1" width="50" x="0.2032" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="277.5" y="370" />
+            </Array>
+            <mxPoint x="470" y="375" as="sourcePoint" />
+            <mxPoint x="660" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m4RU1rjkbBeI2n3KqO5T-34" edge="1" parent="1" source="m4RU1rjkbBeI2n3KqO5T-32" style="endArrow=classic;html=1;rounded=0;exitX=0.65;exitY=0.99;exitDx=0;exitDy=0;strokeColor=#FF3333;exitPerimeter=0;" target="m4RU1rjkbBeI2n3KqO5T-28" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;2.5 Store&lt;/font&gt;&lt;/b&gt;">
+          <mxGeometry height="50" relative="1" width="50" x="-0.203" as="geometry">
+            <Array as="points">
+              <mxPoint x="287.38" y="540" />
+            </Array>
+            <mxPoint x="790" y="640" as="sourcePoint" />
+            <mxPoint x="840" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hO3-ow1_sCWBoXNYI8yH-1" edge="1" parent="1" source="m4RU1rjkbBeI2n3KqO5T-32" style="endArrow=classic;html=1;rounded=0;exitX=0.367;exitY=1.013;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;strokeColor=#FF3333;exitPerimeter=0;" target="m4RU1rjkbBeI2n3KqO5T-35" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;2.5&lt;/font&gt;&lt;/b&gt;">
+          <mxGeometry height="50" relative="1" width="50" x="0.4841" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="245" y="655" />
+            </Array>
+            <mxPoint x="730" y="670" as="sourcePoint" />
+            <mxPoint x="780" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hO3-ow1_sCWBoXNYI8yH-4" edge="1" parent="1" source="m4RU1rjkbBeI2n3KqO5T-11" style="endArrow=classic;html=1;rounded=0;fillColor=#FF3333;strokeColor=#7EA6E0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endFill=1;entryPerimeter=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="m4RU1rjkbBeI2n3KqO5T-28" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;1.4 Add to POC Dataset&lt;/font&gt;&lt;/b&gt;">
+          <mxGeometry height="50" relative="1" width="50" x="0.5207" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1370" y="160" />
+              <mxPoint x="1370" y="540" />
+            </Array>
+            <mxPoint x="1260" y="160" as="sourcePoint" />
+            <mxPoint x="610" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hO3-ow1_sCWBoXNYI8yH-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#E6E6E6;" value="" vertex="1">
+          <mxGeometry height="170" width="610" x="760" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="hO3-ow1_sCWBoXNYI8yH-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;fillColor=#CCFFFF;" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;POC Component&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="45" width="130" x="810" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="hO3-ow1_sCWBoXNYI8yH-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;fillColor=#FFCCE6;" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;Research Work&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="45" width="130" x="1000" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="hO3-ow1_sCWBoXNYI8yH-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;fillColor=#FFFFFF;" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;Data&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="45" width="130" x="1190" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="hO3-ow1_sCWBoXNYI8yH-14" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fillColor=#FF3333;strokeColor=#7EA6E0;endFill=1;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;First Flow&lt;/font&gt;&lt;/b&gt;">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="840" y="710" as="sourcePoint" />
+            <mxPoint x="1020" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hO3-ow1_sCWBoXNYI8yH-15" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fillColor=#FF3333;strokeColor=#FF3333;endFill=1;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Second Flow&lt;/font&gt;&lt;/b&gt;">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="1110" y="710" as="sourcePoint" />
+            <mxPoint x="1290" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hO3-ow1_sCWBoXNYI8yH-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Note&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="1035" y="590" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

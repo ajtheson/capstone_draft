@@ -1,0 +1,25 @@
+{
+  "dataset_id": "own",
+  "origin": "Internal group dataset; not externally downloaded",
+  "scope": "final_dataset.xlsx: 8752 requirements, 20 project IDs; schema 2/13/48",
+  "files": [
+    {
+      "path": "C:\\Source\\capstone\\dataset_create\\7_merge_annotations\\final_dataset.xlsx",
+      "name": "final_dataset.xlsx",
+      "kind": "internal_analysis_input",
+      "sha256": "7a7cf7e1a1bbd986c7c35745a619ada2a347257d6511b1335b2c1720b3b5cb3b",
+      "size": 371856
+    },
+    {
+      "path": "C:\\Source\\capstone\\dataset_create\\0_guildline\\annotation_guildline_vi.md",
+      "name": "annotation_guildline_vi.md",
+      "kind": "internal_analysis_input",
+      "sha256": "e5726e09e67c1c1ef2e271009486293eed812dc51285b8612a54c30834e91bbb",
+      "size": 9565
+    }
+  ],
+  "notes": [
+    "Copy of the exact input used for analysis. Original local files remain unchanged.",
+    "Schema conformity does not establish annotation accuracy or full 48-leaf coverage."
+  ]
+}

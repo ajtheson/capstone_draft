@@ -1,0 +1,105 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Study selection process — landscape" id="0">
+    <mxGraphModel grid="1" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="3400" pageHeight="1740" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="identified-frame" parent="1" style="swimlane;rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=36;fontStyle=1;align=center;verticalAlign=middle;spacing=12;horizontal=1;startSize=110;container=1;pointerEvents=0;swimlaneFillColor=#FFFFFF;" value="Records identified" vertex="1">
+          <mxGeometry height="650" width="775" x="60" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="identified" parent="identified-frame" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=34;fontStyle=0;align=center;verticalAlign=middle;spacing=12;" value="Scopus: 20&lt;br&gt;IEEE Xplore: 27 · ACM DL: 13&lt;br&gt;&lt;br&gt;&lt;b&gt;Total: 60 records&lt;/b&gt;" vertex="1">
+          <mxGeometry height="250" width="635" x="70" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="dedup-frame" parent="1" style="swimlane;rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=36;fontStyle=1;align=center;verticalAlign=middle;spacing=12;horizontal=1;startSize=110;container=1;pointerEvents=0;swimlaneFillColor=#FFFFFF;" value="Deduplication" vertex="1">
+          <mxGeometry height="650" width="775" x="895" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="dedup" parent="dedup-frame" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFCCE6;strokeColor=#000000;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=34;fontStyle=0;align=center;verticalAlign=middle;spacing=12;" value="6 duplicates removed&lt;br&gt;&lt;b&gt;54 candidate studies&lt;/b&gt;" vertex="1">
+          <mxGeometry height="250" width="635" x="70" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="dedup-excluded" parent="dedup-frame" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=32;fontStyle=0;align=center;verticalAlign=middle;spacing=12;" value="&lt;b&gt;6 duplicates&lt;/b&gt;&lt;br&gt;&lt;br&gt;Matched by title and DOI" vertex="1">
+          <mxGeometry height="160" width="635" x="70" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="dedup-exclusion" edge="1" parent="1" source="dedup" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=3;endArrow=block;endFill=1;endSize=12;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="dedup-excluded">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="screen-frame" parent="1" style="swimlane;rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=36;fontStyle=1;align=center;verticalAlign=middle;spacing=12;horizontal=1;startSize=110;container=1;pointerEvents=0;swimlaneFillColor=#FFFFFF;" value="Title/abstract screening&lt;br&gt;and clarification" vertex="1">
+          <mxGeometry height="650" width="775" x="1730" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="screen" parent="screen-frame" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFCCE6;strokeColor=#000000;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=34;fontStyle=0;align=center;verticalAlign=middle;spacing=12;" value="54 screened: 13 included,&lt;br&gt;9 unclear, 32 excluded&lt;br&gt;&lt;br&gt;Clarify 9: retain 1, exclude 8&lt;br&gt;&lt;b&gt;14 proceed to full-text retrieval&lt;/b&gt;" vertex="1">
+          <mxGeometry height="250" width="635" x="70" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="screen-excluded" parent="screen-frame" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=32;fontStyle=0;align=center;verticalAlign=middle;spacing=12;" value="&lt;b&gt;40 excluded&lt;/b&gt;&lt;br&gt;32 at title/abstract screening&lt;br&gt;8 after clarification" vertex="1">
+          <mxGeometry height="160" width="635" x="70" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="screen-exclusion" edge="1" parent="1" source="screen" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=3;endArrow=block;endFill=1;endSize=12;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="screen-excluded">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="retrieve-frame" parent="1" style="swimlane;rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=36;fontStyle=1;align=center;verticalAlign=middle;spacing=12;horizontal=1;startSize=110;container=1;pointerEvents=0;swimlaneFillColor=#FFFFFF;" value="Full-text retrieval" vertex="1">
+          <mxGeometry height="650" width="775" x="2565" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="retrieve" parent="retrieve-frame" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFCCE6;strokeColor=#000000;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=34;fontStyle=0;align=center;verticalAlign=middle;spacing=12;" value="14 sought; 2 unavailable&lt;br&gt;&lt;b&gt;12 full texts assessed&lt;/b&gt;" vertex="1">
+          <mxGeometry height="250" width="635" x="70" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="retrieve-excluded" parent="retrieve-frame" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=32;fontStyle=0;align=center;verticalAlign=middle;spacing=12;" value="&lt;b&gt;2 unavailable&lt;/b&gt;&lt;br&gt;&lt;br&gt;Full texts could not be retrieved" vertex="1">
+          <mxGeometry height="160" width="635" x="70" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="retrieve-exclusion" edge="1" parent="1" source="retrieve" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=3;endArrow=block;endFill=1;endSize=12;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="retrieve-excluded">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="scope-frame" parent="1" style="swimlane;rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=36;fontStyle=1;align=center;verticalAlign=middle;spacing=12;horizontal=1;startSize=110;container=1;pointerEvents=0;swimlaneFillColor=#FFFFFF;" value="Full-text scope screening" vertex="1">
+          <mxGeometry height="650" width="775" x="2565" y="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="scope" parent="scope-frame" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFCCE6;strokeColor=#000000;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=34;fontStyle=0;align=center;verticalAlign=middle;spacing=12;" value="4 excluded for scope / task mismatch&lt;br&gt;&lt;b&gt;8 proceed to detailed reading&lt;/b&gt;" vertex="1">
+          <mxGeometry height="250" width="635" x="70" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="scope-excluded" parent="scope-frame" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=32;fontStyle=0;align=center;verticalAlign=middle;spacing=12;" value="&lt;b&gt;4 excluded&lt;/b&gt;&lt;br&gt;Outside the selected&lt;br&gt;FR/NFR task scope" vertex="1">
+          <mxGeometry height="160" width="635" x="70" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="scope-exclusion" edge="1" parent="1" source="scope" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=3;endArrow=block;endFill=1;endSize=12;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="scope-excluded">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="detailed-frame" parent="1" style="swimlane;rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=36;fontStyle=1;align=center;verticalAlign=middle;spacing=12;horizontal=1;startSize=110;container=1;pointerEvents=0;swimlaneFillColor=#FFFFFF;" value="Detailed reading&lt;br&gt;and extraction" vertex="1">
+          <mxGeometry height="650" width="775" x="1730" y="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="detailed" parent="detailed-frame" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFCCE6;strokeColor=#000000;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=34;fontStyle=0;align=center;verticalAlign=middle;spacing=12;" value="1 excluded: data partitioning not reported&lt;br&gt;&lt;b&gt;7 retained for the main synthesis&lt;/b&gt;" vertex="1">
+          <mxGeometry height="250" width="635" x="70" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="detailed-excluded" parent="detailed-frame" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=32;fontStyle=0;align=center;verticalAlign=middle;spacing=12;" value="&lt;b&gt;1 excluded&lt;/b&gt;&lt;br&gt;Missing data-partitioning&lt;br&gt;information" vertex="1">
+          <mxGeometry height="160" width="635" x="70" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="detailed-exclusion" edge="1" parent="1" source="detailed" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=3;endArrow=block;endFill=1;endSize=12;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="detailed-excluded">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="included-frame" parent="1" style="swimlane;rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=36;fontStyle=1;align=center;verticalAlign=middle;spacing=12;horizontal=1;startSize=110;container=1;pointerEvents=0;swimlaneFillColor=#FFFFFF;" value="Studies included in synthesis" vertex="1">
+          <mxGeometry height="650" width="1610" x="60" y="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="included" parent="included-frame" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CCFFCC;strokeColor=#000000;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=34;fontStyle=0;align=center;verticalAlign=middle;spacing=12;" value="&lt;b&gt;★ 7 empirical studies&lt;/b&gt;&lt;br&gt;&lt;br&gt;Comparison, synthesis and gap identification" vertex="1">
+          <mxGeometry height="400" width="1470" x="70" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="identified-to-dedup" edge="1" parent="1" source="identified" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=3;endArrow=block;endFill=1;endSize=12;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="dedup">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dedup-to-screen" edge="1" parent="1" source="dedup" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=3;endArrow=block;endFill=1;endSize=12;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="screen">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="screen-to-retrieve" edge="1" parent="1" source="screen" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=3;endArrow=block;endFill=1;endSize=12;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="retrieve">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="retrieve-to-scope" edge="1" parent="1" source="retrieve" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=3;endArrow=block;endFill=1;endSize=12;exitX=1;exitY=0.5;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="scope">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3370" y="470" />
+              <mxPoint x="3370" y="1320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="scope-to-detailed" edge="1" parent="1" source="scope" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=3;endArrow=block;endFill=1;endSize=12;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="detailed">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="detailed-to-included" edge="1" parent="1" source="detailed" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=3;endArrow=block;endFill=1;endSize=12;exitX=0;exitY=0.5;entryX=1;entryY=0.3125;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="included">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

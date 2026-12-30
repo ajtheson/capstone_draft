@@ -1,0 +1,17 @@
+[
+  {
+    "keep_id": 498,
+    "remove_id": 503,
+    "reason": "Hai câu cùng project 10, cùng nhãn và cùng nội dung; chỉ khác khoảng trắng. Giữ ID xuất hiện trước để tránh tính lặp cùng một yêu cầu trong tập test ngoài."
+  },
+  {
+    "keep_id": 702,
+    "remove_id": 785,
+    "reason": "Hai câu ở project 29 và 38, cùng nhãn và cùng nội dung; chỉ khác dấu chấm cuối câu. Giữ ID xuất hiện trước để tránh tính lặp cùng một yêu cầu trong tập test ngoài."
+  },
+  {
+    "keep_id": 753,
+    "remove_id": 810,
+    "reason": "Hai câu ở project 33 và 39, cùng nhãn và cùng nội dung; chỉ khác dấu chấm cuối câu. Giữ ID xuất hiện trước để tránh tính lặp cùng một yêu cầu trong tập test ngoài."
+  }
+]

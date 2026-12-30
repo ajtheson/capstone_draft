@@ -1,0 +1,970 @@
+﻿req_id,requirement_text,source,word_count,label,project_id
+1,The system shall refresh the display every 60 seconds.,PROMISE,9,"1.2.2,2.1.1",PROMISE-01
+2,The application shall match the color of the schema set forth by Department of Homeland Security,PROMISE,16,2.3.5,PROMISE-01
+3,If projected  the data must be readable.  On a 10x10 projection screen  90% of viewers must be able to read Event / Activity data from a viewing distance of 30,PROMISE,30,"1.2.2,2.3.3,2.3.5",PROMISE-01
+4,The product shall be available during normal business hours. As long as the user has access to the client PC  the system will be available 99% of the time during the first six months of operation.,PROMISE,36,2.4.2,PROMISE-01
+5,If projected  the data must be understandable. On a 10x10 projection screen  90% of viewers must be able to determine that Events or Activities are occuring in current time from a viewing distance of 100,PROMISE,35,2.3.1,PROMISE-01
+6,The product shall ensure that it can only be accessed by authorized users.  The product will be able to distinguish between authorized and unauthorized users in all access attempts,PROMISE,29,"2.5.5,2.5.1",PROMISE-01
+7,The product shall be intuitive and self-explanatory. 90% of new users shall be able to start the display of Events or Activities within 90 minutes of using the product.,PROMISE,29,2.3.2,PROMISE-01
+8,The product shall respond fast to keep up-to-date data in the display.,PROMISE,12,2.1.1,PROMISE-01
+9,The system shall have a MDI form that allows for the viewing of the graph and the data table.,PROMISE,19,1.2.2,PROMISE-01
+10,The system shall display Events in a vertical table by time.,PROMISE,11,1.2.2,PROMISE-01
+11,The system shall display the Events in a graph by time.,PROMISE,11,1.2.2,PROMISE-01
+12,The system shall display Events or Activities.,PROMISE,7,1.2.2,PROMISE-01
+13,The display shall have two regions:  left 2/3 of the display is graphical  right 1/3 of the display is a data table,PROMISE,22,"1.2.2,2.3.5",PROMISE-01
+14,The data displayed in both the nodes within the graph and the rows in the table are MSEL Summary data,PROMISE,20,"1.2.2,1.4.1",PROMISE-01
+15,The table side of the display shall be split into 2 regions: sequential and temporal.,PROMISE,15,1.2.2,PROMISE-01
+16,The top 1/4 of the table will hold events that are to occur sequentially.,PROMISE,14,"1.1.2,1.2.2",PROMISE-01
+17,The bottom 3/4 of the table will hold events that occur according to its relevance to current time.,PROMISE,18,"1.2.2,1.4.1,1.1.2",PROMISE-01
+18,The system shall color code events according to their variance from current time.,PROMISE,13,"1.2.2,1.1.5",PROMISE-01
+19,The system shall display data from the Sync Matrix 1.0 and Exercise Management Tool 1.0 applications,PROMISE,16,"1.2.2,1.2.4",PROMISE-01
+20,The system shall link Events back to either the Sync Matrix 1.0 or the Exercise Managment Tool 1.0 applications for modifications.,PROMISE,21,1.2.4,PROMISE-01
+21,The system shall allow modification of the display.,PROMISE,8,1.2.2,PROMISE-01
+22,The system shall offer a display of all the Events in the exercise.,PROMISE,13,"1.2.2,1.4.1",PROMISE-01
+23,The system shall filter data by: Venues and Key Events.,PROMISE,10,1.4.1,PROMISE-01
+24,The system shall allow a user to define the time segments,PROMISE,11,"1.2.2,1.4.1",PROMISE-01
+25,The system shall display the local and exercise time in separate clocks,PROMISE,12,1.2.2,PROMISE-01
+26,The system shall offer the ability to pause and resume the refresh of data.,PROMISE,14,"1.3.1,1.3.2",PROMISE-01
+27,The system shall provide charts for the Activity or Event actual versus assumed time.,PROMISE,14,1.2.2,PROMISE-01
+28,The system shall provide a history report of changes made to the Activity or Event data,PROMISE,16,"1.4.1,2.5.4",PROMISE-01
+29,The look and feel of the system shall conform to the user interface standards of the smart device.,PROMISE,18,2.3.5,PROMISE-02
+30,The user interface shall have standard menus buttons for navigation,PROMISE,10,"1.2.2,2.3.3",PROMISE-02
+31,The system shall have a professional appearance,PROMISE,7,2.3.5,PROMISE-02
+32,The product shall have a consistent color scheme and fonts.,PROMISE,10,2.3.5,PROMISE-02
+33,The system shall be used by realtors with no training.,PROMISE,10,2.3.2,PROMISE-02
+34,The system shall be intuitive and self explanatory.,PROMISE,8,"2.3.1,2.3.2,2.3.3",PROMISE-02
+35,The product shall be easy for a realtor to learn.,PROMISE,10,2.3.2,PROMISE-02
+36,The product shall use symbols and words that are naturally understandable by the realtor community.,PROMISE,15,2.3.1,PROMISE-02
+37,The product shall produce search results in an acceptable time,PROMISE,10,2.1.1,PROMISE-02
+38,The search results shall be returned no later 30 seconds  after the user has entered the search criteria,PROMISE,18,2.1.1,PROMISE-02
+39,The product shall generate a CMA report in an acceptable time.,PROMISE,11,2.1.1,PROMISE-02
+40,The CMA report shall be returned no later 60 seconds after the user has entered the CMA report criteria.,PROMISE,19,2.1.1,PROMISE-02
+41,The product shall synchronize contacts and appointments in an acceptable time.,PROMISE,11,"1.4.1,2.1.1",PROMISE-02
+42,The product shall synchronize with the office system every hour.,PROMISE,10,"1.1.2,1.2.1,2.1.1",PROMISE-02
+43,The product shall be available for use 24 hours per day 365 days  per year,PROMISE,15,2.4.2,PROMISE-02
+44,Out of 1000 accesses to the system the system is available 999 times.,PROMISE,13,2.4.2,PROMISE-02
+45,The product shall operate in offline mode whenever internet connection is unavailable.,PROMISE,12,1.3.2,PROMISE-02
+46,The product shall allow the user to view previously downloaded search results CMA reports  and appointments.,PROMISE,16,"1.2.2,1.4.1",PROMISE-02
+47,The product shall retain user preferences in the event of a failure.,PROMISE,12,2.4.4,PROMISE-02
+48,100% of saved user preferences shall be restored when system comes back online.,PROMISE,13,"1.4.1,2.4.4",PROMISE-02
+49,The product shall be able to support multiple remote users,PROMISE,10,"1.2.5,2.1.3",PROMISE-02
+50,The product shall be able support 1000 simultaneous users.,PROMISE,9,2.1.3,PROMISE-02
+51,The product shall be capable of handling the existing 1000 users. This number is expected to grow 5 times within the next year.,PROMISE,23,2.1.3,PROMISE-02
+52,The product shall be installed by an untrained realtor without recourse to separately-printed instructions.,PROMISE,14,"2.7.2,2.3.2",PROMISE-02
+53,90% of untrained realtors shall be able to install the product on their device without printed instructions,PROMISE,17,"2.3.2,2.7.2",PROMISE-02
+54,The product is expected to run on Windows CE and Palm operating systems.,PROMISE,13,2.7.1,PROMISE-02
+55,Only registered realtors shall be able to access the system.,PROMISE,10,"2.5.1,2.5.5",PROMISE-02
+56,Every user of the system shall be authenticated and authorized.,PROMISE,10,"2.5.4,2.5.5",PROMISE-02
+57,The product shall prevent its data from incorrect data being introduced.,PROMISE,11,"1.1.1,2.5.2,2.3.4",PROMISE-02
+58,The system shall allow a real estate agent to query MLS information,PROMISE,12,"1.1.5,1.2.2",PROMISE-02
+59,The user shall be able to get driving directions to a selected property,PROMISE,13,"1.1.5,1.2.2",PROMISE-02
+60,The user shall be able to download appointments and contact information for clients,PROMISE,13,"1.2.2,1.4.1",PROMISE-02
+61,The system shall display clear property images in the search results,PROMISE,11,"1.2.2,2.3.5",PROMISE-02
+62,The system shall update or create new property listings in the MLS,PROMISE,12,"1.3.1,1.2.1",PROMISE-02
+63,Realtor shall be able to generate a CMA report based on property criteria,PROMISE,13,"1.1.5,1.2.2,1.4.1",PROMISE-02
+64,The system shall be able to call the seller or buyer to schedule an appointment,PROMISE,15,"1.2.5,1.3.1",PROMISE-02
+65,The realtor shall be notified of new client appointments after automatic synchronization with office system,PROMISE,15,"1.1.2,1.2.1,1.2.2,1.2.5",PROMISE-02
+66,The realtor shall be able to retrieve a map showing property locations for a specified area,PROMISE,16,"1.2.2,1.4.1",PROMISE-02
+67,The system shall notify the realtor when a seller or buyer responds to an appointment request,PROMISE,16,"1.1.5,1.2.5",PROMISE-02
+68,The product shall allow the user to save the property search results.,PROMISE,12,"1.2.2,1.4.1",PROMISE-02
+69,The system shall be easy to use by the Program Administrators/Nursing Staff Members.,PROMISE,13,"2.3.2,2.3.3",PROMISE-03
+70,All of the users shall be able to use the system after one day of training.,PROMISE,16,2.3.2,PROMISE-03
+71,The system shall help the user avoid making mistakes while scheduling classes and clinicals for the nursing students.,PROMISE,18,"2.3.4,1.1.1,1.2.2",PROMISE-03
+72,The number of mistakes noted by the students shall be decreased by 50% in the first year.,PROMISE,17,2.3.4,PROMISE-03
+73,The system shall be intuitive to the Program Administrators/Nursing Staff Members.,PROMISE,11,"2.3.1,2.3.2,2.3.3",PROMISE-03
+74,2 out of 3 Program Administrators/Nursing Staff Members shall successfully be able to use the system to manage the scheduling of classes and clinicals.,PROMISE,24,"1.2.2,1.4.1,2.3.3",PROMISE-03
+75,The system shall use symbols and words that are naturally understandable by the user community.,PROMISE,15,2.3.1,PROMISE-03
+76,The verbiage used within the system shall be consistent with Standard English and the terminology of the national Nursing Community.,PROMISE,20,"2.3.1,2.3.2",PROMISE-03
+77,Staff members shall be able to complete a set of tasks in a timely manner.,PROMISE,15,"2.1.1,2.3.3",PROMISE-03
+78,The response time of general student management tasks shall take no longer than 5 seconds and the response time of schedule generation shall take no longer than 30 seconds.,PROMISE,29,2.1.1,PROMISE-03
+79,The system shall be available for use between the hours of 8am and 6pm.,PROMISE,14,2.4.2,PROMISE-03
+80,The system shall achieve 95% up time.,PROMISE,7,2.4.2,PROMISE-03
+81,system shall be able to handle all of the user requests/usage during business hours.,PROMISE,14,"2.1.3,2.4.2",PROMISE-03
+82,The system shall cater to 10 simultaneous users from 9am to 5pm.,PROMISE,12,"2.1.3,2.4.2",PROMISE-03
+83,The system shall be capable of processing 100% of nursing students and their classes for the next 10 years.,PROMISE,19,2.1.3,PROMISE-03
+84,The system shall be expected to manage the nursing program curriculum and class/clinical scheduling for a minimum of 5 years.,PROMISE,20,"1.4.1,2.1.3",PROMISE-03
+85,The system shall able to operate within a business office environment typical of the Nursing Department at DePaul University.,PROMISE,19,2.7.1,PROMISE-03
+86,The system shall be used within the specifications defined by the computers used by the Program Administrators/Nursing Staff Members.,PROMISE,19,2.2.1,PROMISE-03
+87,The system shall operate within the Windows XP Professional operating system.,PROMISE,11,2.7.1,PROMISE-03
+88,The system shall interface with CampusConnect\92s central server,PROMISE,8,"1.2.1,1.2.5",PROMISE-03
+89,The system shall interface with the faculty central server.,PROMISE,9,1.2.1,PROMISE-03
+90,The system shall interface with the student master server.,PROMISE,9,1.2.1,PROMISE-03
+91,We must be able to interface with any HTML browser.,PROMISE,10,"1.2.2,1.2.4,2.2.2",PROMISE-03
+92,Only authorized users shall have access to clinical site information.,PROMISE,10,2.5.1,PROMISE-03
+93,Program Administrators/Nursing Staff Members are the only people who shall have access to clinical site details.,PROMISE,16,"2.5.1,1.4.1",PROMISE-03
+94,Only authorized users shall have access to students\92 personal information.,PROMISE,10,2.5.1,PROMISE-03
+95,Dr Susan Poslusny and Dr Julie Donalek are the only people who shall have access to students\92 personal information.,PROMISE,19,2.5.1,PROMISE-03
+96,Only authorized users shall have access to the portion of the system that interfaces with CampusConnect.,PROMISE,16,"2.5.1,2.5.5",PROMISE-03
+97,Fit Criterion: Dr Susan Poslusny and Karen Sysol are the only people who shall have access to the final class section scheduling for the system that interfaces with CampusConnect.,PROMISE,29,"2.5.1,2.5.5",PROMISE-03
+98,The system shall have basic data integrity checking to reduce the possibility of incorrect or invalid data being introduced.,PROMISE,19,"1.1.1,2.5.2",PROMISE-03
+99,The system shall protect private information in accordance with the organization\92s information policy.,PROMISE,13,2.5.1,PROMISE-03
+100,The system shall be built such that it is as secure as possible from malicious interference.,PROMISE,16,"2.5.1,2.5.2,2.5.4,2.5.5",PROMISE-03
+101,The system shall use the organization\92s standard virus protection software to help monitor threats to itself.,PROMISE,16,"2.5.1,2.5.2",PROMISE-03
+102,A cohort shall be associated to one Program of Study offered by the department.,PROMISE,14,1.4.2,PROMISE-03
+103,Program Administrators and Nursing Staff Members shall be able to add a listing of students to a cohort.,PROMISE,18,"1.2.2,1.4.1",PROMISE-03
+104,Program Administrators and Nursing Staff Members shall be able to add a single student to a cohort,PROMISE,17,"1.3.1,1.4.1,1.2.2",PROMISE-03
+105,Students added to a cohort shall be eligible for the cohort\92s Program of Study.,PROMISE,14,"1.1.1,1.3.1",PROMISE-03
+106,Program Administrators and Nursing Staff Members shall be able to specify the preferred sequence of classes for a given cohort.,PROMISE,20,"1.1.2,1.2.2",PROMISE-03
+107,For each class within a sequence for a cohort  Program Administrators and Nursing Staff Members shall be able to specify which quarter that class will be offered.,PROMISE,27,"1.1.2,1.2.2",PROMISE-03
+108,Program Administrators and Nursing Staff Members shall be able to add new classes to a sequence of classes,PROMISE,18,"1.2.2,1.4.1,1.1.2",PROMISE-03
+109,Program Administrators and Nursing Staff Members shall be able to add clinical classes or sections to a sequence of classes,PROMISE,20,"1.1.2,1.2.2,1.4.1",PROMISE-03
+110,Program Administrators and Nursing Staff Members shall be able to add a new cohort to the system  identified by start month and year.,PROMISE,23,"1.3.1,1.2.2,1.4.1",PROMISE-03
+111,Program Administrators and Nursing Staff Members shall be able to add new classes for the nursing department into the system.,PROMISE,20,"1.2.2,1.3.1,1.4.1,1.4.2",PROMISE-03
+112,A class shall be either a non-clinical class or a clinical class.,PROMISE,12,"1.1.1,1.4.1",PROMISE-03
+113,A non-clinical class shall specify the course name  lecture room requirements  and instructor needs.,PROMISE,14,1.4.1,PROMISE-03
+114,A clinical class shall specify the course name  lecture room requirements  clinical site needs  lecture instructor needs  and clinical lab instructor needs.,PROMISE,22,"1.4.1,1.4.2",PROMISE-03
+115,Program Administrators/Nursing Staff Members shall be able to create a new Program of Study.,PROMISE,14,"1.3.1,1.2.2,1.4.1",PROMISE-03
+116,A Program of Study shall consist of a program name and listing of required classes (both clinical and non-clinical) that must be completed.,PROMISE,23,1.4.1,PROMISE-03
+117,Program Administrators and Nursing Staff Members shall have the ability to specify which classes are required for a Program of Study,PROMISE,21,"1.4.1,1.2.2,1.3.1",PROMISE-03
+118,The system shall be able to display a report of needed classes for a given quarter for all cohorts of all programs for Program Administrators/Nursing Staff Members\92 planning purposes.,PROMISE,29,"1.2.2,1.4.1",PROMISE-03
+119,The report of needed classes shall include (but not be limited to) classes to be offered  number of sections needed  number of labs needed  and room types needed.,PROMISE,28,1.4.1,PROMISE-03
+120,Classes for a given cohort shall not conflict with regards to the time and day that they are offered.,PROMISE,19,"1.1.1,1.3.1,1.4.2",PROMISE-03
+121,Program Administrators and Nursing Staff Members shall be able to add a new clinical site into the system.,PROMISE,18,"1.2.2,1.4.1",PROMISE-03
+122,Clinical site information shall include (but not be limited to) the name of the site  contact person  and contact information.,PROMISE,20,1.4.1,PROMISE-03
+123,Program Administrators and Nursing Staff Members shall be able to add a new clinical lab section for an existing clinical class into the System.,PROMISE,24,"1.2.2,1.3.1,1.4.1",PROMISE-03
+124,A clinical lab section shall include the clinical site name  the class  instructor  day and time of the lab.,PROMISE,19,"1.4.1,1.2.2",PROMISE-03
+125,Program Administrators and Nursing Staff Members shall be able to add a student who has registered for a clinical class to a clinical lab section for that class.,PROMISE,28,"1.3.1,1.2.2,1.4.1",PROMISE-03
+126,The system shall allow a Program Administrator or Nursing staff member to remove a student from a clinical lab section.,PROMISE,20,"1.2.2,1.3.1,1.4.1,1.4.2",PROMISE-03
+127,The system shall allow a Program Administrator/Nursing Staff Member to move a student from one clinical lab section to another clinical lab section corresponding to the same clinical class.,PROMISE,29,"1.3.1,1.2.2,1.4.1",PROMISE-03
+128,Program Administrators/Nursing Staff Members shall be able to cancel a clinical lab section only if there are no students registered for that clinical lab section.,PROMISE,25,"1.3.1,1.1.4",PROMISE-03
+129,A Program Administrator/Nursing Staff Member shall be able to add a new nursing student to the system.,PROMISE,17,"1.3.1,1.2.2,1.4.1",PROMISE-03
+130,A staff member shall have the ability to manage the progress of a part time student  which includes modifying their sequence of classes and timeline of classes.,PROMISE,27,"1.1.2,1.2.2,1.4.1",PROMISE-03
+131,The system shall be able to display a printable summary for individual cohorts  which will include the students enlisted  the Program of study  sequence of classes  cohort progress through the program  and timeline of completion.,PROMISE,35,"1.2.2,1.4.1",PROMISE-03
+132,The system shall be able to display a printable summary for individual clinical sites  which will include information on labs being held at that site for the given quarter (Clinical site  general information on labs held at that location  dates and times of all labs held there).,PROMISE,47,"1.2.2,1.4.1",PROMISE-03
+133,The system shall be able to display a printable summary for individual clinical labs  which will include (but not be limited to) class name  class number  lab section  listing of students enrolled  instructor  day(s)  time  and location.,PROMISE,37,"1.2.2,1.4.1,1.1.5",PROMISE-03
+134,The system shall be able to display a printable summary for individual nursing students  which will include (but not be limited to) student name  student ID  admission date  classes  credits  GPA  and the cohort that the student is enrolled in.,PROMISE,40,"1.2.2,1.4.1",PROMISE-03
+135,The system shall be able to display a printable summary of the system log.,PROMISE,14,"1.2.2,1.4.1,1.1.5",PROMISE-03
+136,The system shall contain contact information (e-mail and phone number) for all people relevant to the system  including (but not limited to) staff members  students  lecture instructors  clinical lab instructors  and clinical site administrators.,PROMISE,34,1.4.1,PROMISE-03
+137,The system will use the stored e-mail addresses as a primary means of communicating information to affected parties.,PROMISE,18,"1.2.5,1.4.1",PROMISE-03
+138,The system will notify affected parties for routine communication purposes  including but not limited to informing students of upcoming offered classes (timeline) and what their schedule will be/shall be.,PROMISE,29,"1.2.5,1.2.2",PROMISE-03
+139,The system will notify affected parties when changes occur affecting clinicals  including but not limited to clinical section capacity changes  and clinical section cancellations.,PROMISE,24,"1.2.5,1.3.1",PROMISE-03
+140,The system will notify affected parties when changes occur affecting classes  including but not limited to class cancellations  class section detail changes  and changes to class offerings for a given quarter.,PROMISE,31,"1.3.1,1.2.5",PROMISE-03
+141,The system will notify affected parties when changes occur affecting cohorts  including but not limited to changes to the sequence for a cohort\92s program of study and changes to a given week\92s schedule (lab cancelled this week due to instructor illness).,PROMISE,41,"1.2.5,1.2.2,1.3.1",PROMISE-03
+142,The system will notify affected parties when changes occur affecting specific students  including but not limited to changing a student\92s status from full time to part time and moving a student to a different clinical section.,PROMISE,36,"1.2.5,1.3.1,1.4.1",PROMISE-03
+143,Program Administrators/Nursing Staff Members shall have the ability to modify information relating to cohorts including cohort identifier  program of study  preferred sequence of classes and quarters that a cohort will be taking specific classes.,PROMISE,34,"1.4.1,1.2.2",PROMISE-03
+144,Program Administrators/Nursing Staff Members shall have the ability to modify information relating to a Program of Study within the Nursing Department including the Program of study name  and required classes for that Program of Study.,PROMISE,35,"1.4.1,1.2.2",PROMISE-03
+145,Program Administrators/Nursing Staff Members shall have the ability to modify information relating to a Clinical Site  including the clinical site name  site contact person  contact information  and address.,PROMISE,28,1.4.1,PROMISE-03
+146,Program Administrators/Nursing Staff Members shall have the ability to modify information relating to a Clinical Lab Section  including the clinical site name the department/section for the lab  the class instructor day and time of lab and contact information.,PROMISE,38,"1.4.1,1.2.2",PROMISE-03
+147,Program Administrators/Nursing Staff Members shall have the ability to modify information relating to a Nursing Student  including student ID  student name phone number e-mail status (full time or part time) and program of study.,PROMISE,34,"1.4.1,1.2.2",PROMISE-03
+148,The Disputes application shall comply with the corporate standards for user interface creation for internally and externally used applications.,PROMISE,19,2.3.5,PROMISE-04
+149,All screens created as part of the Disputes application must comply with corporate standards for interface creation.,PROMISE,17,"1.2.2,2.3.5",PROMISE-04
+150,The list of dispute cases that are displayed after a search is performed must be color coded for easy identification of dispute cases based upon the dispute case status.,PROMISE,29,"1.2.2,2.3.1",PROMISE-04
+151,100% of the cardmember and merchant services representatives shall use the Disputes application regularly after a 2-day training course.,PROMISE,19,"1.6.2,2.3.2,2.3.3",PROMISE-04
+152,100% of cardmember services representatives shall be able to successfully create a dispute case on the first encounter after completing the training course.,PROMISE,23,2.3.2,PROMISE-04
+153,100% of merchant services representatives shall be able to successfully perform a follow up action on a dispute case on the first encounter after completing the training course.,PROMISE,28,2.3.2,PROMISE-04
+154,The maximum wait time for a user navigating from one screen to another within the Disputes application shall be no more than 5 seconds.,PROMISE,24,2.1.1,PROMISE-04
+155,The Disputes application shall support 350 concurrent users without any degradation of performance in the application.,PROMISE,16,"2.1.3,2.1.1",PROMISE-04
+156,The Disputes application shall be available 24x7x365  with the exception of the following scheduled maintenance windows.  Monday \96 Saturday 3:00am to 4:00am EST Sunday 1:00amd to 5:00am EST,PROMISE,28,2.4.2,PROMISE-04
+157,The Disputes application shall interface with the Statement Database. The Statement Database provides the transaction details to the Disputes System. All transaction details must be obtained from the Statement Database,PROMISE,30,"1.2.4,1.4.1",PROMISE-04
+158,The Disputes application shall interface with the Cardmember Information Database. The Cardmember Information Database provides detailed information with regard to a cardmember. All cardmember detail information must be obtained from the Cardmember Information Database.,PROMISE,34,"1.2.1,1.2.4,1.4.2",PROMISE-04
+159,The Disputes applications shall interface with the Merchant Information Database. The Merchant Information Database provides detailed information with regard to the merchant. All merchant detail information shall be obtained from the Merchant Information Database.,PROMISE,34,"1.2.4,1.4.1,1.4.2",PROMISE-04
+160,The Disputes application shall interface with the Letters application.  This will allow the Disputes application to request letters as part of the dispute initiation and dispute follow up process. All letter requests must be sent to the Print Letter Utility application.,PROMISE,41,"1.2.1,1.2.4,1.2.5",PROMISE-04
+161,The Disputes application shall interface with the Cardmember Posting and Billing System.  This will allow the Disputes application to request adjustments to cardmember and merchant\92s accounts. All adjustment requests must be sent to the Cardmember Posting and Billing System.,PROMISE,39,"1.2.1,1.2.4,1.2.5",PROMISE-04
+162,The Disputes application shall ensure that only users with the appropriate access level are allowed to initiate dispute requests.,PROMISE,19,"2.5.4,2.5.5",PROMISE-04
+163,Only users with Update access must be able to initiate dispute requests.,PROMISE,12,2.5.2,PROMISE-04
+164,The Disputes application shall ensure that only authorized users are allowed to logon to the application.,PROMISE,16,2.5.5,PROMISE-04
+165,All authorized users  once authenticated must be able to logon to the Disputes System,PROMISE,14,"1.2.2,2.5.5",PROMISE-04
+166,The Disputes System shall generate a User Report that details any new users that have been added and any changes to an existing user\92s access level. The report will be reviewed for auditing purposes.,PROMISE,34,"1.4.1,2.5.4",PROMISE-04
+167,All additions of new users and modifications to user\92s access shall be recorded on the User Report.,PROMISE,17,"1.4.1,2.5.4",PROMISE-04
+168,If a user account is revoked  it can only be re-instantiated by the System Administrator.,PROMISE,15,"2.5.4,2.5.5",PROMISE-04
+169,Only the System Administrator shall be able to reset a revoked user logon account,PROMISE,14,"1.3.1,2.5.2,2.5.4",PROMISE-04
+170,The Disputes application shall manipulate and view business data. Users will not have direct access to data files or databases.,PROMISE,20,"1.4.1,1.4.2,2.5.1",PROMISE-04
+171,All updates to data files or database must be initiated from the Disputes System.,PROMISE,14,"1.4.2,1.2.1",PROMISE-04
+172,The Disputes application must conform to the legal requirements as specified by the Merchant Operating Regulations.,PROMISE,16,"2.5.3,2.5.4",PROMISE-04
+173,All business rules specified in the Disputes System shall be in compliance with the Merchant Operating Regulations.,PROMISE,17,1.4.1,PROMISE-04
+174,The Disputes application must conform to the legal requirements as specified by Regulation E and Regulation Z that govern credit card disputes processing.,PROMISE,23,2.5.4,PROMISE-04
+175,All business rules specified in the Disputes System shall be in compliance to the guidelines of Regulation E and Regulation Z.,PROMISE,21,"2.5.2,2.5.4",PROMISE-04
+176,The Disputes application must maintain a detailed history of every action that a user takes on a dispute case.  This ensures a complete audit trail if questions arise later on with regard to a particular dispute case.,PROMISE,37,"1.4.1,2.5.4",PROMISE-04
+177,All actions that modify an existing dispute case must be recorded in the case history.,PROMISE,15,"1.4.1,2.5.4",PROMISE-04
+178,The Disputes System must be accessible by both internal and external users.,PROMISE,12,1.2.2,PROMISE-04
+179,The Disputes System must prevent users from accessing any dispute cases that do not belong to their cardholder base.,PROMISE,19,2.5.1,PROMISE-04
+180,The Disputes System will facilitate direct data entry of a dispute case via a user interface that supports real time responses to the users.,PROMISE,24,"1.2.2,2.1.1",PROMISE-04
+181,The Disputes System must provide different levels of access with regard to disputes case initiation and follow-up actions.,PROMISE,18,"2.5.4,2.5.5,2.5.1",PROMISE-04
+182,The Disputes System shall provide view access capability for authorized users of the application.,PROMISE,14,"1.2.2,2.5.1,2.5.5",PROMISE-04
+183,The Disputes System shall provide update access capability for authorized users of the application.,PROMISE,14,"1.2.2,2.5.5,2.5.2",PROMISE-04
+184,The Disputes System must allow the users to select disputable transactions (based on the age of the transaction) from a user interface and initiate a dispute (ticket retrieval request or chargeback notification) on the selected transaction.,PROMISE,36,"1.2.2,1.3.1,1.1.4",PROMISE-04
+185,The Disputes System must provide the user the ability to initiate a single dispute case on multiple transactions that belong to a single merchant.,PROMISE,24,"1.3.1,1.2.2,1.4.1",PROMISE-04
+186,The Disputes System will provide the user the ability to create or initiate a ticket retrieval request.   As part of ticket retrieval creation process the system must prompt the user to enter all the required information to create the ticket retrieval request.  The ticket retrieval request is a document that is sent to merchant inquiring the validity of a transaction.,PROMISE,60,"1.1.1,1.2.2,1.2.5,1.3.1,1.4.1",PROMISE-04
+187,The Disputes System must allow the user to create three unique types of ticket retrieval requests.  The three types of ticket retrieval requests are (1) Request for original receipt (2) Request for a copy of the receipt or (3) Request for a portfolio. A portfolio consists of documentation that would provide proof of a purchase such as the documentation that is received from a car rental agency that is more than a sales receipt.,PROMISE,74,"1.2.2,1.4.1",PROMISE-04
+188,The Disputes System must prevent external users from requesting original receipts. Requests for original receipts are restricted to internal users.,PROMISE,20,"2.5.1,2.5.5",PROMISE-04
+189,The Disputes System must provide a confirmation to the user upon the creation of ticket retrieval request that contains the following information; the dispute case number  the type of retrieval requested (copy  original or portfolio)  and the date that the merchant response is due.,PROMISE,44,"1.2.2,1.3.1",PROMISE-04
+190,The Disputes System shall allow the user to create or initiate a chargeback request.  The system must prompt the user to enter the required information to initiate a chargeback request. The chargeback request results in a printed chargeback notification that is sent to merchant indicating that their account will be charged back if no proof is provided that the disputed transaction is valid.,PROMISE,63,"1.1.1,1.2.2,1.2.5,1.3.1",PROMISE-04
+191,The Disputes System must provide a confirmation to the user upon the creation of a chargeback request. The confirmation must contain the following information; the dispute case number  the type of chargeback requested (pending or immediate)  and the date that the merchant response is due.,PROMISE,45,"1.2.2,1.4.1,1.3.1",PROMISE-04
+192,The Disputes System shall prevent the creation of duplicate dispute requests 100% of the time.,PROMISE,15,"1.1.1,2.4.3",PROMISE-04
+193,The Disputes System shall accurately provide a list of possible reason codes for a given transaction.  The list of possible reason codes must be derived based on the type of transaction and the industry that the merchant belongs to  according to the business rules defined for the Disputes System.,PROMISE,49,"1.1.5,1.1.4",PROMISE-04
+194,The Disputes System must provide the ability to view existing dispute cases.,PROMISE,12,"1.4.1,1.2.2",PROMISE-04
+195,The Disputes System must provide Search functionality.  The search method must include the ability to search by (1) the dispute case number  (2) the merchant account number  (3) the cardmember account number and (4) the issuer number.  In addition to the above criteria  the search functionality must further allow the user to limit the results of the search by a date range  the type of dispute (ticket retrieval request or chargeback notification)  the case status (open  closed or all) and the dispute reason code.,PROMISE,84,"1.1.4,1.1.5,1.4.1",PROMISE-04
+196,A list of all disputes cases that meet the entered search criteria must be provided to the user.  The list of cases must differentiate the type and/or status of the case by color -coding the line item in the list.  For example all open cases will be yellow and all closed cases will be gray.,PROMISE,55,"1.2.2,1.1.5,1.4.1,2.3.1,2.3.5",PROMISE-04
+197,The Disputes System shall provide the users the ability to view the history of all activities that have occurred on the dispute case.,PROMISE,23,"1.4.1,1.2.2",PROMISE-04
+198,The Dispute System shall provide the users with the ability to follow up on a dispute case via follow-up actions.  The list of available follow up actions for a given dispute case must be filtered by the status of the case and the access level of the user.,PROMISE,48,"1.1.4,1.2.2,1.3.2",PROMISE-04
+199,The Disputes System shall record the name of the user and the date for any activity that creates or modifies the disputes case in the system.  A detailed history of the actions taken on the case  including the date and the user that performed the action must be maintained for auditing purposes.,PROMISE,52,"1.4.1,2.5.4",PROMISE-04
+200,For any systematic (non-user initiated) action that occurs on a case such as the disputes aging process  a case activity will be generated.  Upon the next logon the user that initiated the dispute case must be notified that a systematic action has occurred on the dispute case.,PROMISE,47,"1.1.2,1.2.2,1.4.1",PROMISE-04
+201,All letter requests must be formatted according to guidelines specified by the Print Letter Utility system.,PROMISE,16,"1.1.1,1.2.5",PROMISE-04
+202,Any disputes cases that have been closed for over 6 months must be purged from the online disputes database.,PROMISE,19,"1.4.1,1.4.2",PROMISE-04
+203,The product must support Internet Explorer 5.5 and above.,PROMISE,9,2.2.2,PROMISE-05
+204,The product must support Mozilla Firefox 1.0 and above.,PROMISE,9,2.2.2,PROMISE-05
+205,The product shall interface with the Choice Parts System.  This provides the feed of recycled parts data.,PROMISE,17,1.2.1,PROMISE-05
+206,The product shall run on the existing hardware for all environments.,PROMISE,11,2.7.1,PROMISE-05
+207,The product shall adhere to the corporate Architecture guidelines,PROMISE,9,"2.6.1,2.6.2,2.6.4",PROMISE-05
+208,The product shall comply with corporate User Interface Guidelines,PROMISE,9,"2.3.5,2.3.3",PROMISE-05
+209,The product shall comply with corporate color scheme,PROMISE,8,2.3.5,PROMISE-05
+210,The appearance of the product shall appear professional,PROMISE,8,2.3.5,PROMISE-05
+211,The product shall be easy to use by Adjusters and Collision Estimators.  95% of Adjusters and Collision Estimators shall find the product easy to use.,PROMISE,25,2.3.3,PROMISE-05
+212,The product shall increase productivity of Collision Estimators. 80% of the Collision Estimators shall agree their productivity has increase within 1 month of using the product.,PROMISE,26,"2.3.1,2.3.2",PROMISE-05
+213,Users shall feel satisfied using the product.  85% of all users will be satisfied with the product.,PROMISE,17,2.3,PROMISE-05
+214,The product shall be easy to learn by Adjusters and Collision Estimators.  The product shall be learned with two days onsite training,PROMISE,22,2.3.2,PROMISE-05
+215,The user shall easily locate instructions while using the product.  User help can be found within 90% of the system.,PROMISE,20,2.3.3,PROMISE-05
+216,The search for recycled parts shall take no longer than 15 seconds.  The search results shall be returned in under 15 seconds.,PROMISE,22,2.1.1,PROMISE-05
+217,The search for the preferred repair facility shall take no longer than 8 seconds.  The preferred repair facility is returned within 8 seconds,PROMISE,23,2.1.1,PROMISE-05
+218,The recycled parts audit report shall be returned to the user within 10 seconds.  The audit report shall be returned within 10 seconds.,PROMISE,23,2.1.1,PROMISE-05
+219,The preferred repair facility ratings shall be saved within 5 seconds. The save shall occur within 5 seconds.,PROMISE,18,2.1.1,PROMISE-05
+220,The product shall adhere to the corporate online availability schedule.  The application is brought down only within 98% of the scheduled outages per the availability schedule.,PROMISE,26,2.4.2,PROMISE-05
+221,The product shall achieve a 98% uptime. The product shall not fail more than 2% of the available online time.,PROMISE,20,2.4.2,PROMISE-05
+222,The product shall be able to handle up to 1500 simultaneous users. The system shall perform with 1500 users as a time.,PROMISE,22,2.1.3,PROMISE-05
+223,The average number of recycled parts records per day shall be 50 000.,PROMISE,13,2.1.3,PROMISE-05
+224,The product shall be able to handle 10 000 concurrent users within 2 years of the initial launch.,PROMISE,18,2.1.3,PROMISE-05
+225,For estimators  the product shall be able to be operated in a repair facility during dirty and noisy conditions.,PROMISE,19,2.3.3,PROMISE-05
+226,The product shall interface with the ChoiceParts system once per day at approximately 1:00 AM.,PROMISE,15,"1.2.1,1.2.5,1.1.2",PROMISE-05
+227,The maintenance of the product will fall within the established corporate maintenance windows.,PROMISE,13,1.6.2,PROMISE-05
+228,The product shall be supported using the corporate support center.,PROMISE,10,1.6.2,PROMISE-05
+229,Product installations and upgrades shall be handled by the middleware technology team within established launch time frames.,PROMISE,17,"1.6.1,1.6.2",PROMISE-05
+230,Only adjusters can request recycled parts audit reports. No users without an adjuster role shall request recycled parts audits.,PROMISE,19,"2.5.4,2.5.5",PROMISE-05
+231,Only adjusters with a supervisor role can update preferred repair facility ratings. Users without the supervisor role cannot access the repair facility ratings.,PROMISE,23,"2.5.1,2.5.2",PROMISE-05
+232,Only collision estimators shall search for recycled parts.  Users without the collision estimator role shall not have access to the search for recycled parts.,PROMISE,24,2.5.1,PROMISE-05
+233,Only valid data shall be entered into the system. No invalid data shall be entered into the system.,PROMISE,18,"1.1.1,2.3.4",PROMISE-05
+234,One insurance company shall not be able to view another insurance companys claim data.,PROMISE,14,2.5.1,PROMISE-05
+235,The product shall free of computer viruses.,PROMISE,7,2.5.2,PROMISE-05
+236,The system shall prevent malicious attacks including denial of service.,PROMISE,10,2.4.2,PROMISE-05
+237,The product must comply with Sarbanes-Oxley.,PROMISE,6,"2.5.2,2.5.3,2.5.4,2.5.5",PROMISE-05
+238,The product shall comply with the estimatics laws relating to recycled parts usage.,PROMISE,13,1.6.2,PROMISE-05
+239,The product shall comply with insurance regulations regarding claims processing.,PROMISE,10,"1.3.1,1.4.1",PROMISE-05
+240,The user shall search for the preferred repair facility using vehicle  vehicle location  and radius in miles,PROMISE,17,"1.4.1,1.2.2",PROMISE-05
+241,The vehicle data shall include vehicle year make and model,PROMISE,10,1.4.1,PROMISE-05
+242,The vehicle location shall include street address city state and zipcode,PROMISE,11,1.4.1,PROMISE-05
+243,The system shall resolve the zipcode for the street address  city  and state if zipcode is unknown.,PROMISE,17,1.1.5,PROMISE-05
+244,The search radius shall be between 1 and 30 miles,PROMISE,10,"1.1.1,1.1.4",PROMISE-05
+245,The system shall locate the preferred repair facility with the highest ratings for the input criteria,PROMISE,16,1.1.5,PROMISE-05
+246,The adjuster shall enter the preferred repair facility on the estimate assignment.,PROMISE,12,"1.2.2,1.4.1",PROMISE-05
+247,The adjuster shall be able to override the preferred repair facitlity on the estimate assignment.,PROMISE,15,"1.2.2,1.3.1,1.4.1",PROMISE-05
+248,The preferred repair facility shall be returned to the user.,PROMISE,10,"1.2.2,1.4.1",PROMISE-05
+249,The system shall return a list of repair facilities within the radius if the preferred repair facility cannot be determined.,PROMISE,20,"1.1.3,1.4.1",PROMISE-05
+250,The estimator shall search for available recycled parts using damaged vehicle parts information.,PROMISE,13,"1.4.1,1.1.5,1.3.1",PROMISE-05
+251,The estimator shall search for available recycled parts using a list of preferred parts suppliers.,PROMISE,15,"1.1.5,1.4.1",PROMISE-05
+252,The system shall search for available recycled parts for the supplied vehicle parts and suppliers.,PROMISE,15,"1.1.5,1.4.1",PROMISE-05
+253,The estimator shall search by zipcode with a radius of 30 miles if no parts are found for the preferred parts suppliers,PROMISE,22,"1.1.2,1.3.1",PROMISE-05
+254,The system shall retain the available recycled parts and suppliers returned from the search.,PROMISE,14,"1.4.1,1.4.2",PROMISE-05
+255,The available recycled parts information and their suppliers shall be returned to the user.,PROMISE,14,"1.4.1,1.2.2",PROMISE-05
+256,The estimator shall apply selected recycled parts to the collision estimate.,PROMISE,11,1.1.5,PROMISE-05
+257,The estimator shall not apply recycled parts to the collision estimate if no available parts are returned.,PROMISE,17,"1.1.1,1.1.4,1.1.5",PROMISE-05
+258,The adjuster shall review the collision estimate.,PROMISE,7,"1.2.2,1.3.1",PROMISE-05
+259,The adjuster shall request a recycled parts audit of the collision estimate.,PROMISE,12,"1.2.2,1.3.1",PROMISE-05
+260,The recycled parts search results provided to the estimator shall be retrieved by the system.,PROMISE,15,"1.1.5,1.4.1",PROMISE-05
+261,The system shall generate an audit report based on the available recycled parts and the collision estimate.,PROMISE,17,"1.4.1,1.1.5",PROMISE-05
+262,The audit report shall include the total number of recycled parts used in the estimate.,PROMISE,15,"1.1.5,1.4.1",PROMISE-05
+263,The audit report shall include the number of available recycled parts from the original search results.,PROMISE,16,"1.1.5,1.4.1",PROMISE-05
+264,The audit report shall include the percentage of available recycled parts used in the estimate,PROMISE,15,"1.1.5,1.4.1",PROMISE-05
+265,The audit report shall include the total score of the audit which sums the indivual line items.,PROMISE,17,"1.1.5,1.4.1",PROMISE-05
+266,The audit report shall be displayed to the user.,PROMISE,9,1.2.2,PROMISE-05
+267,The audit report shall be available to other adjusters at later points in time.,PROMISE,14,"1.4.1,1.4.2,2.4.2",PROMISE-05
+268,The user shall select to view the preferred repair facility ratings.,PROMISE,11,"1.2.2,1.4.1",PROMISE-05
+269,The current repair facility ratings shall be displayed to the user.,PROMISE,11,"1.2.2,1.4.1",PROMISE-05
+270,The system will display a blank set of ratings if there are not ratings yet defined.,PROMISE,16,1.2.2,PROMISE-05
+271,The user shall enter new ratings based on the audit report,PROMISE,11,1.2.2,PROMISE-05
+272,The ratings shall be from a scale of 1-10,PROMISE,9,1.1.1,PROMISE-05
+273,The ratings shall include categories for attempted use of recycled parts and actual use of recycled parts,PROMISE,17,1.4.1,PROMISE-05
+274,The user shall select to save the preferred repair facility ratings.,PROMISE,11,"1.2.2,1.4.1",PROMISE-05
+275,The preferred repair facility ratings shall be saved by the system.,PROMISE,11,"1.4.1,1.4.2",PROMISE-05
+276,The product must work with most database management systems (DBMS) on the market  whether the DBMS is colocated with the product on the same machine or is located on a different machine on the computer network.,PROMISE,36,"2.2.1,2.2.2",PROMISE-06
+277,The product will function alongside server software on any operating system where the Java runtime can be installed.,PROMISE,18,"2.2.1,2.7.1,2.7.2",PROMISE-06
+278,The product will require collaboration with a database management system (DBMS).  The DBMS may be located on the same machine as the product or on a separate machine residing on the same computer network.,PROMISE,34,"1.2.1,1.2.4,1.4.2,1.6.1",PROMISE-06
+279,The product must make use of web/application server technology.  Open source examples include Apache web server  Tomcat  and the JBoss application server.,PROMISE,22,"1.2.4,1.6.1,2.2.2",PROMISE-06
+280,A database management system such as Oracle  DB2  MySql or HSQL will need to be integrated with the product.,PROMISE,19,"1.2.4,1.4.2",PROMISE-06
+281,The product\92s Look and Feel shall be able to incorporate aspects of the customer\92s organization such as logo  branding  and identity,PROMISE,21,"2.3.5,1.2.2",PROMISE-06
+282,The product shall have a conservative and professional appearance.,PROMISE,9,2.3.5,PROMISE-06
+283,The product shall make the users want to use it. 80% of the users surveyed report they are regularly using the product after the first 2 weeks post-launch.,PROMISE,28,"2.3.1,2.3.2,2.3.3,2.3.5",PROMISE-06
+284,The product shall be easy to use. 90% of users will be able to successfully reserve a conference room within 5 minutes of product use.,PROMISE,25,"2.3.2,2.3.3",PROMISE-06
+285,The product shall give users feedback when necessary. 80% of the users surveyed report that the product accurately confirms their actions.,PROMISE,21,"2.3.1,2.3.3",PROMISE-06
+286,The product shall allow the user to select a chosen language from one of the target market countries.,PROMISE,18,"1.2.2,2.3.3,2.3.6",PROMISE-06
+287,The product shall allow for customization of start page and views preferences.,PROMISE,12,"1.2.2,2.3.3",PROMISE-06
+288,An employee will be able to successfully use the product within a few minutes.  After informally navigating the product for less than 15 minutes  users shall be able to successfully setup meetings and reserve conference rooms.,PROMISE,36,"2.3.2,2.3.3",PROMISE-06
+289,The product shall use a standard navigation menu familiar to most web users.,PROMISE,13,"2.3.1,2.3.2",PROMISE-06
+290,The product shall allow for intuitive searching of available conference rooms.,PROMISE,11,"1.2.2,1.4.1,2.3.1,2.3.2,2.3.3",PROMISE-06
+291,The product shall conform to the Americans with Disabilities Act.,PROMISE,10,2.3.6,PROMISE-06
+292,The response shall be fast enough to avoid interrupting the user\92s flow of thought.  90% of tasks shall complete within 5 seconds.  98% of tasks shall complete within 8 seconds.,PROMISE,30,2.1.1,PROMISE-06
+293,Aside from server failure  the software product shall achieve 99.99% up time.,PROMISE,12,2.4.2,PROMISE-06
+294,The product shall create an exception log of problems encountered within the product for transmission to our company for analysis and resolution.,PROMISE,22,"1.1.3,1.2.5,1.4.1,1.6.2",PROMISE-06
+295,The product shall be capable of handling up to 1 000 concurrent requests.  This number will increase to 2 000 by Release 2.  The concurrency capacity must be able to handle peak scheduling times such as early morning and late afternoon hours.,PROMISE,42,2.1.3,PROMISE-06
+296,The product shall be able to process 10 000 transactions per hour within two years of its launch.  This number will increase to 20 000 by Release 2.,PROMISE,28,2.1.3,PROMISE-06
+297,The product shall be expected to operate for at least 5 years for each customer installation.,PROMISE,16,1.6.2,PROMISE-06
+298,The product shall be used in office environments.,PROMISE,8,1.6.1,PROMISE-06
+299,The product must be able to interface with any HTML browser.  The product shall transmit data between the user and the product without problems. The product shall display HTML properly in 80% of all HTML browsers tested (minimum is to test 8 browsers).,PROMISE,43,"2.2.2,1.2.2,1.2.4,1.2.5",PROMISE-06
+300,The product must be able to interface with various database management systems. The product shall communicate successfully with the database management system on 100% of all transactions.,PROMISE,27,"1.2.1,1.4.2,2.2.2,2.4.2",PROMISE-06
+301,The product must be able to interface with various email servers. The product shall be able to send email.,PROMISE,19,"1.2.1,1.2.5",PROMISE-06
+302,The product shall be available for distribution via the Internet as a binary or ZIP file.,PROMISE,16,"1.6.1,1.6.3,2.7.2",PROMISE-06
+303,The product shall be available for distribution as a packaged CD.,PROMISE,11,1.6.3,PROMISE-06
+304,The product will be available for licensing as a one-server  two-five servers  or five-or-more servers license.,PROMISE,16,1.6.1,PROMISE-06
+305,A new user must be able to be added to the system within 10 minutes. 90% of new users are able to log into the system within 10 minutes.,PROMISE,29,2.1.1,PROMISE-06
+306,The product must be designed using Design Patterns and coding best practices.  90% of maintenance software developers are able to integrate new functionality into the product with 2 working days.,PROMISE,30,"2.6.1,2.6.2,2.6.3,2.6.4",PROMISE-06
+307,The product must be highly configurable for use with various database management systems for the end users.  80% of end users are able to integrate new database management systems with the product without changing the product\92s software code.,PROMISE,38,"1.2.4,2.2.2,2.7.1",PROMISE-06
+308,Maintenance releases will be offered to customers once a year.  The releases shall take no longer than 5 minutes for 80% of the customer base to install.,PROMISE,27,"1.6.1,2.1.1,2.7.2",PROMISE-06
+309,Every registered user will have access to the product\92s support site via the Internet.  70% of registered users shall find a solution to their problem within 5 minutes of using the support site.,PROMISE,33,"1.2.5,2.1.1,2.3.3",PROMISE-06
+310,The customer shall be able to easily integrate new building maps with the product throughout the product\92s lifecycle.  Integration of new maps with the product shall be possible with little to no support from product support staff.,PROMISE,37,"1.6.2,2.6.4",PROMISE-06
+311,The product shall be translated into foreign languages other than the target market countries\92 languages in future releases.  For each emerging target market  it shall take no more than 5 days to configure the product for that market\92s language.,PROMISE,39,"2.7.1,2.6.4,1.6.1",PROMISE-06
+312,The product is expected to integrate with multiple database management systems. The product will operate with Oracle  SQL Server  DB2  MySQL  HSQL  and MS Access.,PROMISE,25,"1.2.4,1.4.2,2.2.2",PROMISE-06
+313,The product shall be able to be installed in any operating environment within 2 days.,PROMISE,15,"2.7.2,2.7.1,2.1.1",PROMISE-06
+314,The product shall ensure that only company employees or external users with company-approved user IDs may have product access.  100% of all logons shall be by either company employees or external users with company-approved user IDs.,PROMISE,36,2.5.5,PROMISE-06
+315,Only managers are able to perform search queries for reservations by user.  100% of all search queries for reservations by user shall be from logons of only management logons.,PROMISE,29,"2.5.4,2.5.5",PROMISE-06
+316,The product shall ensure that the database\92s data corresponds to the data entered by the user.  Each conference room reservation in the system will contain the same information as was entered by the user.,PROMISE,34,"1.4.1,1.4.2",PROMISE-06
+317,The product shall prevent the input of malicious data.  The product and/or adjacent hardware/software systems\92 data shall remain 100% uncorrupted each time malicious data is input into the product.,PROMISE,29,"1.1.1,2.5.2",PROMISE-06
+318,The product and/or dependent databases/filesystems shall remain operational as a result of the input of malicious data.  The product and/or dependent databases/filesystems shall not crash 100% of the time that malicious data is input into the product.,PROMISE,37,"2.4.3,2.4.2",PROMISE-06
+319,The product shall have the ability to receive automatic software updates as new threats emerge. 100% of customers will be able to receive automatic software updates transmitted to the installed product.,PROMISE,31,1.6.2,PROMISE-06
+320,The language of the product shall accommodate all of the target market countries. 90% of survey respondents from each target market country will find that the language of the product is acceptable.,PROMISE,32,2.3.1,PROMISE-06
+321,The product shall be able to display calendar dates and times according to the user\92s locale.  90% of survey respondents from each target market country will find that the date and time formatting of the product is correct.,PROMISE,38,"1.2.2,2.3.1",PROMISE-06
+322,The product must be developed with the J2SE/J2EE programming language libraries,PROMISE,11,2.2.2,PROMISE-06
+323,The product shall record meeting entries.,PROMISE,6,1.4.1,PROMISE-06
+324,The product will notify employees of meeting invitations.,PROMISE,8,"1.2.2,1.3.1",PROMISE-06
+325,The product shall have the ability to send meeting reminders to employees.,PROMISE,12,"1.3.1,1.4.1",PROMISE-06
+326,The product shall assign the organizers contact information to each meeting they create.,PROMISE,13,"1.4.1,1.1.4",PROMISE-06
+327,The product will record meeting acknowledgements.,PROMISE,6,"1.4.1,1.4.2",PROMISE-06
+328,The product shall store new conference rooms.,PROMISE,7,"1.4.1,1.4.2",PROMISE-06
+329,The product shall update existing conference rooms.,PROMISE,7,1.4.1,PROMISE-06
+330,The product will be able to delete conference rooms.,PROMISE,9,"1.3.1,1.4.1",PROMISE-06
+331,The product shall be able to store new room equipment.,PROMISE,10,"1.4.1,1.4.2",PROMISE-06
+332,The product will update existing room equipment.,PROMISE,7,1.6.2,PROMISE-06
+333,The product shall be able to delete room equipment.,PROMISE,9,1.4.1,PROMISE-06
+334,The product shall allow an organizer to invite other employees to meetings.,PROMISE,12,"1.2.2,1.3.1",PROMISE-06
+335,Each time a conference room is reserved  the conference room schedule shall be updated to reflect the time and date of the reservation.,PROMISE,23,"1.1.5,1.4.1",PROMISE-06
+336,The product shall record the transportation status of equipment reserved.,PROMISE,10,1.4.1,PROMISE-06
+337,The product shall display a map of the company building showing conference room locations.,PROMISE,14,1.2.2,PROMISE-06
+338,The product shall record updated meeting agendas.,PROMISE,7,1.4.1,PROMISE-06
+339,The product shall send a meeting confirmation to the meeting organizer.,PROMISE,11,"1.2.5,1.3.1",PROMISE-06
+340,The product shall display room equipment according to search parameters.,PROMISE,10,"1.1.5,1.2.2,1.4.1",PROMISE-06
+341,The product shall display conference rooms according to search parameters.,PROMISE,10,"1.2.2,1.1.5,1.4.1",PROMISE-06
+342,The product shall record different meeting types.,PROMISE,7,1.4.1,PROMISE-06
+343,The product shall record all the equipment that has been reserved.,PROMISE,11,"1.4.1,1.4.2",PROMISE-06
+344,The product shall notify building personnel of equipment transport requests.,PROMISE,10,"1.2.2,1.2.5",PROMISE-06
+345,The product will allow priviledged users to view meeting schedules in multiple reporting views.,PROMISE,14,"1.2.2,1.4.1,2.5.1",PROMISE-06
+346,The product shall be able to send meeting notifications via different kinds of end-user specified methods.,PROMISE,16,"1.2.2,1.2.5",PROMISE-06
+347,The product shall have a customizable Look and Feel.,PROMISE,9,2.3.5,PROMISE-06
+348,The product shall have an intuitive user interface.,PROMISE,8,"2.3.1,2.3.2,2.3.3",PROMISE-06
+349,The product will display an available status for unreserved conference rooms.,PROMISE,11,"1.2.2,1.4.1",PROMISE-06
+350,Recreation of Inventory Quantity Adjustment for the period of previous 30 days shall take no more than 30min.,PROMISE,18,2.1.1,PROMISE-07
+351,The System shall allow for a minimum of  6 users to work at the same time.,PROMISE,16,2.1.3,PROMISE-07
+352,The System shall utilize currently owned computer equipment.,PROMISE,8,"1.2.3,1.6.1,2.7.2",PROMISE-07
+353,The System shall be able to automatically backup business data and restore them on demand.,PROMISE,15,"1.6.2,1.4.1,2.4.4",PROMISE-07
+354,The System shall maintain consistent security.  Any changes in user passwords and/or permissions should take affect in all parts of the System.,PROMISE,22,"2.5.2,2.5.5",PROMISE-07
+355,The System shall granularly control access rights to all major subsystems.  It should be possible to assign access rights to all subsystems independently.,PROMISE,23,"2.5.1,2.5.4",PROMISE-07
+356,The System shall meet all applicable accounting standards.  The final version of the System must successfully pass independent audit performed by a certified auditor.,PROMISE,24,"1.5.1,1.5.2",PROMISE-07
+357,The System shall not require additional third party licenses resulting in royalty fees.,PROMISE,13,"1.6.1,2.7.2",PROMISE-07
+358,The System shall allow generation of Inventory Quantity Adjustment documents on demand.,PROMISE,12,"1.4.1,1.3.1",PROMISE-07
+359,The System shall allow on demand generation of all Inventory Quantity Adjustment documents since certain point of time.,PROMISE,18,1.4.1,PROMISE-07
+360,The IQA subsystem shall take into account current inventory status and adjust inventory of substitutionary ingredients accordingly.,PROMISE,17,"1.1.5,1.4.1,1.4.2",PROMISE-07
+361,The System shall allow entering  storing and modifying product formulas.,PROMISE,10,1.4.1,PROMISE-07
+362,Product formulas shall allow use of semi-products  which have own formulas.,PROMISE,11,"1.1.5,1.4.1",PROMISE-07
+363,Product formula ingredients shall allow defining substitutionary ingredients.,PROMISE,8,"1.4.1,1.4.2",PROMISE-07
+364,Product formula substitutionary ingredients shall be entered automatically by the PFE subsystem.,PROMISE,12,1.4.1,PROMISE-07
+365,Formula substitutionary ingredients shall be kept in persisted order,PROMISE,9,1.4.2,PROMISE-07
+366,Product shall allow entering  storing and modifying product menus used by POS terminals.,PROMISE,13,"1.4.1,1.4.2,1.2.2",PROMISE-07
+367,PME Subsystem shall allow building product menus based on the list of products kept in the accounting system.,PROMISE,18,"1.1.5,1.2.1",PROMISE-07
+368,PME Subsystem shall allow keeping submenus within menus and products within submenus in a managed and persisted order.,PROMISE,18,"1.2.2,1.4.1,1.4.2",PROMISE-07
+369,PME Subsystem shall allow for a product to exist in more than one submenu,PROMISE,14,"1.4.1,1.4.2",PROMISE-07
+370,The RMS System shall have Windows XP look and feel and use GUI futures making its use intuitive.,PROMISE,18,"1.2.2,2.3.5,2.3.3,2.3.2",PROMISE-07
+371,The System shall generate Inventory Quantity Adjustment document based on product daily sales data and product formulas.,PROMISE,17,"1.1.5,1.4.1",PROMISE-07
+372,The System shall generate Inventory Quantity Adjustment document automatically when daily Product Sales data is available.,PROMISE,16,"1.1.2,1.1.5",PROMISE-07
+373,Administrator shall be able to activate a pre-paid card via the Administration section in under 5 seconds.,PROMISE,17,"1.2.2,1.3.1,2.1.1",PROMISE-08
+374,Customer shall be able to check the status of their prepaid card  by entering in the PIN number  in under 5 seconds.,PROMISE,22,"1.3.1,1.2.2,2.1.1",PROMISE-08
+375,System shall let customers register on the website as a \93pay as you go\94 user in under 5 minutes.,PROMISE,19,"1.2.2,1.3.1,2.1.1",PROMISE-08
+376,System shall let customers register on the website as a \93unlimited movie subscriber\94 user in under 10 minutes.,PROMISE,18,"1.2.2,2.1.1",PROMISE-08
+377,System shall let existing customers log into the website with their email address and password in under 5 seconds.,PROMISE,19,"1.3.1,1.2.2,2.1.1",PROMISE-08
+378,System shall let customers cancel their account  process shall take no longer than 2 minutes.  Database will mark the account as inactive  and user will not be able to log into the website.,PROMISE,33,"1.3.1,1.3.2,1.4.2,1.2.2,2.1.1,2.5.5",PROMISE-08
+379,System shall let administrator de-activate a customer account in under 1 minute. Customer will no longer be able to access the website.,PROMISE,22,"1.3.1,1.3.2,2.1.1,2.5.1",PROMISE-08
+380,System shall let administrator add/remove movies on the website in under 5 minutes.  Entered movie information will be stored in the database and will now be available on the website.,PROMISE,30,"1.2.2,1.3.1,1.4.2,1.4.1,2.1.1",PROMISE-08
+381,System shall let the administrator add/remove categories on the website in under 5 minutes.,PROMISE,14,"1.4.1,1.2.2,2.1.1",PROMISE-08
+382,System shall let Izogn Manager access sales and usage statistics in under 2 minutes.,PROMISE,14,2.1.1,PROMISE-08
+383,System shall let administrators generate unique pre-paid pins in under 2 minutes and generate an Excel file with the generated PINs.,PROMISE,21,"1.1.5,1.2.2,2.1.1",PROMISE-08
+384,The website shall be attractive to all audiences.  The website shall appear to be fun and the colors should be bright and vibrant.,PROMISE,23,2.3.5,PROMISE-08
+385,The website should have an African feel  but should not alienate non-Africans.  The website should use animation on pages which are describing the services  to grab the users attention and encourage them to sign up.,PROMISE,35,"2.3.5,2.3.1",PROMISE-08
+386,The website design should be modern  clean  and concise.,PROMISE,9,2.3.5,PROMISE-08
+387,The product should be able to be used by 90% of novice users on the Internet.,PROMISE,16,2.3.2,PROMISE-08
+388,Users should only have to navigate through a maximum of 4 pages  to create an account with the website.,PROMISE,19,2.3.3,PROMISE-08
+389,Users should be able to access their streaming movies in under 2 clicks after logging into the website.,PROMISE,18,2.3.3,PROMISE-08
+390,An anonymous survey will show that 70% of customers are comfortable purchasing streaming movies after 2 weeks using the website.,PROMISE,20,2.3.2,PROMISE-08
+391,An anonymous survey will show that 95% of customers are comfortable using and purchasing pre-paid cards after a month of using the system.,PROMISE,23,2.3.2,PROMISE-08
+392,The product shall retain the customer\92s buying preferences and information.,PROMISE,10,"1.4.1,1.4.2",PROMISE-08
+393,The product shall be easy for customers with novice skills on the  Internet to purchase and watch streaming movies.  Customers should be able to purchase and watch a pre-determined movie in under 3 minutes.,PROMISE,34,"2.3.2,2.3.3,2.1.1",PROMISE-08
+394,The product shall use symbols and words that are naturally understandable by users familiar with websites,PROMISE,16,"2.3.1,2.3.2",PROMISE-08
+395,The website will use standard Internet conventions when interacting with the user.,PROMISE,12,"2.3.1,2.3.3",PROMISE-08
+396,Any interface between a user and the automated system shall have a maximum response time of 5 seconds  unless noted by an exception below.,PROMISE,24,"2.1.1,1.2.2",PROMISE-08
+397,When purchasing a streaming movie or pre-paid card via credit card  the processing time should have a maximum response time of 15 seconds.,PROMISE,23,2.1.1,PROMISE-08
+398,When streaming a movie  the buffering time should take no longer than 10 seconds (plus any latency on the user\92s connection.),PROMISE,21,2.1.1,PROMISE-08
+399,While streaming a movie  buffering should only occur if there is latency in the user\92s connection.,PROMISE,16,"1.3.1,2.1.1",PROMISE-08
+400,All credit card information will be secured on the server  and only accessible by authorized Izogn administrators.  Information will be encrypted in the database.,PROMISE,24,"2.5.1,2.5.5",PROMISE-08
+401,The website shall be available for use 24 hours per day  365 days per year.,PROMISE,15,2.4.2,PROMISE-08
+402,The website shall achieve 99.5% up time.,PROMISE,7,2.4.2,PROMISE-08
+403,All movies shall be streamed on demand  at any time of the day.,PROMISE,13,"1.3.1,2.4.2",PROMISE-08
+404,The website shall continue to operate if the streaming server goes down.,PROMISE,12,"2.4.3,2.4.2",PROMISE-08
+405,The website shall continue to operate if the payment gateway goes down.,PROMISE,12,"2.4.3,2.4.2",PROMISE-08
+406,The streaming server will support 50 simultaneous streaming connections.,PROMISE,9,2.1.3,PROMISE-08
+407,The streaming server will support a maximum of 700 movies; new servers can be added to support more movies.,PROMISE,19,"2.1.3,1.6.1",PROMISE-08
+408,The server will support a maximum of 1 000 simultaneous users.,PROMISE,11,2.1.3,PROMISE-08
+409,The website shall be capable of supporting 100 000 customers.,PROMISE,10,2.1.3,PROMISE-08
+410,The product shall be expected to operate within the maximum maintenance budget for a minimum of 2 years.,PROMISE,18,1.6.2,PROMISE-08
+411,All aspects of the website shall be accessed by a web browser over the Internet.,PROMISE,15,"1.2.2,1.2.5",PROMISE-08
+412,The same hardware supporting the current website will be used to support the new system.,PROMISE,15,"1.6.1,2.2.1,2.1.2",PROMISE-08
+413,We must be able to interface with the following browsers: IE 5.X  6.0  Netscape 6.x  7.x  8.x and Firefox 1.0.,PROMISE,20,2.2.2,PROMISE-08
+414,Website must interface with the CyberSource API to process credit card transactions.,PROMISE,12,"1.2.1,1.2.4,1.2.5",PROMISE-08
+415,Website must be fully operational with MSN TV2.,PROMISE,8,2.2.2,PROMISE-08
+416,Movies shall be encoded and streamed via Windows Media Player 9.0.,PROMISE,11,"1.2.4,2.2.2",PROMISE-08
+417,Movies shall be encoded for 56k and 256k streams.,PROMISE,9,"1.1.5,2.1.3",PROMISE-08
+418,Promotional updates to the website should take a day to update.,PROMISE,11,2.1.1,PROMISE-08
+419,Izogn Administrator must be able to update the category listings on the website within 2 minutes.,PROMISE,16,"1.2.2,1.4.1,2.1.1",PROMISE-08
+420,Izogn Administrator must be able to add new products to the website within 2 minutes.,PROMISE,15,"1.2.2,1.3.1,2.1.1",PROMISE-08
+421,The system will provide a 24 hour 800 toll free number for support to its customers.,PROMISE,16,"1.6.2,1.2.5,2.4.2",PROMISE-08
+422,The website will provide a help section with answers and solutions to common problems.,PROMISE,14,"1.2.2,1.4.1",PROMISE-08
+423,Velkat staff will be available for phone support between 7am-7pm  M-F to provide technical support to the Izogn administrators.,PROMISE,19,"1.6.2,2.4.2",PROMISE-08
+424,The product shall be able to be installed in the specified environment within 1 working day.,PROMISE,16,"2.7.2,1.6.1",PROMISE-08
+425,Only registered customers can purchase streaming movies.,PROMISE,7,2.5.5,PROMISE-08
+426,A customer can only stream a movie if they purchased it  and are within the 2 day viewing period.,PROMISE,19,"1.1.1,1.1.5",PROMISE-08
+427,Only authorized personnel can access customer records in the database.,PROMISE,10,2.5.1,PROMISE-08
+428,Only administrators can activate a pre-paid card.,PROMISE,7,"1.3.1,2.5.4,2.5.5",PROMISE-08
+429,Only authorized personnel can access sales information.,PROMISE,7,"2.5.1,2.5.5",PROMISE-08
+430,The website shall prevent its data from being corrupted when incorrect data is entered in.,PROMISE,15,"1.1.1,1.1.3,2.5.2",PROMISE-08
+431,The website shall protect itself from intentional abuse  and notify the administrator at all occurrences.,PROMISE,15,"2.5.4,2.5.5",PROMISE-08
+432,Data integrity scripts will be run on a weekly basis to verify the integrity of the database.,PROMISE,17,"1.5.1,1.4.2,2.5.2",PROMISE-08
+433,The website shall make its user aware of its information practices before collection data from them via a Privacy Policy  accessible on all pages of the website.,PROMISE,27,"1.2.2,2.3.1,2.5.1",PROMISE-08
+434,The system shall notify customers of changes to its information policy.,PROMISE,11,"1.3.1,1.2.5,1.2.2",PROMISE-08
+435,The system shall reveal private information only in compliance with the organization\92s information policy.,PROMISE,14,2.5.1,PROMISE-08
+436,All customer information will be stored on a secure database  accessible only to authorized personnel.,PROMISE,15,"1.4.1,1.4.2,2.5.1",PROMISE-08
+437,All credit card information will be encrypted in the database.,PROMISE,10,2.5.1,PROMISE-08
+438,The streaming server will have anti-virus software to prevent infection of malicious viruses.,PROMISE,13,"2.5.2,2.4.2",PROMISE-08
+439,The website should cater to all tribes in Nigeria.,PROMISE,9,"1.2.2,2.3.1",PROMISE-08
+440,The website shall not be offensive to religious or ethnic groups.,PROMISE,11,2.3.1,PROMISE-08
+441,The website should appeal to all Africans  not only Nigerians.,PROMISE,10,2.3.1,PROMISE-08
+442,The website should use Flash to provide animation on the home page.,PROMISE,12,1.2.2,PROMISE-08
+443,IzognMovies shall meet the licensing requirements set forth by the appropriate organizations in order to stream African movies.,PROMISE,18,"2.5.4,2.5.5",PROMISE-08
+444,The website will comply with W3C standards.,PROMISE,7,"2.2.2,2.3.6",PROMISE-08
+445,The PHP code will comply with PEAR standards.,PROMISE,8,"2.6.3,2.6.4",PROMISE-08
+446,The website will allow customers to search for movies by title  actor  or director.,PROMISE,14,"1.1.5,1.2.2,1.4.1",PROMISE-08
+447,viewing a movie details the website will display the movies description actor and director entered in by the administrator.,PROMISE,19,"1.2.2,1.4.1",PROMISE-08
+448,Website shall request  and authorize credit card payment before allowing a user to stream a movie.,PROMISE,16,"1.1.2,1.2.1",PROMISE-08
+449,shall be able to stream purchased movie via Windows Media Player  for up to 2 days aftere purchase date.,PROMISE,19,"1.3.1,1.2.4,1.3.2",PROMISE-08
+450,Website shall allow customers to browse movies by categories entered in by izogn administrator.,PROMISE,14,"1.2.2,1.4.1",PROMISE-08
+451,Website shall allow customers to view reviews of selected movies by other customers.,PROMISE,13,"1.2.2,1.4.1",PROMISE-08
+452,Website shall allow customers to add their own movie review for a selected movie.,PROMISE,14,"1.2.2,1.4.1",PROMISE-08
+453,Website shall allow the Izogn administrator to approve a review posted by a customer.,PROMISE,14,"1.3.1,1.2.2,1.4.1",PROMISE-08
+454,System will allow customers to pay for a streaming movie with a pre-paid card.,PROMISE,14,"1.2.2,1.2.4,1.3.1",PROMISE-08
+455,Website shall allow customers to purchase pre-paid cards of $5  $10  or $20 value either by credit card or mail-in payment option.,PROMISE,22,"1.2.2,1.2.1,1.3.1",PROMISE-08
+456,System shall automatically update the main page of the website every Friday  and show the 4 latest movies that have been added to the website.,PROMISE,25,"1.1.2,1.2.2,1.4.1",PROMISE-08
+457,System shall allow users to update their billing and contact information via the \93My Account\94 section of the website.,PROMISE,19,"1.2.2,1.4.1",PROMISE-08
+458,Pre-paid cards shall be distributed via email or via a printed paper card.,PROMISE,13,1.2.5,PROMISE-08
+459,Movies can only be streamed if the customer has purchased a movie  and is within the 2-day time period to stream the movie.,PROMISE,23,"1.1.4,1.3.1",PROMISE-08
+460,Website must be able to support free trial periods with various parameters set by the Izogn Manager.,PROMISE,17,"1.1.4,1.2.2,1.3.2",PROMISE-08
+461,All streaming movie sales will be logged in the database  and accessible by the administrator.,PROMISE,15,"1.4.1,1.4.2",PROMISE-08
+462,All registered customer information shall be stored and maintained in the database  even after the customer cancels their account.,PROMISE,19,"1.4.1,1.4.2",PROMISE-08
+463,Daily usage statistics should be logged  and accessible by the administrator.,PROMISE,11,"1.4.1,1.4.2,1.2.2",PROMISE-08
+464,The owner shall have free access to all of the streaming movies.,PROMISE,12,1.2.2,PROMISE-08
+465,Total lead cycle time must be completed in 5 minutes for 90% of lead volume between the business hours of 8AM CST to 8PM CST; then 3 minutes for 99% of lead volume during off business hours.,PROMISE,37,"2.1.1,2.1.3",PROMISE-09
+466,No lead evaluation will complete in a time period longer than 25 seconds for 97% of all leads processed.,PROMISE,19,2.1.1,PROMISE-09
+467,For leads that process longer than 25 seconds the system will record the event and duration,PROMISE,16,"1.3.1,1.4.1",PROMISE-09
+468,The process must fit within the processing time conditions set forth by the Auto Rep Assignment process in which a lead is assigned within 3 minutes of the total life cycle.,PROMISE,31,2.1.1,PROMISE-09
+469,The lead washing process will operate within the established physical web service structure.,PROMISE,13,"1.6.1,1.2.1,2.2.2",PROMISE-09
+470,The washing process must use a non binding  neutral data format  such as xml  when receiving and processing lead data.,PROMISE,20,"1.2.4,1.2.5",PROMISE-09
+471,Defect reports will be available to technical units on a 24x7 basis.,PROMISE,12,2.4.2,PROMISE-09
+472,Washing parameters will be updated during scheduled maintenance hours.,PROMISE,9,"1.3.2,1.6.2",PROMISE-09
+473,The vendor will verify the invalid lead.,PROMISE,7,1.5.1,PROMISE-09
+474,Vendor will submit a credit validation record to be applied to the enterprise billing system.,PROMISE,15,"1.2.1,1.2.5",PROMISE-09
+475,If a lead is scored to the high range the system will supply the lead data and score to the enterprise system.,PROMISE,22,"1.2.1,1.4.1,1.1.2",PROMISE-09
+476,The leads washing functionality will validate all leads received by the web service for valid data,PROMISE,16,"1.1.1,1.2.4",PROMISE-09
+477,The leads washing functionality will insert all leads captured by the web service.,PROMISE,13,"1.4.1,1.2.5",PROMISE-09
+478,If the leads score falls within the high average score then it will be process by the ARA functionality.,PROMISE,19,"1.1.2,1.1.5",PROMISE-09
+479,If the leads score falls within the medium average then it will be set for manual verification by an Enrollment Coordinator through the eleads system.,PROMISE,25,"1.1.2,1.1.4,1.3.1",PROMISE-09
+480,If the leads score falls within the low average then it will be returned to the supplying vendor,PROMISE,18,"1.1.4,1.3.1",PROMISE-09
+481,The leads washing functionality will compile both contact and academic scoring information for a total score.,PROMISE,16,"1.1.5,1.4.1",PROMISE-09
+482,The leads washing functionality will use the parameters supplied by corporate and schools to score part of the lead.,PROMISE,19,"1.1.5,1.2.1",PROMISE-09
+483,The leads washing functionality will return the lead data supplied to the vendor along with the reason of rejection.,PROMISE,19,"1.1.3,1.1.5,1.2.5",PROMISE-09
+484,The leads washing functionality will have an interface in which lead data parameters can be maintained.,PROMISE,16,"1.2.2,1.4.1",PROMISE-09
+485,The leads washing functionality will verify the users authentication and rights to make parameter updates.,PROMISE,15,"2.5.5,2.5.4",PROMISE-09
+486,The leads washing functionality will store any potential lead duplicates returned by the enterprise system.,PROMISE,15,1.4.2,PROMISE-09
+487,Prior to submitting the lead to the enterprise system the leads washing functionality will assign the lead to an admissions rep.,PROMISE,21,"1.1.2,1.4.1",PROMISE-09
+488,The leads washing functionality shall receive a period list of available reps from the enterprise system.,PROMISE,16,"1.2.1,1.2.4,1.2.5",PROMISE-09
+489,The product shall simulate the look of ships at sea.,PROMISE,10,"1.1.5,1.2.2",PROMISE-10
+490,The product shall display the grids within a circle as a view from a periscope.,PROMISE,15,"1.2.2,2.3.5",PROMISE-10
+491,The product shall display each type of ship in a grid using an image of the specific type of ship.,PROMISE,20,1.2.2,PROMISE-10
+492,When the offensive player takes a shot  the product shall simulate the sound of a ship at sea.,PROMISE,18,"1.1.5,1.2.2",PROMISE-10
+493,When a shot is marked as a miss  the product shall simulate the sound of a shot missing its target.,PROMISE,20,"1.1.5,1.2.2",PROMISE-10
+494,When a shot is marked as a hit  the product shall simulate the sound of a shot hitting its target.,PROMISE,20,"1.1.5,1.2.2",PROMISE-10
+495,When a ship is sunk  the product shall simulate the sound of a sinking ship.,PROMISE,15,"1.1.2,1.2.2",PROMISE-10
+496,The product shall be available 24 hours per day  seven days per week.,PROMISE,13,2.4.2,PROMISE-10
+497,The product shall able to handle a large number of games simultaneously.,PROMISE,12,"2.1.3,2.1.2",PROMISE-10
+498,The response time shall be fast enough to maintain the flow of the game.  The response time shall be no more than 2 seconds for 95% of responses and no more than 4% for the remaining responses.,PROMISE,37,2.1.1,PROMISE-10
+499,The product shall protect the identity of the players. The product shall provide players no access to information that might reveal the identity of another player.,PROMISE,26,2.5.1,PROMISE-10
+500,The product shall be intuitive and self-explanatory.  Nine out ten users shall be able to successfully complete a game with no training.,PROMISE,22,"2.3.1,2.3.2",PROMISE-10
+501,The product shall be available to players who understand English  Spanish and French.  The product shall allow the user to select the language upon accessing the product.,PROMISE,27,"1.2.2,2.3.6",PROMISE-10
+502,The product shall provide players no access to information that might reveal the identity of another player,PROMISE,17,2.5.1,PROMISE-10
+503,The response time shall be fast enough to maintain the flow of the game. The response time shall be no more than 2 seconds for 95% of responses and no more than 4% for the remaining responses.,PROMISE,37,2.1.1,PROMISE-10
+504,The product shall maintain a list of players.,PROMISE,8,1.4.1,PROMISE-10
+505,The product shall allow a user to identify himself or herself as a player.,PROMISE,14,"1.2.2,2.5.5",PROMISE-10
+506,Once a game has been initiated  the product shall make the players assigned to the game unavailable for selection from the list of players.,PROMISE,24,"1.3.1,1.3.2,1.2.2",PROMISE-10
+507,The product shall allow a user to remove himself or herself from the list of players at any time.,PROMISE,19,"1.2.2,1.4.1",PROMISE-10
+508,The product shall make inactive players unavailable for selection from the list of players.,PROMISE,14,"1.2.2,1.1.1",PROMISE-10
+509,The product shall remove players who have been inactive for 24 hours from the list of players.,PROMISE,17,"1.1.2,1.3.1,1.4.1",PROMISE-10
+510,The product shall allow a player to initiate a game by selecting another available player from the list of players.,PROMISE,20,"1.2.2,1.3.1",PROMISE-10
+511,Once a game is initiated  the product shall display a defensive grid to each player,PROMISE,15,"1.1.2,1.2.2",PROMISE-10
+512,Once a game is initiated  the product shall display an offensive grid to each player.,PROMISE,15,"1.2.2,1.1.2",PROMISE-10
+513,The product shall prevent a player from viewing the offensive or defensive grids of the other player.,PROMISE,17,"2.5.1,1.2.2,1.4.1",PROMISE-10
+514,Once a game is initiated  the product shall allow each player to position their 5 ships on their respective defensive grids.,PROMISE,21,"1.3.1,1.3.2,1.2.2",PROMISE-10
+515,The product shall allow a player to position ships horizontally on their grid.,PROMISE,13,"1.2.2,1.3.1",PROMISE-10
+516,The product shall allow the player to position ships vertically on their grid.,PROMISE,13,"1.2.2,1.3.1",PROMISE-10
+517,The product shall allow the player to position ships diagonally on their grid,PROMISE,13,"1.1.1,1.2.2",PROMISE-10
+518,The product shall prevent the player from overlapping ships on their grid.,PROMISE,12,1.1.1,PROMISE-10
+519,When both players have positioned their 5 ships on their defensive grids  the product shall define the status of each player for the first turn.,PROMISE,25,"1.1.2,1.3.1,1.3.2",PROMISE-10
+520,For each turn  the product shall identify one player as offensive status and one player as defensive status.,PROMISE,18,"1.1.2,1.3.1",PROMISE-10
+521,The product shall maintain the status of each player for a turn  either offensive or defensive.,PROMISE,16,"1.3.2,1.4.1",PROMISE-10
+522,At the start of each turn  the product shall notify each player of his or her status.,PROMISE,17,"1.1.2,1.2.2",PROMISE-10
+523,For each turn  the product shall allow the offensive player to define a shot.,PROMISE,14,"1.1.2,1.2.2,1.3.1",PROMISE-10
+524,For each shot  the product shall examine the defensive grid of the defensive player to determine whether the shot was a hit or miss.,PROMISE,24,"1.1.5,1.3.1",PROMISE-10
+525,For each shot  the product shall notify the players whether the shot was a hit or miss.,PROMISE,17,"1.1.5,1.2.2",PROMISE-10
+526,For each shot  the product shall mark the shot as a hit or miss on the defensive grid of the defensive player.,PROMISE,22,"1.1.5,1.2.2",PROMISE-10
+527,For each shot  the product shall mark the shot as a hit or miss on the offensive grid of the offensive player.,PROMISE,22,"1.1.5,1.2.2",PROMISE-10
+528,When the hit results in sinking a ship  the product shall notify the players that the ship was sunk.,PROMISE,19,"1.2.2,1.3.1",PROMISE-10
+529,When the hit results in sinking a ship  the product shall mark the ship as sunk on the defensive grid of the defensive player.,PROMISE,24,"1.1.5,1.2.2,1.3.2",PROMISE-10
+530,When the hit results in sinking a ship  the product shall indicate the type of ship sunk on the defensive grid of the defensive player.,PROMISE,25,"1.2.2,1.1.5",PROMISE-10
+531,When the hit results in sinking a ship  the product shall mark the ship as sunk on the offensive grid of the offensive player.,PROMISE,24,"1.1.5,1.2.2",PROMISE-10
+532,If the shot was marked as a hit  the product shall allow the offensive player to define a shot.,PROMISE,19,"1.2.2,1.1.2",PROMISE-10
+533,If the shot was marked as a miss  the product shall change the status of the offensive player to defensive,PROMISE,20,"1.3.2,1.3.1,1.1.2",PROMISE-10
+534,If the shot was marked as a miss  the product shall change the status of the defensive player to offensive,PROMISE,20,"1.3.1,1.3.2",PROMISE-10
+535,The product shall continue to assign turns until the game is ended.,PROMISE,12,"1.1.2,1.3.1,1.3.2",PROMISE-10
+536,The product shall end a game when a hit by the offensive player results in sinking the last of the defensive player\92s ships  which had not been previously marked as sunk.,PROMISE,31,"1.1.2,1.3.1,1.3.2",PROMISE-10
+537,The product shall allow a player to end a game at any time during the game.,PROMISE,16,"1.3.1,1.3.2",PROMISE-10
+538,When a game is ended  the product shall notify the players that the game is ended.,PROMISE,16,"1.2.2,1.3.1",PROMISE-10
+539,The notification of the game ending will include the reason the game is ended (i.e.  a player has won the game or a player has ended the game).,PROMISE,28,"1.2.2,1.3.1",PROMISE-10
+540,When a game is ended  the product shall allow each player to identify himself or herself as an available player in the list of players.,PROMISE,25,"1.2.2,1.3.1,1.3.2",PROMISE-10
+541,When a game is ended  the product shall allow each player to remove himself or herself from the list of players.,PROMISE,21,"1.2.2,1.3.2,1.4.1",PROMISE-10
+542,The system shall be easy to use by callers and supervisors. Callers and supervisors must be able to accomplish any system task within 2 minutes.,PROMISE,25,"2.3.3,2.1.1",PROMISE-11
+543,The system shall be easy to learn by callers and supervisors. Callers and supervisors shall learn how to use the system within 10 minutes.,PROMISE,24,2.3.2,PROMISE-11
+544,The system shall be responsive. At the DePaul TeleServices Center  when a supervisor uses the system to view a callers schedule  the system response time must be no more than 2 seconds 90% of the time and no more than 5 seconds the rest of the time.,PROMISE,47,2.1.1,PROMISE-11
+545,On a 56k connection  the system response time for all operations must be no more than 6 seconds 90% of the time.,PROMISE,22,2.1.1,PROMISE-11
+546,On a 112k connection or faster  the system response time for all operations must be no more than 3 seconds 90% of the time.,PROMISE,24,2.1.1,PROMISE-11
+547,The system shall have high availability every day of the year.The system must be available for use between 12:00AM and 6:00PM all days of the year.,PROMISE,26,2.4.2,PROMISE-11
+548,The system must be available for use between 7:00AM and 11:59PM all days of the year.,PROMISE,16,2.4.2,PROMISE-11
+549,The product shall be internet browser independent.The product must run using Internet Explorer and Netscape Navigator.,PROMISE,16,2.2.2,PROMISE-11
+550,The product shall ensure that only supervisors can advertise empty time slots.The product must ensure that supervisors are allowed to access advertise empty time slots.,PROMISE,25,"1.3.1,2.5.5",PROMISE-11
+551,The product shall ensure that only supervisors can enter a caller\92s schedule.The product must ensure that supervisors are allowed to access advertise empty time slots.,PROMISE,25,"1.3.1,2.5.2,2.5.5",PROMISE-11
+552,The product shall ensure that only supervisors can view schedule of all callers.The product must ensure that supervisors are allowed to access advertise empty time slots.,PROMISE,26,"1.4.1,1.2.2,2.5.1",PROMISE-11
+553,The interface shall have a simple look. In the interface and usability survey  90% of beta testers must report that the interface is adequately simple.,PROMISE,25,2.3.5,PROMISE-11
+554,The interface shall be appealing to callers and supervisors. In the interface and usability survey  80% of beta testers must report that the interface is appealing.,PROMISE,26,2.3.5,PROMISE-11
+555,The product shall provide GUI based Monitoring Services.System Administrators shall monitor message exchanges will predict and determine problems and will also provide internal and external support.,PROMISE,26,"1.2.2,1.3.1,1.4.1,1.6.2",PROMISE-12
+556,The product shall comply with City of Chicago Application Development Guide Framework.Application Development Framework will provide structured Graphical User Interface.,PROMISE,20,1.2.2,PROMISE-12
+557,The product shall provide Monitoring Services.The product shall be easy for System Administrators and DBAs to use after two weeks of usage.,PROMISE,22,"1.3.1,2.3.2",PROMISE-12
+558,The product shall provide Error Tracking Services.The product shall help the System Administrators and DBAs to resolve transaction errors 99% of the time.,PROMISE,23,"1.1.3,1.6.2,2.4.4",PROMISE-12
+559,The product shall provide Portals.The product shall help System Administrators to analyze the transactions with ad-hoc reporting and KPIs (Key Performance Indicators),PROMISE,22,"1.2.2,1.4.1",PROMISE-12
+560,The product shall provide Asynchronous Messaging.The product shall provide asynchronous messaging to enable parallel processing and reduce the overhead in communications,PROMISE,21,"1.2.5,2.1.1,2.1.2",PROMISE-12
+561,The product shall provide Multi-threading and Load Balancing.The product shall provide multi-threading technology as well as load balancing to overcome data load spikes and traffic.,PROMISE,25,"2.1.1,2.1.2,2.1.3,2.4.2,2.4.3",PROMISE-12
+562,The product shall process messages within 2 seconds.The product shall have a maximum message processing time of 2 seconds,PROMISE,19,2.1.1,PROMISE-12
+563,The product shall poll the system for messages every second.The product shall poll the system for new messages at a maximum of every 1 second.,PROMISE,25,"1.1.2,2.1.1",PROMISE-12
+564,The product shall provide Dynamic Change Support and Transparent resource addition.The product shall support Transparent Resource addition and Dynamic Change support to provide scalability and avoid service interruptions of more than 1 day.,PROMISE,33,"2.1.3,2.4.2,2.6.4,2.7.1",PROMISE-12
+565,The product shall be available 99% of the time. Rationale: To avoid service interruption during busiest customer service response periods. The product shall be available 99.99% of the time for regular business days.,PROMISE,33,2.4.2,PROMISE-12
+566,The product shall be robust.The product shall have fault avoidance based on standards adoption.,PROMISE,14,"2.4.1,2.4.3",PROMISE-12
+567,The product shall be robust with fault tolerance.The product shall have fault tolerance by using recovery technique compensatory transaction and routing around failures.,PROMISE,23,"2.4.3,2.4.4",PROMISE-12
+568,The product shall be able to process all transactions.The product shall process minimum of 1 million transactions per year.,PROMISE,19,2.1.3,PROMISE-12
+569,The product shall be platform independent.The product shall enable access to any type of development environment and platform.,PROMISE,18,2.7.1,PROMISE-12
+570,The product shall interface CSR and Datastream.The product shall exchange messages between CSR and EAM on a real time basis without any direct interfaces between two systems.,PROMISE,27,"1.2.1,1.2.4,1.2.5,2.1.1,2.2.2",PROMISE-12
+571,The product shall continue to operate during upgrade  change or new resource addition.The product shall be able to continue to operate with no interruption in service due to new resource additions.,PROMISE,31,"2.4.2,2.4.3",PROMISE-12
+572,The product shall be updated on a regular basis.The product will have a new major feature introduced every six months and quarterly maintenance releases every six months.,PROMISE,27,"1.6.1,1.6.2",PROMISE-12
+573,The product shall operate with every platform.The product shall accommodate any new technology without any change in its architecture.,PROMISE,19,"2.7.1,2.2.2",PROMISE-12
+574,The product shall have security.The product shall provide authentication  and authorization.,PROMISE,11,"2.5.5,2.5.4",PROMISE-12
+575,The product shall information Security. The product shall enable privacy by encryption WS-Security and Integrity Checking.,PROMISE,16,"2.5.1,2.5.2",PROMISE-12
+576,The product shall have audit capabilities.The product shall store messages for a minimum of one year for audit and transaction tracking purposes.,PROMISE,22,"1.4.1,1.4.2,2.5.4",PROMISE-12
+577,The system shall use IBM and CCR branding standards. The interface must have one IBM logo and one CCR logo.,PROMISE,20,"1.2.2,2.3.5",PROMISE-13
+578,The system shall be displayable on any work computer a CCR user may have. The system interface shall be formatted to display at 800 by 600 pixel resolution.,PROMISE,28,"2.3.3,2.3.5",PROMISE-13
+579,The system interface will use CCR nomenclature. The system must use the same nomenclature used in the existing WCS system and reports,PROMISE,22,"1.2.1,2.2.2",PROMISE-13
+580,The interface must summarize the data in a fashion that\92s appealing to CCR management. Every report type must have at least one high level summary shown in the results dashboard/interface,PROMISE,30,"1.2.2,2.3.1,2.3.5",PROMISE-13
+581,The system must use a point and click interface. 100% of all selection and navigation functionality must be able to be activated/selected by either a mouse or a keyboard,PROMISE,29,"1.2.2,2.3.3,2.3.6",PROMISE-13
+582,The interface shall be easy to use. 90% of users should be able to successfully use the system to generate a report on their first use. The interface should adhere to IBM usability standards.,PROMISE,34,"2.3.2,2.3.3",PROMISE-13
+583,Reports must be easy to generate. Reports must be generated within one button click and exported within one button click (after selecting the report),PROMISE,24,"1.2.2,2.3.3",PROMISE-13
+584,A user shall be able to use the system without instruction after a short amount of time. After one use a user should understand and remember 90% of the system usage and navigation.,PROMISE,33,2.3.2,PROMISE-13
+585,All CCR users shall receive training before the WCS system is deployed. One training session will be held for 100% of CCR users before system deployment (based on a CCR user being available),PROMISE,33,"1.6.1,2.3.2",PROMISE-13
+586,The WCS system shall use appropriate nomenclature and terminology as defined by the Corporate Community Grants organization. All interfaces and reports will undergo usability tests by CCR users.,PROMISE,28,"2.3.1,1.5.1",PROMISE-13
+587,The WCS system shall be available at all times as long as IBM\92s internal intranet W3 is accessible. The WCS system will be available 95% of the time IBM\92s internal intranet W3 is available.,PROMISE,34,2.4.2,PROMISE-13
+588,The WCS system shall have the ability to connect other designated WCS databases currently not included in the system.,PROMISE,19,"1.2.1,1.2.4,1.4.2",PROMISE-13
+589,The WCS system shall have the ability to include data for regions outside the United States and be accessed by users outside of the United States if approved by CCR management.,PROMISE,31,"1.4.1,2.5.4",PROMISE-13
+590,The WCS system shall be run in a Windows environment. The WCS shall be accessed by users through the Internet on an IBM computer running a Windows 2000 or above operating system.,PROMISE,32,"1.2.3,1.2.4,2.7.2",PROMISE-13
+591,The Brio portion of the WCS system must be able to export files in spreadsheet form (Microsoft Excel and Lotus 1-2-3 formats).  Brio will provide buttons in the user interface that produce/export reports in .xls or .123 file formats.,PROMISE,39,"1.1.5,1.2.2",PROMISE-13
+592,The WCS system must run queries to the WCS databases once again (on a specified day) to update the available data available to CCR users. Queries must be made to external databases for data refresh once a week.,PROMISE,38,"1.4.2,1.2.5,1.1.2",PROMISE-13
+593,All changes  updates  and additions to the WCS system shall be updated in the WCS Developer and WCS User Guides. Every change must be reflected in WCS system documentation,PROMISE,29,"1.6.2,2.6.3",PROMISE-13
+594,The system shall only be accessed by authorized Corporate Community Grants (CCR) employees. Users must be authenticated using their IBM intranet user name and password.,PROMISE,25,"2.5.1,2.5.5",PROMISE-13
+595,The WCS system shall not allow automatic logins by any user. Cookies containing WCS login information about a user will not be stored on a user\92s computer.,PROMISE,27,"2.5.1,2.5.5",PROMISE-13
+596,Each team owner will need to use a username and password in order to be authenticated to reach the team owner\92s page,PROMISE,22,"2.5.5,2.5.1",PROMISE-14
+597,The Commissioner will be the only authorized user per league to adjust league settings.,PROMISE,14,"1.3.1,2.5.4,2.5.5",PROMISE-14
+598,Each page shall contain a navigation menu which shows the index into which the current page is contained.,PROMISE,18,1.2.2,PROMISE-14
+599,Each page shall contain a similar format with action items in one location and navigation buttons in a different location.,PROMISE,20,"1.2.2,2.3.3",PROMISE-14
+600,The message board shall contain the 5 most recently posted messages on the league page. The messages will contain up to the first 150 characters of the message.,PROMISE,28,"1.2.2,1.4.1,1.1.4",PROMISE-14
+601,A new user shall be able to navigate through the league and team pages within 30 seconds of reaching the start-up page.,PROMISE,22,"2.1.1,2.3.2",PROMISE-14
+602,Users shall be able to reach the \91add\92  \91drop\92  and \91trade player\92 pages with one click from the team owner\92s page.,PROMISE,21,"1.2.2,2.3.3",PROMISE-14
+603,Users shall be able to view at least 25 NFL player statistics and points on each page.,PROMISE,17,"1.2.2,2.1.3",PROMISE-14
+604,The application shall ask the user to confirm dropping a player or trading a player before performing the action.,PROMISE,19,"1.2.2,2.3.4",PROMISE-14
+605,The application shall be able to complete every user transaction within one fourth of a second of receiving the request over the network.,PROMISE,23,2.1.1,PROMISE-14
+606,The application shall have a downtime of at most 10 minutes per year.,PROMISE,13,2.4.2,PROMISE-14
+607,The application shall run on a web application server.,PROMISE,9,"1.6.1,2.2.2",PROMISE-14
+608,A primary database will be used to store cached data for active users.,PROMISE,13,1.4.2,PROMISE-14
+609,A secondary database will be used to store historical statistics and data.,PROMISE,12,"1.4.1,1.4.2",PROMISE-14
+610,Application updates shall occur between 3AM and 6 AM CST on Wednesday morning during the middle of the NFL season.,PROMISE,20,"1.6.1,2.1.1",PROMISE-14
+611,New System version releases shall be released at the beginning of each NFL season.,PROMISE,14,1.6.1,PROMISE-14
+612,The RFS system should be available 24/7  especially during the budgeting period. The RFS system shall be available 90% of the time all year  and 98% during the budgeting period. 2% of the time  the system will become available within 1 hour of the time that the situation is reported.,PROMISE,50,"2.4.2,2.4.4",PROMISE-15
+613,98% of the user workstations shall meet the minimum hardware requirements prior to implementation. Minimum Hard Disk Space:  400MB.,PROMISE,19,"2.1.2,1.6.1",PROMISE-15
+614,98% of the user workstations shall meet the minimum software requirements prior to implementation: Microsoft Internet Explorer 5.0. Microsoft .NET Framework 1.1. Microsoft Internet Explorer Web Controls,PROMISE,27,"1.6.1,2.7.2",PROMISE-15
+615,The RFS system should be able to easily interface with the BDW environment  in order to load the data. \95	7 data files shall be received from the BDW and loaded into the RFS system within 3 hours one day prior to the start of budgeting process  every year. The data will be as of October month-end. 	Test files (7) shall be loaded up to 5 times throughout the year  from the BDW.,PROMISE,73,"1.2.1,1.4.1,1.1.2,2.1.1",PROMISE-15
+616,Changes to revenue and expense formulae must be applied to the RFS system  every year  prior to the budgeting process start. Revenue and expense formulae will be updated within one week of their receipt  after which 2 weeks will be allotted to testing of the budget calculations  to be conducted jointly by the project development team and PCG Finance.,PROMISE,59,"1.1.2,1.5.1,1.6.1",PROMISE-15
+617,New branches/complexes/districts/regions and revenue/expense accounts added to the BDW  must be reflected in the RFS system. 100% of the entities (mentioned above) available as of October month-end  will be loaded into the RFS system  prior to the budget start process.,PROMISE,40,"1.1.2,1.2.1,1.4.1,1.4.2",PROMISE-15
+618,Only authorized user shall access the RFS system. ONLY users that exist in the UAS system  with the RFS system assigned to their role(s)  shall access the RFS system and use it.,PROMISE,32,"2.5.5,2.5.4,1.2.1",PROMISE-15
+619,User access should be limited to the permissions granted to their role(s) Each level in the PCG hierarchy will be assigned a role and users will be assigned to these roles. Access to functionality within RFS system is dependent on the privileges/permission assigned to the role..,PROMISE,46,"2.5.1,2.5.4,2.5.5",PROMISE-15
+620,The product must comply with the intranet page standards and requirements of ENET Securities. 95% of the product look & feel will be approved by the Architecture group  prior to implementation. The remaining 5% will be corrected and approved within one month of product release.,PROMISE,45,2.3.5,PROMISE-15
+621,The intranet pages should display appropriately in all resolutions  from 800x600 and higher. The display of all the pages will be correct in 95% of the resolutions  prior to implementation. The remaining 5% will be corrected within a week of notification of the incorrect display.,PROMISE,45,"2.3.5,1.6.2",PROMISE-15
+622,The users should be able to easily use the system to successfully complete their budgets  within the stipulated time for completion. With a week of training prior to product implementation  98% of the users shall complete their budgets within the stipulated time.,PROMISE,42,"2.3.2,2.3.3",PROMISE-15
+623,The product interface should be fast. The response time of the product interface should not exceed 2 seconds 90% of the time. For 10% of the time  the response time should not be more than 10 seconds.not be more than 10 seconds.,PROMISE,42,2.1.1,PROMISE-15
+624,The system shall operate on Unix and Windows operating systems.,PROMISE,10,2.7.1,PROMISE-16
+625,The system shall be evoked by typing “pine” into a command or shell prompt.,PROMISE,14,1.2.2,PROMISE-16
+626,The system shall use the SMTP mail protocol.,PROMISE,8,"1.2.5,2.2.2",PROMISE-16
+627,The system shall support the ability to perform a send and receive operation.,PROMISE,13,"1.2.5,1.3.1",PROMISE-16
+628,The system shall support the ability to perform a send only operation.,PROMISE,12,"1.3.1,1.3.2",PROMISE-16
+629,The system shall support the ability to perform a receive only operation.,PROMISE,12,1.3.2,PROMISE-16
+630,The system shall use a text-based interface to display a listing of available mail.,PROMISE,14,1.2.2,PROMISE-16
+631,The system shall have a help system that offers tips and explanation for each screen and each item on the screens upon demand.,PROMISE,23,"1.2.2,2.3.2,2.3.3",PROMISE-16
+632,The system shall display and embed in each message a date/timestamp of when the message was sent.,PROMISE,17,"1.2.2,1.4.1",PROMISE-16
+633,The system shall allow a text search that users may use to find mail messages.,PROMISE,15,"1.1.5,1.2.2,1.4.1",PROMISE-16
+634,The system search feature should support the use of regular expressions in search.,PROMISE,13,"1.1.5,1.2.2",PROMISE-16
+635,The system shall provide an option to withdraw money.,PROMISE,9,"1.3.1,1.2.2",PROMISE-17
+636,The system shall query the user for the amount of money.,PROMISE,11,1.2.2,PROMISE-17
+637,The system shall query the user for the account type.,PROMISE,10,1.2.2,PROMISE-17
+638,The system shall validate the amount is available in the user’s account before releasing funds to the user.,PROMISE,18,1.1.1,PROMISE-17
+639,The system shall validate the amount is a multiple of $20.,PROMISE,11,1.1.1,PROMISE-17
+640,The system shall debit the user’s account upon withdrawal of funds.,PROMISE,11,"1.1.5,1.4.2",PROMISE-17
+641,The system shall be able to issue a specific amount of money to the user.,PROMISE,15,"1.1.5,1.3.1",PROMISE-17
+642,The meeting scheduler system shall be able to select a participant as an important participant.,PROMISE,15,"1.2.2,1.4.1",PROMISE-18
+643,The meeting scheduler system shall cancel a meeting due to canceling of an important participant.,PROMISE,15,1.3.1,PROMISE-18
+644,The meeting scheduler system shall reschedule a meeting to support conflict resolutions.,PROMISE,12,"1.3.1,1.1.2",PROMISE-18
+645,The meeting scheduler shall be accessed from the Web.,PROMISE,9,1.2.2,PROMISE-18
+646,The meeting scheduler system may (optionally) automatically propose another meeting if current meeting is canceled by an important participant.,PROMISE,19,"1.1.2,1.3.1",PROMISE-18
+647,The meeting scheduler system may provide the “meeting initiator” a summary of the scan of “potential meeting participants” showing available “time slots” and schedule conflicts as a means of informing the “meeting initiator” of the overall results of the system.,PROMISE,40,"1.1.5,1.2.2,1.4.1",PROMISE-18
+648,The meeting scheduler system may be able to include an agenda for a meeting proposal.,PROMISE,15,"1.4.1,1.2.2",PROMISE-18
+649,The meeting scheduler system may suggest a “virtual meeting” for available “time slots” if no location is available or feasible for the meeting.,PROMISE,23,"1.1.4,1.1.5",PROMISE-18
+650,The meeting scheduler system may be able to include a list of required equipment for a meeting proposal.,PROMISE,18,"1.4.1,1.2.2",PROMISE-18
+651,A meeting scheduler system will temporarily reserve the “time slots” for the proposed meeting.,PROMISE,14,"1.3.1,1.4.1",PROMISE-18
+652,A meeting scheduler system will inform the “potential meeting participant” of the meeting.,PROMISE,13,"1.2.5,1.3.1",PROMISE-18
+653,The system must be easy to use by both managers and chefs such that they do not need to read an extensive amount of manuals.,PROMISE,25,2.3.2,PROMISE-19
+654,The system must be quickly accessible by both managers and chefs.,PROMISE,11,"2.1.1,2.3.3",PROMISE-19
+655,The system must be intuitive and simple in the way it displays all relevant data and relationships.,PROMISE,17,"2.3.2,2.3.3,2.3.5",PROMISE-19
+656,The menus of the system must be easily navigable by the users with buttons that are easy to understand.,PROMISE,19,"2.3.1,2.3.3",PROMISE-19
+657,All the functions of the system must be available to the user every time the system is turned on.,PROMISE,19,2.4.2,PROMISE-19
+658,The calculations performed by the system must comply according to the norms set by the user and should not vary unless explicitly changed by the user.,PROMISE,26,"1.1.5,1.1.4",PROMISE-19
+659,The client should agree to EULA before using our software.,PROMISE,10,"1.2.2,1.3.1",PROMISE-19
+660,All Web pages generated by the system shall be fully downloadable in no more than 10 seconds over a 40KBps modem connection.,PROMISE,22,2.1.1,PROMISE-20
+661,Responses to queries shall take no longer than 7 seconds to load onto the screen after the user submits the query.,PROMISE,21,2.1.1,PROMISE-20
+662,The system shall display confirmation messages to users within 4 seconds after the user submits information to the system.,PROMISE,19,"1.2.2,2.1.1",PROMISE-20
+663,All network transactions that involve financial information or personally identifiable information shall be encrypted.,PROMISE,14,2.5.1,PROMISE-20
+664,Users shall be required to log in to the Cafeteria Ordering System for all operations except viewing a menu.,PROMISE,19,"1.3.2,2.5.4,2.5.5",PROMISE-20
+665,Patrons shall log in according to the restricted computer system access policy.,PROMISE,12,"1.2.2,2.5.4,2.5.5",PROMISE-20
+666,The system shall permit only cafeteria staff members who are on the list of authorized Menu Managers to create or edit menus.,PROMISE,22,"2.5.1,2.5.2,2.5.4,2.5.5",PROMISE-20
+667,Only users who have been authorized for home access to the corporate Intranet may use the COS from non-company locations.,PROMISE,20,2.5.5,PROMISE-20
+668,Programmers and application developers will have access to source code to address bugs or system enhancements as deemed necessary. Network Administrator and DBA support is also required to maintain a 24x7 system uptime.,PROMISE,33,"1.6.2,2.6.4,2.4.2",PROMISE-21
+669,System security and access levels are provided in the online system. There are varying levels of system access and functional authority. Each student’s access is limited to his/her own registration records. Only authorized system administrator(s) has access to all student registration records.,PROMISE,42,2.5.1,PROMISE-21
+670,The online registration system is “self-service style” system that shall initially address the student registration needs.,PROMISE,16,"1.3.1,1.2.2",PROMISE-21
+671,All data entry forms for the application should match their Microsoft Excel hardcopy counterparts as closely as possible. Hardcopies of these forms were provided to the design team during the second requirements interview.,PROMISE,33,"1.2.2,2.3.1,2.3.5",PROMISE-22
+672,95% of users will not need to read the user manual to be able to use the application.,PROMISE,18,2.3.2,PROMISE-23
+673,Changes made to the Manage My ID website can be adopted without altering the iOS application.,PROMISE,16,"2.7.1,2.6.1",PROMISE-23
+674,The application should be connected to the Internet.,PROMISE,8,"1.2.5,1.3.2",PROMISE-24
+675,The application should be connected to the GPS device.,PROMISE,9,"1.2.3,1.2.5",PROMISE-24
+676,The application should be easy to extend. The code should be written in a way that it favors implementation of new functions.,PROMISE,22,"2.6.4,2.6.1",PROMISE-24
+677,Test environments should be built for the application to allow testing of the applications different functions.,PROMISE,16,1.5.1,PROMISE-24
+678,The application should be portable with iOS and Android.,PROMISE,9,2.7.1,PROMISE-24
+679,The system shall show a tabbed display (or equivalent functionality) with the campus map on one tab and info on the most recently announced building on the other.,PROMISE,28,"1.2.2,1.4.1",PROMISE-25
+680,The system shall allow the user to scroll the campus map from the campus map tab.,PROMISE,16,"1.2.2,2.3.3",PROMISE-25
+681,The campus map shall provide visual clues regarding what areas have prepared audio and therefore may be selected.,PROMISE,18,"1.2.2,2.3.1",PROMISE-25
+682,The campus map shall have a pause/resume button. The pause and resume button will allow the user to scroll and select other buildings without being interrupted by the automatic search and announce feature.,PROMISE,33,"1.2.2,1.3.2,1.1.2",PROMISE-25
+683,The system shall provide a way to return to the startup screen.,PROMISE,12,"1.2.2,1.3.2",PROMISE-25
+684,It should generate a report about registered complaint to the admin and response report to the user who has submitted his queries.,PROMISE,22,"1.4.1,1.2.2",PROMISE-26
+685,The system should maintain correct schedules of labs and the documentation of all the lab equipment.,PROMISE,16,"1.4.1,1.4.2",PROMISE-26
+686,The system should use the company colors and logos.,PROMISE,9,2.3.5,PROMISE-27
+687,The system shall be capable of restoring itself to its previous state in the event of failure (e.g. a system crash or power loss).,PROMISE,24,2.4.4,PROMISE-27
+688,The system shall be able to display a menu at all times to facilitate manual order taking should the need arise.,PROMISE,21,"1.2.2,2.4.2",PROMISE-27
+689,The system shall utilise periodic 30-second keep-alive messages between tablets and the server to monitor tablet operational status.,PROMISE,18,"1.2.5,1.3.1,2.1.1",PROMISE-27
+690,The system shall flag tablets that fail to send timely keep-alive messages as non-operational and disassociate the assigned waiter from the tablet.,PROMISE,22,"1.1.3,1.3.1,1.3.2",PROMISE-27
+691,A waiter password used for tablet login must have a bit-strength of at least 64 bits.,PROMISE,16,2.5.5,PROMISE-27
+692,A waiter password used for tablet login must be changed every three months.,PROMISE,13,"2.5.1,2.5.5",PROMISE-27
+693,A waiter shall only be able to log into one tablet at any given instance of time.,PROMISE,17,"2.5.4,2.5.5",PROMISE-27
+694,A waiter that attempts to log into a second tablet while already logged into another tablet shall be rejected and notified through both tablets.,PROMISE,24,"1.1.3,1.2.2,1.3.1,1.3.2",PROMISE-27
+695,A display shall not require a user to log in.,PROMISE,10,"1.2.2,2.5.5",PROMISE-27
+696,A surface computer shall not require a user to log in.,PROMISE,11,"2.5.4,2.5.5",PROMISE-27
+697,A tablet shall require a user to log in using a username and password.,PROMISE,14,"2.5.5,2.5.4",PROMISE-27
+698,The system will fully function in major browsers.,PROMISE,8,"2.2.1,2.7.1",PROMISE-28
+699,The system will support mobile users in some way.,PROMISE,9,2.7.1,PROMISE-28
+700,Responses to view information shall take no longer than 5 seconds to appear on the screen.,PROMISE,16,2.1.1,PROMISE-29
+701,The system shall accommodate large data items without fault.,PROMISE,9,"2.1.3,2.4.3",PROMISE-29
+702,System will use secured database.,PROMISE,5,"1.4.2,2.5.1,2.5.2",PROMISE-29
+703,Unauthorised users can only read data without modifying anything.,PROMISE,9,2.5.2,PROMISE-29
+704,ABS shall handle all expected and unexpected errors in ways that prevent loss in information and long downtime period.,PROMISE,19,"1.1.3,2.4.2,2.4.3,2.4.4,2.5.2",PROMISE-29
+705,Authenticate and Login user to the web app.,PROMISE,8,"1.2.2,2.5.5",PROMISE-30
+706,Enable new users to register to the tech support system.,PROMISE,10,"1.2.2,1.4.2,1.1.1",PROMISE-30
+707,Enable a registered user to change his password if he forgets his password.,PROMISE,13,"1.2.2,1.3.1,1.4.2,2.5.5",PROMISE-30
+708,Enable a registered user to view his profile. Additional information viz. questions asked by him and answers posted by him are also displayed.,PROMISE,23,"1.2.2,1.4.1",PROMISE-30
+709,Enable a user to view questions and their corresponding answers.,PROMISE,10,"1.2.2,1.4.1",PROMISE-30
+710,Enable a logged in user to ask questions.,PROMISE,8,"1.2.2,1.3.1",PROMISE-30
+711,Enable a logged in user to post answers.,PROMISE,8,"1.1.5,1.2.2,1.3.1,1.4.1",PROMISE-30
+712,Enable a logged in user to up vote and down vote answers.,PROMISE,12,"1.2.2,1.3.1,1.3.2",PROMISE-30
+713,Provide an interface for the admin to approve posts so that posts are not visible without admin approval.,PROMISE,18,"1.2.2,1.1.2",PROMISE-30
+714,Enable the admin to generate reports which contains all the posts and their corresponding replies.,PROMISE,15,"1.4.1,1.2.2",PROMISE-30
+715,Information transmission should be securely transmitted to server without any changes in information.,PROMISE,13,"2.5.1,2.5.2",PROMISE-30
+716,Be intuitive even to first time users,PROMISE,7,2.3.2,PROMISE-30
+717,Flea Market system will interface with the web server and RDBMS software using APIs provided by the implementation language,PROMISE,19,"1.2.1,1.2.4",PROMISE-31
+718,All transactions at the Flea Market require a valid user ID and password.,PROMISE,13,"2.5.5,2.5.4",PROMISE-31
+719,Secure data transfer over the Internet could be provided using SSL encryption that will be configured by the host system administrator.,PROMISE,21,"2.5.1,2.5.2,2.5.5",PROMISE-31
+720,The IP addresses where the transaction was made from will be logged.,PROMISE,12,"1.4.1,2.5.4",PROMISE-31
+721,User passwords will be stored in the database in an encrypted format.,PROMISE,12,"2.5.1,1.4.2",PROMISE-31
+722,Most of the system functions will be controlled using the administrative interface.,PROMISE,12,1.2.2,PROMISE-31
+723,Detailed documentation of the code and SRS will enable easy maintenance of the Flea Market.,PROMISE,15,"2.6.3,2.6.4",PROMISE-31
+724,Information recorded must include an optional field for context.,PROMISE,9,"1.4.1,1.4.2",PROMISE-32
+725,Information should be tagged according to who is entering the data.,PROMISE,11,"1.4.1,2.5.4",PROMISE-32
+726,It must be able to download the most recent medical record.,PROMISE,11,"1.3.1,1.4.1,1.2.5",PROMISE-32
+727,It must store the most recent copy of information in its application data folder.,PROMISE,14,1.4.1,PROMISE-32
+728,It must only update the parts that have changed when connecting to the server.,PROMISE,14,"1.4.1,2.1.2",PROMISE-32
+729,It must be able to change and update information on the server.,PROMISE,12,"1.4.1,1.4.2",PROMISE-32
+730,The application must log the user out when it is exited.,PROMISE,11,"1.3.1,1.3.2,2.5.1,2.5.4",PROMISE-32
+731,A correct combination of username and password is required for a user to login.,PROMISE,14,"1.1.1,2.5.5",PROMISE-32
+732,It should give a drill-down view of all data in the medical record after logging in.,PROMISE,16,"1.2.2,1.3.2,1.4.1",PROMISE-32
+733,The user must be able to set an option to hide information based on who has tagged it.,PROMISE,18,"1.2.2,1.4.1,2.5.1",PROMISE-32
+734,The user must be able to add photos from his/her photo library to his/her medical record.,PROMISE,16,"1.2.2,1.4.1",PROMISE-32
+735,It must allow a user to login.,PROMISE,7,"1.2.2,1.3.1",PROMISE-32
+736,It must allow a user to logout.,PROMISE,7,"1.2.2,1.3.1",PROMISE-32
+737,All information must be viewable on the website.,PROMISE,8,"1.2.2,1.4.1",PROMISE-32
+738,All information must be updatable on the website.,PROMISE,8,"1.4.1,1.4.2,1.2.2",PROMISE-32
+739,It must allow a user to download a backup of their medical information.,PROMISE,13,"1.4.1,1.2.2",PROMISE-32
+740,Logout must be automatic after 1 hour of inactivity.,PROMISE,9,"2.5.1,2.5.4",PROMISE-32
+741,Full data backups must be created daily.,PROMISE,7,"1.6.2,2.4.4",PROMISE-32
+742,A user must be logged on to be able to view or edit any medical information.,PROMISE,16,"1.3.2,2.5.1,2.5.2,2.5.4,2.5.5",PROMISE-32
+743,Each account must securely store all of its data.,PROMISE,9,"2.5.1,2.5.2",PROMISE-32
+744,Each account must have a separate identifying account number.,PROMISE,9,"1.4.1,1.4.2",PROMISE-32
+745,The system shall allow user to choose filling that they want.,PROMISE,11,1.2.2,PROMISE-33
+746,The system shall allow user to choose their preferable topping.,PROMISE,10,1.2.2,PROMISE-33
+747,The system shall allow user to decorate their doughnut.,PROMISE,9,"1.2.2,1.3.1",PROMISE-33
+748,The system shall give the user an opportunity for the user to choose the selection of doughnut provided.,PROMISE,18,1.2.2,PROMISE-33
+749,The system should take the customer name.,PROMISE,7,"1.1.5,1.2.2,1.4.1",PROMISE-33
+750,The system should keep the customer contact number.,PROMISE,8,"1.4.1,1.4.2",PROMISE-33
+751,The system should keep the customer email.,PROMISE,7,"1.4.1,1.4.2",PROMISE-33
+752,The system should ask the user to key in the pickup date.,PROMISE,12,1.2.2,PROMISE-33
+753,The system should require the user to state time when should the doughnut be delivered.,PROMISE,15,"1.1.1,1.2.2",PROMISE-33
+754,The system should have to keep the location where the doughnut will be send.,PROMISE,14,"1.4.1,1.4.2",PROMISE-33
+755,The website is available whenever the users want to use it.,PROMISE,11,2.4.2,PROMISE-33
+756,The system use SSL (secured socket layer) in all transactions that include any confidential customer information.,PROMISE,16,2.5.1,PROMISE-34
+757,The system must automatically log out all customers after a period of inactivity.,PROMISE,13,"1.3.2,2.5.1,2.3.4",PROMISE-34
+758,The system should not leave any cookies on the customer’s computer containing the user’s password.,PROMISE,15,2.5.1,PROMISE-34
+759,The system’s back-end servers shall only be accessible to authenticated administrators.,PROMISE,11,"2.5.1,2.5.5",PROMISE-34
+760,Sensitive data will be encrypted before being sent over insecure connections like the internet.,PROMISE,14,2.5.1,PROMISE-34
+761,The system provides storage of all databases on redundant computers with automatic switchover.,PROMISE,13,"2.4.2,2.4.3,2.4.4",PROMISE-34
+762,The reliability of the overall program depends on the reliability of the separate components. The main pillar of reliability of the system is the backup of the database which is continuously maintained and updated to reflect the most recent changes.,PROMISE,40,2.4.4,PROMISE-34
+763,An end-user may use this system on any OS; either it is Windows or Linux.,PROMISE,15,2.7.1,PROMISE-34
+764,The logo and the current basic design of registration system should be displayed. The system should be attractive according to the clients. The design and the color should make users feel comfortable when using the system instead of flashing useless colors on the screen. The design should also reflect the seriousness of the environment.,PROMISE,54,"1.2.2,2.3.5,2.3.1",PROMISE-35
+765,The system should be able to manage all the information incoming from the database and the catalogue.,PROMISE,17,"1.4.1,1.4.2",PROMISE-35
+766,The product is Web based therefore it will be used in any environment that allows Web access.,PROMISE,17,2.7.1,PROMISE-35
+767,For the system to successfully operate the registration system should be integrated with other IT services and the portal.,PROMISE,19,"1.2.1,1.2.4",PROMISE-35
+768,The system should need to be entirely self-supporting since the users would be using it only to register courses.,PROMISE,19,1.6.2,PROMISE-35
+769,The Web interface should be compatible with standards in order to be usable via all major Web browsers in a wide variety of environments.,PROMISE,24,2.2.2,PROMISE-35
+770,Everyone (stakeholders and guests) can have access to the system and the catalogue. Every client must have secure and private access to his/her data. The  and the service man can have access to every part of the system. All these accesses (except the “guest tour” access) require identification through ID and password.,PROMISE,52,"2.5.1,2.5.4,2.5.5",PROMISE-35
+771,The system will develop a security system that will reduce to the minimum the possibility of corruption from systems and/or humans.,PROMISE,21,"2.5.2,2.5.4,2.5.5",PROMISE-35
+772,The Operational Interface shall have a Mean Time Between Failures of no less than 7 days.,PROMISE,16,2.4.1,PROMISE-36
+773,The system shall be available 99.5% of the time.,PROMISE,9,2.4.2,PROMISE-36
+774,The software system needs a robust security mechanism in place so that unauthorized users are not allowed access to parts of the system.,PROMISE,23,"2.5.1,2.5.5",PROMISE-36
+775,Each user shall either be trusted or not trusted.,PROMISE,9,2.5.5,PROMISE-36
+776,All source code and development related documents shall be controlled under a version control system.,PROMISE,15,"1.6.2,2.6.4,2.5.4",PROMISE-36
+777,All source code shall adhere to an agreed upon and well-defined set of coding standards for each development language used.,PROMISE,20,"2.6.3,2.6.4,2.6.5",PROMISE-36
+778,Since the software must run on several popular hardware platforms and the goal is to achieve a reasonable level of platform independence.,PROMISE,22,2.7.1,PROMISE-36
+779,High level of performance requires high speed network and high level of connectivity.,PROMISE,13,"2.1.1,2.1.2,2.1.3",PROMISE-37
+780,The available server must be reliable and the network connectivity in the supermarket should be proper for smooth flow of all operations and data.,PROMISE,24,"2.4.2,2.4.3",PROMISE-37
+781,Every user of the software is provided a unique login ID and a password which is stored in the database hashed by SHA2 algorithm.,PROMISE,24,"1.4.1,1.4.2,2.5.1,2.5.4,2.5.5",PROMISE-37
+782,The software is available for use from the supermarket opening time to the closing time.,PROMISE,15,"2.4.2,1.3.2",PROMISE-37
+783,The system shall accommodate high number of items and users without any fault.,PROMISE,13,"2.1.3,2.4.3",PROMISE-38
+784,System use shall not cause any harm to human users.,PROMISE,10,"2.3.4,2.4.3",PROMISE-38
+785,System will use secured database,PROMISE,5,"1.4.2,2.5.1,2.5.2",PROMISE-38
+786,Normal users can just read information but they cannot edit or modify anything except their personal and some other information.,PROMISE,20,"1.4.1,2.5.2",PROMISE-38
+787,System will have different types of users and every user has access constraints.,PROMISE,13,2.5.1,PROMISE-38
+788,Control the database and keep track of all records of customers and employee details.,PROMISE,14,"1.4.1,1.4.2",PROMISE-38
+789,Contact with the vendors and give permission to sell their product under the site after testing the product’s quality.,PROMISE,19,"1.3.1,1.5.1,1.6.1",PROMISE-38
+790,View the details of all employees and control the whole site.,PROMISE,11,"1.4.1,1.3.1,1.2.2",PROMISE-38
+791,Customers must have a valid login id to enter into the site.,PROMISE,12,"1.1.1,2.5.4,2.5.5",PROMISE-38
+792,New users can sign up by creating new ID.,PROMISE,9,"1.2.2,1.3.1,1.4.1",PROMISE-38
+793,Can view all available products and can compare them and make a choice for purchasing products.,PROMISE,16,"1.2.2,1.3.1,1.4.1",PROMISE-38
+794,Can purchase any product through valid credit card.,PROMISE,8,"1.3.1,1.1.1,1.2.4",PROMISE-38
+795,Can give feedback to the 24X7 Customer Care Service center about their impression for the site and services.,PROMISE,18,"1.2.2,1.2.5,1.4.1",PROMISE-38
+796,Customer must logout of the site after purchasing products.,PROMISE,9,"1.1.2,2.5.1",PROMISE-38
+797,Can only visit the site without registration.,PROMISE,7,"1.3.2,1.2.2",PROMISE-38
+798,Vendors must take permission from the Administrator for selling their products under the site. Administrator will test product’s quality according to its market price to permit vendor for selling purpose.,PROMISE,30,"1.1.2,1.3.1,1.5.1",PROMISE-38
+799,Can consult with the Administrator regarding product’s quality and advertisements.,PROMISE,10,"1.2.2,1.2.5",PROMISE-38
+800,View the personal details of the customer.,PROMISE,7,"1.2.2,1.4.1",PROMISE-38
+801,Responsible for properly allocating the selected product according to the customer’s choice and delivering product to the customer.,PROMISE,18,1.3.1,PROMISE-38
+802,Keep track of each product item’s stocks for selling purpose.,PROMISE,10,"1.4.1,1.4.2",PROMISE-38
+803,Responsible for informing administrator when any product item’s stock goes under the minimum level.,PROMISE,14,"1.3.1,1.4.1",PROMISE-38
+804,Taking permission from the Administrator for the product to be purchased from vendor.,PROMISE,13,"1.1.2,1.3.1",PROMISE-38
+805,Responsible for managing stocks of each product items.,PROMISE,8,1.4.1,PROMISE-38
+806,Keep track of all the payment transactions made by the customers and update the payment information.,PROMISE,16,"1.4.1,1.4.2",PROMISE-38
+807,Responsible for contacting the banks for the validation of the a/c number provided by the customer while purchasing and make the transaction from the given a/c.,PROMISE,26,"1.1.1,1.2.5,1.3.1",PROMISE-38
+808,Consult with the Administrator about the payment details of the customers for the updating of the database.,PROMISE,17,"1.2.2,1.1.2,1.4.2",PROMISE-38
+809,Provide feasible solutions to the customers on their complaints and queries.,PROMISE,11,"1.3.1,1.2.5,1.4.1",PROMISE-38
+810,The system should require the user to state time when should the doughnut be delivered,PROMISE,15,"1.1.1,1.2.2",PROMISE-39
+811,The system is expected to have reasonable short time response. The voter should be able to login and should be able to get response for his requests in 2-3 seconds.,PROMISE,30,2.1.1,PROMISE-40
+812,The data transaction between client and server must be encrypted using SSL technology.,PROMISE,13,"2.5.1,2.5.2,2.5.5",PROMISE-40
+813,All the passwords that are generated or accepted must be stored in database in an encrypted form.,PROMISE,17,"2.5.1,1.4.2",PROMISE-40
+814,To prevent attacks the system should generate random word and ask the user to enter it correctly for multiple tryings.,PROMISE,20,"1.5.1,2.5.5,1.1.1,1.2.2",PROMISE-40
+815,The system should warn ECA users about the malfunction of the system.,PROMISE,12,"1.1.3,1.2.2",PROMISE-40
+816,The system should be simple to use,PROMISE,7,2.3.3,PROMISE-40
+817,The physician/pharmacist must have a valid user login to access the system.,PROMISE,12,"2.5.5,2.5.4",PROMISE-42
+818,A failed login will alert the physician/pharmacist.,PROMISE,7,"1.1.3,2.5.4",PROMISE-42
+819,A list of available patients is displayed after login.,PROMISE,9,"1.1.2,1.2.2",PROMISE-42
+820,An error message alerts when an invalid patient is entered.,PROMISE,10,"1.1.1,1.1.3,1.2.2,2.3.4",PROMISE-42
+821,Backspace/reset capability is implemented for typing errors.,PROMISE,7,"1.2.2,2.3.4",PROMISE-42
+822,Selected or specified patient’s information is loaded.,PROMISE,7,"1.4.1,1.4.2",PROMISE-42
+823,Return to List is available if the patient loaded is not correct.,PROMISE,12,"1.2.2,1.1.3,2.3.4",PROMISE-42
+824,Navigation to each selected tab.,PROMISE,5,1.2.2,PROMISE-42
+825,The font will be larger enough for easy reading.,PROMISE,9,2.3.6,PROMISE-42
+826,Icons will clearly illustrate the feature it represents.,PROMISE,8,"2.3.1,2.3.5",PROMISE-42
+827,Basic Patient information is showed first.,PROMISE,6,"1.2.2,2.3.1",PROMISE-42
+828,Customized information is displayed.,PROMISE,4,"1.2.2,1.4.1",PROMISE-42
+829,Each entry is shown in full.,PROMISE,6,"1.2.2,2.3.1",PROMISE-42
+830,The text and time/date of a note that has been entered is displayed starting with most recent.,PROMISE,17,"1.2.2,1.1.5",PROMISE-42
+831,New and Delete buttons will allow the physician/pharmacist to add a notation to the patient’s file.,PROMISE,16,"1.2.2,1.3.1,1.4.1,1.4.2",PROMISE-42
+832,A description and time/date of each prescription that has been ordered or given is displayed starting with most recent.,PROMISE,19,"1.2.2,1.1.2,1.4.1",PROMISE-42
+833,All users of the system shall login using some form of unique identification.,PROMISE,13,"2.5.5,2.5.4",PROMISE-43
+834,All login attempts shall be done so in a secure manner.,PROMISE,11,"2.5.1,2.5.5",PROMISE-43
+835,The system shall be compatible with the Microsoft Windows Operating System.,PROMISE,11,2.7.1,PROMISE-43
+836,The system shall allow the administrator to remove equipment.,PROMISE,9,"1.3.1,1.2.2,1.4.1",PROMISE-45
+837,The system shall allow the administrator to install additional distributed location templates.,PROMISE,12,1.6.1,PROMISE-45
+838,The system shall allow the administrator to remove physical locations.,PROMISE,10,"1.3.1,1.2.2,1.4.1",PROMISE-45
+839,The system shall allow administrators to define negotiation rules for the organization.,PROMISE,12,"1.2.2,1.4.1,1.4.2",PROMISE-45
+840,The system shall give the mediator privileges to schedule location and equipment resources.,PROMISE,13,1.3.1,PROMISE-45
+841,The system shall allow the mediator to negotiate a meeting date.,PROMISE,11,"1.2.2,1.3.1",PROMISE-45
+842,The system shall allow the mediator to solve a date conflict.,PROMISE,11,"1.3.1,1.2.2",PROMISE-45
+843,The system shall allow the mediator to negotiate a location / equipment.,PROMISE,12,"1.2.2,1.3.1",PROMISE-45
+844,The system shall allow the mediator to solve a location conflict.,PROMISE,11,"1.3.1,1.2.2",PROMISE-45
+845,The system shall allow the mediator to send and receive messages from users.,PROMISE,13,"1.2.2,1.2.5",PROMISE-45
+846,The system shall allow the initiator to view the information of any meetings which they initiated.,PROMISE,16,"1.2.2,1.4.1",PROMISE-45
+847,The system shall allow the initiator to cancel any meetings which they initiated.,PROMISE,13,"1.3.1,1.2.2",PROMISE-45
+848,The system shall allow the initiator to send and receive messages from users.,PROMISE,13,"1.2.2,1.2.5",PROMISE-45
+849,The system shall authenticate users at the beginning each session.,PROMISE,10,"1.1.2,2.5.5",PROMISE-45
+850,The system shall allow the user to view their schedule.,PROMISE,10,"1.2.2,1.4.1",PROMISE-45
+851,The system shall notify the user of any schedule changes.,PROMISE,10,"1.2.2,1.3.1",PROMISE-45
+852,The system shall allow users to send and receive messages.,PROMISE,10,"1.1.5,1.2.2,1.2.5",PROMISE-45
+853,The system shall request a user response to initiator or mediator messages.,PROMISE,12,"1.2.2,1.2.5",PROMISE-45
+854,The system shall allow the user to modify the date preference set of an already submitted meeting response.,PROMISE,18,"1.2.2,1.3.1,1.4.1",PROMISE-45
+855,The system shall allow the user to modify the location preference set of an already submitted meeting response.,PROMISE,18,"1.2.2,1.3.1,1.4.1",PROMISE-45
+856,The system shall allow the user to modify the equipment requirement set of an already submitted meeting response.,PROMISE,18,"1.3.1,1.4.1",PROMISE-45
+857,The system shall allow the user to modify the date exclusion set of an already submitted meeting response.,PROMISE,18,"1.2.2,1.3.1,1.4.1",PROMISE-45
+858,The system shall allow the user to change the password.,PROMISE,10,"1.2.2,1.3.1,1.4.1,2.5.5",PROMISE-45
+859,The system shall allow the user to view past attended meetings.,PROMISE,11,"1.2.2,1.4.1",PROMISE-45
+860,The system shall allow the user to view pending meetings.,PROMISE,10,"1.2.2,1.4.1",PROMISE-45
+861,The system shall show the meetings to the user in ascending time order by default.,PROMISE,15,1.2.2,PROMISE-45
+862,The system shall allow users to view equipment information.,PROMISE,9,"1.2.2,1.4.1",PROMISE-45
+863,The system shall allow users to view other users’ information.,PROMISE,10,"1.2.2,1.4.1",PROMISE-45
+864,The system shall allow user to specify custom meeting locations.,PROMISE,10,"1.2.2,1.4.1",PROMISE-45
+865,The system shall allow users to view location information.,PROMISE,9,"1.2.2,1.4.1",PROMISE-45
+866,The system shall allow users to search  for available distributed location templates(if any).,PROMISE,13,"1.1.5,1.2.2,1.4.1",PROMISE-45
+867,The system shall allow users to view information concerning the available distributed location templates(if any).,PROMISE,15,"1.2.2,1.4.1",PROMISE-45
+868,The web application shall add no more than 5 seconds of perceivable overhead time to any necessary web and database transaction time.,PROMISE,22,2.1.1,PROMISE-45
+869,The system shall utilize HTTPS communication to ensure data confidentiality.,PROMISE,10,"1.2.5,2.5.1",PROMISE-45
+870,User authentication and privileges are defined outside the scope of the sytem by the Microsoft Active Directroy Server.,PROMISE,18,"1.2.4,2.5.5,2.2.2",PROMISE-45
+871,Personal information security is defined outside the scope of the SDMS by the database server.,PROMISE,15,2.5.1,PROMISE-45
+872,Users shall be required to log into the system for all operations except the operations on the login page.,PROMISE,19,"2.5.4,2.5.5",PROMISE-45
+873,The system shall run on Windows Server 2003.,PROMISE,8,2.7.2,PROMISE-45
+874,The system shall be compatible with IIS6.0 and above or  Apache 2.0 and above.,PROMISE,14,2.2.2,PROMISE-45
+875,The system shall display all the products that can be configured.,PROMISE,11,1.2.2,PROMISE-46
+876,The system shall allow user to select the product to configure.,PROMISE,11,1.2.2,PROMISE-46
+877,The system shall display all the available components of the product to configure.,PROMISE,13,1.2.2,PROMISE-46
+878,The system shall enable user to add one or more component to the configuration.,PROMISE,14,"1.2.2,1.4.1",PROMISE-46
+879,The system shall notify the user about any conflict in the current configuration.,PROMISE,13,"1.1.3,1.2.2",PROMISE-46
+880,The system shall allow user to confirm the completion of current configuration.,PROMISE,12,"1.2.2,1.3.2",PROMISE-46
+881,The system shall display detailed information of the selected products.,PROMISE,10,1.2.2,PROMISE-46
+882,The system shall provide browsing options to see product details.,PROMISE,10,"1.2.2,1.4.1",PROMISE-46
+883,The system shall display detailed product categorization to the user.,PROMISE,10,"1.2.2,1.4.1",PROMISE-46
+884,The system shall enable user to enter the search text on the screen.,PROMISE,13,1.2.2,PROMISE-46
+885,The system shall enable user to select multiple options on the screen to search.,PROMISE,14,1.2.2,PROMISE-46
+886,The system shall display all the matching products based on the search.,PROMISE,12,"1.1.5,1.2.2",PROMISE-46
+887,The system shall display only 10 matching result on the current screen.,PROMISE,12,"1.2.2,2.1.3",PROMISE-46
+888,The system shall enable user to navigate between the search results.,PROMISE,11,1.2.2,PROMISE-46
+889,The system shall notify the user when no matching product is found on the search.,PROMISE,15,"1.1.3,1.2.2",PROMISE-46
+890,The system shall allow user to create profile and set his credential.,PROMISE,12,"1.2.2,1.4.1",PROMISE-46
+891,The system shall authenticate user credentials to view the profile.,PROMISE,10,"2.5.5,2.5.4",PROMISE-46
+892,The system shall allow user to update the profile information.,PROMISE,10,"1.2.2,1.4.1",PROMISE-46
+893,The system shall display both the active and completed order history in the customer profile.,PROMISE,15,"1.2.2,1.4.1",PROMISE-46
+894,The system shall allow user to select the order from the order history.,PROMISE,13,"1.2.2,1.4.1",PROMISE-46
+895,The system shall display the detailed information about the selected order.,PROMISE,11,"1.2.2,1.4.1",PROMISE-46
+896,The system shall display the most frequently searched items by the user in the profile.,PROMISE,15,"1.1.5,1.2.2,1.4.1",PROMISE-46
+897,The system shall allow user to register for newsletters and surveys in the profile.,PROMISE,14,"1.2.2,1.4.1",PROMISE-46
+898,The system shall allow user to select the support type he wants.,PROMISE,12,1.2.2,PROMISE-46
+899,The system shall allow user to enter the customer and product information for the support.,PROMISE,15,"1.2.2,1.4.1",PROMISE-46
+900,The system shall display the customer support contact numbers on the screen.,PROMISE,12,1.2.2,PROMISE-46
+901,The system shall allow user to enter the contact number for support personnel to call.,PROMISE,15,"1.2.2,1.4.1",PROMISE-46
+902,The system shall display the online help upon request.,PROMISE,9,1.2.2,PROMISE-46
+903,The system shall display the FAQ’s upon request.,PROMISE,8,"1.2.2,1.4.1",PROMISE-46
+904,The system shall maintain customer email information as a required part of customer profile.,PROMISE,14,"1.4.1,1.1.1",PROMISE-46
+905,The system shall send an order confirmation to the user through email.,PROMISE,12,1.2.5,PROMISE-46
+906,The system shall display detailed invoice for current order once it is confirmed.,PROMISE,13,"1.2.2,1.1.2,1.4.1",PROMISE-46
+907,The system shall optionally allow user to print the invoice.,PROMISE,10,"1.2.2,1.2.3",PROMISE-46
+908,The system shall provide shopping cart during online purchase.,PROMISE,9,"1.3.1,1.2.2,1.4.1",PROMISE-46
+909,The system shall allow user to add/remove products in the shopping cart.,PROMISE,12,"1.3.1,1.2.2,1.4.1",PROMISE-46
+910,The system shall display different shipping options provided by shipping department.,PROMISE,11,1.2.2,PROMISE-46
+911,The system shall enable user to select the shipping method during payment process.,PROMISE,13,"1.2.2,1.3.1",PROMISE-46
+912,The system shall display the shipping charges.,PROMISE,7,1.2.2,PROMISE-46
+913,The system shall display tentative duration for shipping.,PROMISE,8,1.2.2,PROMISE-46
+914,The system shall allow user to enter the order information for tracking.,PROMISE,12,"1.2.2,1.4.1",PROMISE-46
+915,The system shall display the current tracking information about the order.,PROMISE,11,"1.2.2,1.4.1",PROMISE-46
+916,The system shall calculate tax for the order.,PROMISE,8,1.1.5,PROMISE-46
+917,The system shall display tax information for the order.,PROMISE,9,1.2.2,PROMISE-46
+918,The system shall display available payment methods for payment.,PROMISE,9,1.2.2,PROMISE-46
+919,The system shall allow user to select the payment method for order.,PROMISE,12,1.2.2,PROMISE-46
+920,The system shall display the orders that are eligible to change.,PROMISE,11,"1.2.2,1.4.1",PROMISE-46
+921,The system shall allow user to select the order to be changed.,PROMISE,12,1.2.2,PROMISE-46
+922,The system shall allow user to cancel the order.,PROMISE,9,1.3.1,PROMISE-46
+923,The system shall notify the user about any changes made to the order.,PROMISE,13,1.2.2,PROMISE-46
+924,The system shall enable the user to enter their reviews and ratings.,PROMISE,12,"1.2.2,1.4.1",PROMISE-46
+925,The system shall display all the available financing options.,PROMISE,9,1.2.2,PROMISE-46
+926,The system shall allow user to select the financing option.,PROMISE,10,1.2.2,PROMISE-46
+927,The system shall notify the use about the financing request.,PROMISE,10,"1.2.2,1.2.5",PROMISE-46
+928,The system shall allow user to view detailed sitemap.,PROMISE,9,"1.2.2,1.4.1",PROMISE-46
+929,The system shall display all the available promotions to the user.,PROMISE,11,1.2.2,PROMISE-46
+930,The system shall allow user to select available promotion.,PROMISE,9,"1.2.2,1.3.1",PROMISE-46
+931,The system shall allow user to confirm the purchase.,PROMISE,9,"1.2.2,1.3.1",PROMISE-46
+932,The system shall enable user to enter the payment information.,PROMISE,10,1.2.2,PROMISE-46
+933,The system shall provide a uniform look and feel between all the web pages.,PROMISE,14,2.3.5,PROMISE-46
+934,The system shall provide a digital image for each product in the product catalog.,PROMISE,14,"1.2.2,1.4.1",PROMISE-46
+935,The system shall provide use of icons and toolbars.,PROMISE,9,"1.2.2,2.3.3",PROMISE-46
+936,The system shall provide handicap access.,PROMISE,6,2.3.6,PROMISE-46
+937,The system shall provide multi language support.,PROMISE,7,2.3.6,PROMISE-46
+938,The system shall provide a contractual agreement with an internet service provider for T3 access with 99.9999% availability.,PROMISE,18,"1.6.2,1.2.5,2.4.2",PROMISE-46
+939,The system shall provide a contractual agreement with an internet service provider who can provide 99.999% availability through their network facilities onto the internet.,PROMISE,24,2.4.2,PROMISE-46
+940,The product shall be based on web and has to be run from a web server.,PROMISE,16,1.6.1,PROMISE-46
+941,The product shall take initial load time depending on internet connection strength which also depends on the media from which the product is run.,PROMISE,24,2.1.1,PROMISE-46
+942,The performance shall depend upon hardware components of the client/customer.,PROMISE,10,2.1.2,PROMISE-46
+943,The system shall use secure sockets in all transactions that include any confidential customer information.,PROMISE,15,"2.5.1,2.5.2",PROMISE-46
+944,The system shall automatically log out all customers after a period of inactivity.,PROMISE,13,"1.3.2,2.5.1",PROMISE-46
+945,The system shall confirm all transactions with the customer’s web browser.,PROMISE,11,"1.2.2,1.2.5",PROMISE-46
+946,The system shall not leave any cookies on the customer’s computer containing the user’s password.,PROMISE,15,2.5.1,PROMISE-46
+947,The system shall not leave any cookies on the customer’s computer containing any of the user’s confidential information.,PROMISE,18,2.5.1,PROMISE-46
+948,The customer’s web browser shall never display a customer’s password.  It shall always be echoed with special characters representing typed characters.,PROMISE,21,"1.2.2,2.5.1",PROMISE-46
+949,The customer’s web browser shall never display a customer’s credit card number after retrieving from the database.  It shall always be shown with just the last 4 digits of the credit card number.,PROMISE,33,"1.2.2,2.5.1",PROMISE-46
+950,The system’s back-end servers shall never display a customer’s password.  The customer’s password may be reset but never shown.,PROMISE,19,2.5.1,PROMISE-46
+951,The system’s back-end databases shall be encrypted.,PROMISE,7,"2.5.1,1.4.2",PROMISE-46
+952,The system shall allow the user to register for an account from any page in the system.,PROMISE,17,"1.2.2,2.3.3",PROMISE-47
+953,The system will use a single password per user to login to the E-Store System.,PROMISE,15,"1.2.2,2.5.5",PROMISE-47
+954,The system shall use secure socket layer (SSL) technology to ensure all payments made online and user logins are secure.,PROMISE,20,"2.5.1,2.5.2,2.5.5",PROMISE-47
+955,Any page of the application should not take more than 6 seconds to load on a DSL broadband connection.,PROMISE,19,2.1.1,PROMISE-48
+956,The system may be throttled or slowed down on heavy loads to ensure service for everybody. By throttling is meant that certain functionality may be unavailable during heavy server load.,PROMISE,30,"1.3.2,2.1.1,2.1.3,2.4.2",PROMISE-48
+957,The application should be able to support 100 concurrent users without any performance degradation.,PROMISE,14,"2.1.3,2.1.1",PROMISE-48
+958,The system should be able to scale up to 500 concurrent users (if there is a need in the future) by installing additional hardware components.,PROMISE,25,2.1.3,PROMISE-48
+959,The MTBF (if any) should not be less than 2 months.,PROMISE,11,2.4.1,PROMISE-48
+960,A secure server will be required to ensure confidentiality of customer’s credit card and other details.,PROMISE,16,2.5.1,PROMISE-48
+961,The user interface of the system should be very user friendly.,PROMISE,11,"2.3.2,2.3.3",PROMISE-48
+962,It should not take more than 120 seconds for a new user to register for an account.,PROMISE,17,2.1.1,PROMISE-48
+963,It should not take more than 90 seconds for a registered user to place an order.,PROMISE,16,2.1.1,PROMISE-48
+964,The system should be easy enough to maintain that someone else could do it with a manual and a few hours training.,PROMISE,22,"2.6.3,2.6.4",PROMISE-48
+965,The system should be portable to various operating environments.,PROMISE,9,2.7.1,PROMISE-48
+966,Registered User must be able to maintain his/her session information for at least 60 minutes of inactive session before the system prompts him to log out of the system. The registered user must be provided with all the options of the E-store regardless of the time when he/she logs in.,PROMISE,50,"2.1.1,2.4.2",PROMISE-49
+967,The entire website must be user-friendly and easily navigable. The website must be provided with a site map for quick access to a particular link according to the requirement specification. The user must be able to find what he/she wants from the site without any difficulty. The website must adhere to branding schemes and the layout of the web pages must be uniform throughout,PROMISE,64,"2.3.1,2.3.2,2.3.3,2.3.5",PROMISE-49
+968,The system shall support up to 10000 simultaneous users against the central database at any given time and up to 5000 simultaneous users against the local servers at any one time. The performance of the website must be optimal incase of huge loads and hence appropriate load balancing must be done to achieve this. There can be any number of mirror servers readily available in case of huge loads without the user getting any delay.,PROMISE,75,"2.1.3,2.1.1,2.1.2,2.4.2",PROMISE-49
+969,The website must provide highest degree of security to the registered users. All the transactions that are made must be secured. The sensitive information passed to and from the website must be secured. Identity theft and other security related issues must be solved. Unauthorized transmission of sensitive information of the user to third party websites for reference must be avoided. On the basis of user agreement the information must be processed. All the information about the registered user must be securely stored in the central database.,PROMISE,86,"2.5.1,2.5.2,2.5.4,2.5.5",PROMISE-49

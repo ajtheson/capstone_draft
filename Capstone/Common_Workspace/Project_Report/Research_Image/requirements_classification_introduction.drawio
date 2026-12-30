@@ -1,0 +1,185 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Requirements classification: motivation, workflow, and task characteristics" id="0">
+    <mxGraphModel grid="1" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="3400" pageHeight="1750" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="why" parent="1" style="swimlane;rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontColor=#000000;fontStyle=1;align=center;verticalAlign=middle;spacing=12;horizontal=1;container=1;pointerEvents=0;swimlaneFillColor=#FFFFFF;strokeColor=#AAB8C2;strokeWidth=1.6;fillColor=#E8F2F7;fontSize=40;startSize=120;" value="Application Needs" vertex="1">
+          <mxGeometry height="1440" width="900" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="why-question" parent="why" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#333333;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=36;fontStyle=0;align=center;verticalAlign=middle;spacing=12;strokeColor=none;spacing=0;fontStyle=2;" value="Why automate requirements classification?" vertex="1">
+          <mxGeometry height="122.14286" width="830" x="35" y="167.14286" as="geometry" />
+        </mxCell>
+        <mxCell id="organize" parent="why" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#000000;fontSize=38;fontStyle=0;align=center;verticalAlign=middle;spacing=12;container=1;pointerEvents=0;strokeColor=#AAB8C2;strokeWidth=1.6;" value="" vertex="1">
+          <mxGeometry height="450" width="380" x="50" y="334.28571" as="geometry" />
+        </mxCell>
+        <mxCell id="organize-title" parent="organize" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#333333;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=38;fontStyle=1;align=center;verticalAlign=middle;spacing=12;strokeColor=none;spacing=0;" value="Organization" vertex="1">
+          <mxGeometry height="70.71429" width="350" x="15" y="160.71429" as="geometry" />
+        </mxCell>
+        <mxCell id="organize-body" parent="organize" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#333333;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=34;fontStyle=0;align=center;verticalAlign=middle;spacing=12;strokeColor=none;spacing=0;" value="Group requirements&lt;br&gt;by purpose and&lt;br&gt;quality attributes." vertex="1">
+          <mxGeometry height="167.14286" width="350" x="15" y="257.14286" as="geometry" />
+        </mxCell>
+        <mxCell id="organize-icon" parent="organize" style="shape=folder;rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FC;fontFamily=Arial;fontColor=#000000;fontSize=38;fontStyle=0;align=center;verticalAlign=middle;spacing=12;strokeWidth=1.6;strokeColor=#39749B;" value="" vertex="1">
+          <mxGeometry height="74" width="86" x="147" y="49.14286" as="geometry" />
+        </mxCell>
+        <mxCell id="review" parent="why" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#000000;fontSize=38;fontStyle=0;align=center;verticalAlign=middle;spacing=12;container=1;pointerEvents=0;strokeColor=#AAB8C2;strokeWidth=1.6;" value="" vertex="1">
+          <mxGeometry height="450" width="380" x="470" y="334.28571" as="geometry" />
+        </mxCell>
+        <mxCell id="review-title" parent="review" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#333333;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=38;fontStyle=1;align=center;verticalAlign=middle;spacing=12;strokeColor=none;spacing=0;" value="Review" vertex="1">
+          <mxGeometry height="70.71429" width="350" x="15" y="160.71429" as="geometry" />
+        </mxCell>
+        <mxCell id="review-body" parent="review" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#333333;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=34;fontStyle=0;align=center;verticalAlign=middle;spacing=12;strokeColor=none;spacing=0;" value="Support structured&lt;br&gt;inspection and&lt;br&gt;label-based review." vertex="1">
+          <mxGeometry height="167.14286" width="350" x="15" y="257.14286" as="geometry" />
+        </mxCell>
+        <mxCell id="review-icon" parent="review" style="shape=document;rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FC;fontFamily=Arial;fontColor=#000000;fontSize=38;fontStyle=0;align=center;verticalAlign=middle;spacing=12;container=1;pointerEvents=0;strokeWidth=1.6;strokeColor=#39749B;" value="" vertex="1">
+          <mxGeometry height="85" width="74" x="153" y="44.28571" as="geometry" />
+        </mxCell>
+        <mxCell id="review-check" parent="review-icon" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#333333;strokeWidth=2;fontFamily=Arial;fontColor=#1565C0;fontSize=42;fontStyle=1;align=center;verticalAlign=middle;spacing=12;strokeColor=none;spacing=0;" value="✓" vertex="1">
+          <mxGeometry height="50" width="54" x="10" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="quality" parent="why" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#000000;fontSize=38;fontStyle=0;align=center;verticalAlign=middle;spacing=12;container=1;pointerEvents=0;strokeColor=#AAB8C2;strokeWidth=1.6;" value="" vertex="1">
+          <mxGeometry height="450" width="380" x="50" y="874.28571" as="geometry" />
+        </mxCell>
+        <mxCell id="quality-title" parent="quality" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#333333;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=38;fontStyle=1;align=center;verticalAlign=middle;spacing=12;strokeColor=none;spacing=0;" value="Quality Analysis" vertex="1">
+          <mxGeometry height="70.71429" width="350" x="15" y="160.71429" as="geometry" />
+        </mxCell>
+        <mxCell id="quality-body" parent="quality" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#333333;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=34;fontStyle=0;align=center;verticalAlign=middle;spacing=12;strokeColor=none;spacing=0;" value="Inspect FR/NFR&lt;br&gt;coverage and&lt;br&gt;label distributions." vertex="1">
+          <mxGeometry height="167.14286" width="350" x="15" y="257.14286" as="geometry" />
+        </mxCell>
+        <mxCell id="quality-icon" parent="quality" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=38;fontStyle=0;align=center;verticalAlign=middle;spacing=12;container=1;pointerEvents=0;strokeColor=#39749B;" value="" vertex="1">
+          <mxGeometry height="95" width="100" x="140" y="39.28571" as="geometry" />
+        </mxCell>
+        <mxCell id="quality-bar-0" parent="quality-icon" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1565C0;strokeColor=#333333;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=38;fontStyle=0;align=center;verticalAlign=middle;spacing=12;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="30" width="17" x="12" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="quality-bar-1" parent="quality-icon" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1565C0;strokeColor=#333333;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=38;fontStyle=0;align=center;verticalAlign=middle;spacing=12;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="48" width="17" x="39" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="quality-bar-2" parent="quality-icon" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1565C0;strokeColor=#333333;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=38;fontStyle=0;align=center;verticalAlign=middle;spacing=12;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="68" width="17" x="66" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="quality-axis" edge="1" parent="quality-icon" style="html=1;strokeColor=#1565C0;strokeWidth=4;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="6" y="82" as="sourcePoint" />
+            <mxPoint x="94" y="82" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="effort" parent="why" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#000000;fontSize=38;fontStyle=0;align=center;verticalAlign=middle;spacing=12;container=1;pointerEvents=0;strokeColor=#AAB8C2;strokeWidth=1.6;" value="" vertex="1">
+          <mxGeometry height="450" width="380" x="470" y="874.28571" as="geometry" />
+        </mxCell>
+        <mxCell id="effort-title" parent="effort" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#333333;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=38;fontStyle=1;align=center;verticalAlign=middle;spacing=12;strokeColor=none;spacing=0;" value="Manual Effort" vertex="1">
+          <mxGeometry height="70.71429" width="350" x="15" y="160.71429" as="geometry" />
+        </mxCell>
+        <mxCell id="effort-body" parent="effort" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#333333;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=34;fontStyle=0;align=center;verticalAlign=middle;spacing=12;strokeColor=none;spacing=0;" value="Reduce repetitive&lt;br&gt;labeling effort&lt;br&gt;during analysis." vertex="1">
+          <mxGeometry height="167.14286" width="350" x="15" y="257.14286" as="geometry" />
+        </mxCell>
+        <mxCell id="effort-icon" parent="effort" style="ellipse;rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FC;fontFamily=Arial;fontColor=#000000;fontSize=38;fontStyle=0;align=center;verticalAlign=middle;spacing=12;container=1;pointerEvents=0;strokeWidth=1.6;strokeColor=#39749B;" value="" vertex="1">
+          <mxGeometry height="84" width="84" x="148" y="44.14286" as="geometry" />
+        </mxCell>
+        <mxCell id="effort-hour" edge="1" parent="effort-icon" style="html=1;strokeColor=#1565C0;strokeWidth=4;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="42" y="42" as="sourcePoint" />
+            <mxPoint x="42" y="18" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="effort-minute" edge="1" parent="effort-icon" style="html=1;strokeColor=#1565C0;strokeWidth=4;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="42" y="42" as="sourcePoint" />
+            <mxPoint x="63" y="55" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="workflow" parent="1" style="swimlane;rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontColor=#000000;fontStyle=1;align=center;verticalAlign=middle;spacing=12;horizontal=1;container=1;pointerEvents=0;swimlaneFillColor=#FFFFFF;strokeColor=#AAB8C2;strokeWidth=1.6;fillColor=#E8F2F7;fontSize=40;startSize=120;" value="Classification Workflow" vertex="1">
+          <mxGeometry height="1440" width="600" x="1000" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="workflow-question" parent="workflow" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#333333;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;spacing=12;strokeColor=none;spacing=0;fontStyle=2;fontSize=34;" value="What does the classifier do?" vertex="1">
+          <mxGeometry height="122.14286" width="560" x="20" y="167.14286" as="geometry" />
+        </mxCell>
+        <mxCell id="workflow-input" parent="workflow" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontColor=#000000;align=center;verticalAlign=middle;spacing=12;fontSize=40;fillColor=#F2F6FA;strokeColor=#39749B;strokeWidth=2;fontStyle=0;" value="&lt;div style=&quot;font-size:40px;font-weight:bold&quot;&gt;Requirement Text&lt;/div&gt;&lt;div style=&quot;height:12px&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:31px;line-height:1.2;font-weight:normal;color:#374B5C&quot;&gt;Software requirement&lt;br&gt;in natural language&lt;/div&gt;" vertex="1">
+          <mxGeometry height="180" width="480" x="60" y="424.28571" as="geometry" />
+        </mxCell>
+        <mxCell id="workflow-model" parent="workflow" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontColor=#000000;align=center;verticalAlign=middle;spacing=12;fontSize=40;fillColor=#F2F6FA;strokeColor=#39749B;strokeWidth=2;fontStyle=0;" value="&lt;div style=&quot;font-size:40px;font-weight:bold&quot;&gt;Classification Model&lt;/div&gt;&lt;div style=&quot;height:12px&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:31px;line-height:1.2;font-weight:normal;color:#374B5C&quot;&gt;Analyze text and predict&lt;br&gt;applicable labels&lt;/div&gt;" vertex="1">
+          <mxGeometry height="180" width="480" x="60" y="784.28571" as="geometry" />
+        </mxCell>
+        <mxCell id="workflow-output" parent="workflow" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontColor=#000000;align=center;verticalAlign=middle;spacing=12;fontSize=40;fillColor=#F2F6FA;strokeColor=#39749B;strokeWidth=2;fontStyle=0;" value="&lt;div style=&quot;font-size:40px;font-weight:bold&quot;&gt;Predicted Labels&lt;/div&gt;&lt;div style=&quot;height:12px&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:31px;line-height:1.2;font-weight:normal;color:#374B5C&quot;&gt;FR/NFR and relevant&lt;br&gt;subcategories&lt;/div&gt;" vertex="1">
+          <mxGeometry height="180" width="480" x="60" y="1144.28571" as="geometry" />
+        </mxCell>
+        <mxCell id="task" parent="1" style="swimlane;rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontColor=#000000;fontStyle=1;align=center;verticalAlign=middle;spacing=12;horizontal=1;container=1;pointerEvents=0;swimlaneFillColor=#FFFFFF;strokeColor=#AAB8C2;strokeWidth=1.6;fillColor=#E8F2F7;fontSize=40;startSize=120;" value="Hierarchical Multi-label Classification" vertex="1">
+          <mxGeometry height="1440" width="1700" x="1660" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="task-question" parent="task" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#333333;strokeWidth=2;fontFamily=Arial;fontColor=#000000;fontSize=36;fontStyle=0;align=center;verticalAlign=middle;spacing=12;strokeColor=none;spacing=0;fontStyle=2;" value="What makes this task different?" vertex="1">
+          <mxGeometry height="122.14286" width="1630" x="35" y="167.14286" as="geometry" />
+        </mxCell>
+        <mxCell id="taxonomy-root" parent="task" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontColor=#000000;fontStyle=1;align=center;verticalAlign=middle;spacing=12;strokeColor=#AAB8C2;strokeWidth=1.6;fillColor=#F7F9FB;fontSize=38;" value="Requirements" vertex="1">
+          <mxGeometry height="115.71429" width="560" x="570" y="565.71429" as="geometry" />
+        </mxCell>
+        <mxCell id="depth-L1" parent="task" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#333333;strokeWidth=2;fontFamily=Arial;fontColor=#555555;fontSize=32;fontStyle=1;align=center;verticalAlign=middle;spacing=12;strokeColor=none;spacing=0;" value="L1" vertex="1">
+          <mxGeometry height="154.28571" width="70" x="10" y="758.57143" as="geometry" />
+        </mxCell>
+        <mxCell id="depth-L2" parent="task" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#333333;strokeWidth=2;fontFamily=Arial;fontColor=#555555;fontSize=32;fontStyle=1;align=center;verticalAlign=middle;spacing=12;strokeColor=none;spacing=0;" value="L2" vertex="1">
+          <mxGeometry height="154.28571" width="70" x="10" y="996.42857" as="geometry" />
+        </mxCell>
+        <mxCell id="depth-L3" parent="task" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#333333;strokeWidth=2;fontFamily=Arial;fontColor=#555555;fontSize=32;fontStyle=1;align=center;verticalAlign=middle;spacing=12;strokeColor=none;spacing=0;" value="L3" vertex="1">
+          <mxGeometry height="180" width="70" x="10" y="1215" as="geometry" />
+        </mxCell>
+        <mxCell id="fr-L1" parent="task" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacing=12;strokeWidth=1.6;fontSize=36;fillColor=#FFFFFF;fontColor=#000000;strokeColor=#B8CBDE;" value="Functional&lt;br&gt;Requirements (FR)" vertex="1">
+          <mxGeometry height="154.28571" width="650" x="100" y="758.57143" as="geometry" />
+        </mxCell>
+        <mxCell id="fr-L2" parent="task" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacing=12;strokeWidth=1.6;fontSize=36;fillColor=#FFFFFF;fontColor=#000000;strokeColor=#B8CBDE;" value="Interface Functions" vertex="1">
+          <mxGeometry height="154.28571" width="650" x="100" y="996.42857" as="geometry" />
+        </mxCell>
+        <mxCell id="fr-L3" parent="task" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacing=12;strokeWidth=1.6;fontSize=40;fillColor=#EAF2FC;fontColor=#1565C0;strokeColor=#B8CBDE;" value="User Interfaces" vertex="1">
+          <mxGeometry height="180" width="650" x="100" y="1215" as="geometry" />
+        </mxCell>
+        <mxCell id="nfr-L1" parent="task" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacing=12;strokeWidth=1.6;fontSize=36;fillColor=#FFFFFF;fontColor=#000000;strokeColor=#DFCCB5;" value="Non-functional&lt;br&gt;Requirements (NFR)" vertex="1">
+          <mxGeometry height="154.28571" width="650" x="950" y="758.57143" as="geometry" />
+        </mxCell>
+        <mxCell id="nfr-L2" parent="task" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacing=12;strokeWidth=1.6;fontSize=36;fillColor=#FFFFFF;fontColor=#000000;strokeColor=#DFCCB5;" value="Security" vertex="1">
+          <mxGeometry height="154.28571" width="650" x="950" y="996.42857" as="geometry" />
+        </mxCell>
+        <mxCell id="nfr-L3" parent="task" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacing=12;strokeWidth=1.6;fontSize=40;fillColor=#FFF0DF;fontColor=#D76A14;strokeColor=#DFCCB5;" value="Authenticity" vertex="1">
+          <mxGeometry height="180" width="650" x="950" y="1215" as="geometry" />
+        </mxCell>
+        <mxCell id="task-example" parent="task" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5DE;strokeWidth=1.6;fontFamily=Arial;fontColor=#000000;fontSize=40;align=center;verticalAlign=middle;spacing=12;" value="&lt;div style=&quot;font-size:32px;color:#526376&quot;&gt;Example requirement&lt;/div&gt;&lt;div style=&quot;height:12px&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:40px;line-height:1.2&quot;&gt;&amp;ldquo;The system shall allow &lt;b&gt;&lt;font color=&quot;#D76A14&quot;&gt;authenticated&lt;/font&gt;&lt;/b&gt; shift managers&lt;br&gt;to &lt;b&gt;&lt;font color=&quot;#1565C0&quot;&gt;open the report list&lt;/font&gt;&lt;/b&gt;.&amp;rdquo;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="231.42857" width="1580" x="60" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="workflow-classify" edge="1" parent="1" source="workflow-input" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=3;endArrow=block;endFill=1;endSize=12;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="workflow-model">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="workflow-labels" edge="1" parent="1" source="workflow-model" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=3;endArrow=block;endFill=1;endSize=12;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="workflow-output">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fr-L1-L2" edge="1" parent="1" source="fr-L1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=3;endArrow=block;endFill=1;endSize=12;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="fr-L2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fr-L2-L3" edge="1" parent="1" source="fr-L2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=3;endArrow=block;endFill=1;endSize=12;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="fr-L3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="root-fr" edge="1" parent="1" source="taxonomy-root" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=3;endArrow=block;endFill=1;endSize=12;exitX=0.25;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="fr-L1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2370" y="760" />
+              <mxPoint x="2085" y="760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nfr-L1-L2" edge="1" parent="1" source="nfr-L1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=3;endArrow=block;endFill=1;endSize=12;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;strokeColor=#D76A14;" target="nfr-L2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nfr-L2-L3" edge="1" parent="1" source="nfr-L2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=3;endArrow=block;endFill=1;endSize=12;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;strokeColor=#D76A14;" target="nfr-L3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="root-nfr" edge="1" parent="1" source="taxonomy-root" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=3;endArrow=block;endFill=1;endSize=12;exitX=0.75;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;strokeColor=#D76A14;" target="nfr-L1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2650" y="760" />
+              <mxPoint x="2935" y="760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="research-motivation" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F1F6FA;strokeColor=#AAB8C2;strokeWidth=1.6;fontFamily=Arial;fontColor=#17354D;fontSize=40;fontStyle=1;align=center;verticalAlign=middle;spacing=12;" value="Classification on unseen projects and the ability to maintain performance&lt;br&gt;at deeper taxonomy levels require further investigation." vertex="1">
+          <mxGeometry height="170" width="3320" x="40" y="1540" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

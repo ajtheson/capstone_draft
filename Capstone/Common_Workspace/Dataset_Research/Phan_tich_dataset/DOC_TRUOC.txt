@@ -1,0 +1,14 @@
+THU MUC DU LIEU DA DUNG DE PHAN TICH
+
+Moi ID Dataset ben ngoai co mot thu muc rieng; bo nhom duoc tach rieng.
+1. File goc giu nguyen byte va ten tu nguon da tai, co SHA-256 de doi chieu.
+2. analysis_input.csv la ban trich dung cho phan tich, KHONG phai file goc cua tac gia.
+   Truong source_record_locator va project_id cho phep truy vet; ID Dataset giu nguyen ID khao sat.
+   original_labels_json la nhan goc. Mang rong [] khong tu duoc suy thanh khong phai requirement.
+3. NGUON_VA_PHAM_VI.json ghi link nguon, pham vi, file da dung, hash va cac luu y.
+   ID 93 chi phan tich NotR=0: 612/625 dong; ID 227 giu file F/Q 625 dong.
+   ID 72: 510 dong sec/nonsec hop le tu 3 nguon dac ta, chua tu coi la 3 phan mem doc lap.
+   ID 180: 308 khoa doan issue-text, hop 310 luot nhan; goi goc van chua toan bo corpus.
+   ID 222: 191 muc Consensus=Yes trong Initial Screening, khong phai toan bo workbook.
+4. Cac ban PROMISE co quan he nguon/dan xuat; khong cong chung nhu corpus doc lap.
+5. Day la nhung file da tai va dung truoc do; khong tai lai de tranh doi phien ban tham chieu.

@@ -1,0 +1,49 @@
+﻿class,name,L2,f1,prec,rec,sup,tier
+1.4.1,Information management,Information Management Functions,0.851,0.799,0.911,566.0,A - dung truc tiep
+1.2.2,User interfaces,Interface Functions,0.829,0.802,0.86,491.0,A - dung truc tiep
+2.6.4,Modifiability,Maintainability,0.774,0.813,0.746,24.0,A - dung truc tiep
+2.3.2,Learnability,Usability,0.696,0.81,0.633,17.0,A - dung truc tiep
+2.1.1,Time behaviour,Performance efficiency,0.686,0.73,0.65,52.0,A - dung truc tiep
+1.4.2,Database management,Information Management Functions,0.645,0.611,0.691,205.0,A - dung truc tiep
+2.4.2,Availability,Reliability,0.638,0.82,0.525,34.0,A - dung truc tiep
+2.1.3,Capacity,Performance efficiency,0.629,0.922,0.485,32.0,A - dung truc tiep
+2.5.1,Confidentiality,Security,0.627,0.644,0.618,62.0,A - dung truc tiep
+2.5.4,Accountability,Security,0.625,0.637,0.619,80.0,A - dung truc tiep
+2.3.3,Operability,Usability,0.609,0.756,0.513,43.0,A - dung truc tiep
+2.6.1,Modularity,Maintainability,0.608,0.762,0.514,14.0,A - dung truc tiep
+1.6.2,Sustainment support,Life-Cycle Sustainment and Support Functions,0.606,0.651,0.581,28.0,A - dung truc tiep
+1.2.5,Communication interfaces,Interface Functions,0.605,0.688,0.544,129.0,A - dung truc tiep
+2.1.2,Resource utilisation,Performance efficiency,0.605,0.591,0.624,15.0,A - dung truc tiep
+2.4.3,Fault tolerance,Reliability,0.602,0.66,0.565,16.0,A - dung truc tiep
+2.5.5,Authenticity,Security,0.596,0.554,0.654,64.0,B - kem confidence
+2.4.4,Recoverability,Reliability,0.591,0.687,0.528,20.0,B - kem confidence
+1.2.1,System interfaces,Interface Functions,0.567,0.498,0.665,84.0,B - kem confidence
+1.3.1,System operations,Operational and Mode Functions,0.567,0.495,0.671,187.0,B - kem confidence
+1.2.4,Software interfaces,Interface Functions,0.549,0.507,0.608,119.0,B - kem confidence
+1.1.2,Operational sequencing,System / Software Functional Capabilities,0.536,0.517,0.566,134.0,B - kem confidence
+2.6.2,Reusability,Maintainability,0.524,0.658,0.462,7.0,C - thieu du lieu
+2.7.1,Adaptability,Portability,0.515,0.692,0.423,16.0,B - kem confidence
+2.3.5,User interface aesthetics,Usability,0.514,0.581,0.469,16.0,B - kem confidence
+1.1.5,Input–output computation,System / Software Functional Capabilities,0.508,0.484,0.544,163.0,B - kem confidence
+1.3.2,Modes and states,Operational and Mode Functions,0.493,0.521,0.474,100.0,B - kem confidence
+2.7.2,Installability,Portability,0.482,0.498,0.481,9.0,C - thieu du lieu
+1.2.3,Hardware interfaces,Interface Functions,0.473,0.611,0.41,27.0,B - kem confidence
+1.1.3,Error handling,System / Software Functional Capabilities,0.465,0.641,0.385,37.0,B - kem confidence
+1.1.1,Input validation,System / Software Functional Capabilities,0.463,0.538,0.421,94.0,B - kem confidence
+1.5.1,Verification methods,Verification-Related Functional Capabilities,0.45,0.41,0.59,14.0,B - kem confidence
+2.2.2,Interoperability,Compatibility,0.444,0.541,0.383,58.0,B - kem confidence
+2.3.1,Appropriateness recognisability,Usability,0.44,0.398,0.511,15.0,B - kem confidence
+1.1.4,Parameter effects,System / Software Functional Capabilities,0.428,0.407,0.466,75.0,B - kem confidence
+1.6.1,Deployment,Life-Cycle Sustainment and Support Functions,0.426,0.633,0.323,23.0,B - kem confidence
+2.3.4,User error protection,Usability,0.378,0.551,0.304,25.0,C - fallback L2
+1.5.2,Verification traceability,Verification-Related Functional Capabilities,0.37,0.418,0.375,12.0,C - fallback L2
+2.5.3,Non-repudiation,Security,0.348,0.292,0.472,12.0,C - fallback L2
+2.5.2,Integrity,Security,0.334,0.401,0.295,37.0,C - fallback L2
+2.6.3,Analysability,Maintainability,0.317,0.413,0.317,6.0,C - thieu du lieu
+2.3.6,Accessibility,Usability,0.274,0.212,0.5,2.0,C - thieu du lieu
+2.4.1,Maturity,Reliability,0.102,0.131,0.089,3.0,C - thieu du lieu
+2.6.5,Testability,Maintainability,0.095,0.074,0.15,2.0,C - thieu du lieu
+2.7.3,Replaceability,Portability,0.056,0.067,0.05,2.0,C - thieu du lieu
+1.6.4,Retirement,Life-Cycle Sustainment and Support Functions,0.0,0.0,0.0,0.0,C - thieu du lieu
+2.2.1,Co-existence,Compatibility,0.0,0.0,0.0,2.0,C - thieu du lieu
+1.6.3,Packaging and transportation,Life-Cycle Sustainment and Support Functions,0.0,0.0,0.0,0.0,C - thieu du lieu

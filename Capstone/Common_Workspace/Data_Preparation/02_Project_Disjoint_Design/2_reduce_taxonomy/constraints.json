@@ -1,0 +1,5 @@
+{
+  "test_project_counts": [3, 4],
+  "test_requirement_ratio": {"min": 0.15, "max": 0.20},
+  "minimum_label_support": {"train": 3, "validation": 1, "test": 1}
+}

@@ -1,0 +1,6 @@
+{
+  "sbert_model": "sentence-transformers/all-mpnet-base-v2",
+  "sbert_max_seq_length": 384,
+  "sbert_batch_size": 32,
+  "sbert_device": "cpu"
+}
